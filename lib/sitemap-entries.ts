@@ -9,7 +9,7 @@ import { abs } from "@/lib/site";
 import { WATCH_ORDER_OVERRIDES } from "@/data/watch-orders";
 import { listAnime, getCategories, getAniListId, seasonOf, shiftSeason, animePath, TREND_GENRES, MAIN_GENRES } from "@/lib/kitsu";
 import { popularVoiceActors, vaPath } from "@/lib/anilist";
-import { allDays, birthdaysOn, bdPath, monthPath } from "@/lib/birthdays";
+import { monthPath } from "@/lib/birthdays";
 import { fillerSlugs, continuationSlugs } from "@/lib/filler";
 import { characterTableSlugs, BLOOD_TYPES } from "@/lib/charsnap";
 import { CHARACTER_VS, vsPath } from "@/lib/charvs";
@@ -42,7 +42,7 @@ import crunchyrollPlans from "@/data/crunchyroll-plans.json";
 import opMc from "@/data/op-mc-anime.json";
 import describeAnime from "@/data/describe-anime.json";
 import opBounties from "@/data/one-piece-bounties.json";
-import { searchShown, searchShownPaths, animeIndexed, ownContentSlugs, watchOrderIndexed, characterTableIndexed, notedCharacters, demandCharacters, indexedCharacterSlugs, genreIndexed, bestYearIndexed, trendIndexed, voiceActorIndexed, hindiDubIndexed, SEARCHED_COMPARES, SEARCHED_CHARACTER_TABLES, SEARCHED_ANIME, INDEXED_STUDIOS } from "@/lib/indexing";
+import { searchShown, searchShownPaths, animeIndexed, ownContentSlugs, watchOrderIndexed, characterTableIndexed, indexedCharacterSlugs, genreIndexed, bestYearIndexed, trendIndexed, voiceActorIndexed, hindiDubIndexed, SEARCHED_COMPARES, SEARCHED_CHARACTER_TABLES, SEARCHED_ANIME, INDEXED_STUDIOS } from "@/lib/indexing";
 import franchiseData from "@/data/franchises.json";
 import { DATA_DATES as D, STATIC_UPDATED, BIRTHDAY_PAGES_UPDATED, HINDI_HUB_UPDATED, SCENE_PAGE_UPDATED, DUB_GUIDES_ADDED, REGIONAL_PAGES_ADDED, HINDI_DUB_PAGE_UPDATED, latest, weekStart, monthStart } from "@/lib/lastmod";
 import { FILLER } from "@/data/filler";
@@ -174,7 +174,7 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
     { ...info("/advertise"), changeFrequency: "monthly", priority: 0.3 },
     { ...info("/contact"), changeFrequency: "yearly", priority: 0.3 },
     { ...info("/privacy"), changeFrequency: "yearly", priority: 0.2 },
-    ...allDays().filter(({ m, d }) => birthdaysOn(m, d).characters.length).map(({ m, d }) => ({ url: abs(bdPath(m, d)), lastModified: at(D.birthdays, D.charLines, D.charNotes, BIRTHDAY_PAGES_UPDATED), changeFrequency: "yearly" as const, priority: 0.4 })),
+    // Birthday date pages are noindexed (29 Nov 2026), so they aren't listed; the month pages above are.
     // Query-string variants are disallowed in robots.txt, so only the plain URL is listed.
     { url: abs("/tonight"), lastModified: now, changeFrequency: "weekly", priority: 0.7 },
     ...Array.from({ length: now.getFullYear() - 1999 }, (_, i) => now.getFullYear() - i).filter((y) => bestYearIndexed(y, now)).map((y, i) => ({ url: abs(`/best/${y}`), lastModified: i === 0 ? now : monthly, changeFrequency: (i === 0 ? "daily" : "monthly") as "daily" | "monthly", priority: i < 3 ? 0.8 : 0.5 })),

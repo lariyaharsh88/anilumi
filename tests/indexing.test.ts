@@ -21,15 +21,21 @@ test("episode pages Google already shows stay indexed", () => {
   assert.equal(ep(5, { path: "/anime/Black-Clover-Season-2/episode/5", airing: false }), true);
 });
 
-test("characters: pages with verified notes, searched facts or already in search are indexed, plain database pages not", () => {
+test("characters: only pages people search (2,000+ a month) or that search already shows are indexed", async () => {
+  const { searchedCharacters, CHARACTER_DEMAND_MIN, indexedCharacterSlugs } = await import("../lib/indexing");
   const all = topCharacterSlugs(5000);
-  for (const s of notedCharacters()) assert.equal(characterIndexed(s), true, s);
-  assert.equal(characterIndexed("eren-jager"), true); // notes, and shown in Search Console
   // People search Gojo's height, age and birthday (data/character-demand.json).
   assert.equal(characterIndexed("jujutsu-kaisen-satoru-gojou"), true);
-  const demand = new Set(demandCharacters());
-  const plain = all.find((s) => !searchShown(`/character/${s}`) && !notedCharacters().includes(s) && !demand.has(s))!;
+  for (const s of searchedCharacters()) assert.equal(characterIndexed(s), true, s);
+  const searched = new Set(searchedCharacters());
+  // Notes alone no longer index a page.
+  const notedOnly = notedCharacters().find((s) => !searched.has(s) && !searchShown(`/character/${s}`));
+  if (notedOnly) assert.equal(characterIndexed(notedOnly), false, notedOnly);
+  const plain = all.find((s) => !searchShown(`/character/${s}`) && !searched.has(s))!;
   assert.equal(characterIndexed(plain), false);
+  assert.ok(CHARACTER_DEMAND_MIN >= 1000);
+  assert.ok(indexedCharacterSlugs().length < 250, `still ${indexedCharacterSlugs().length} indexed`);
+  assert.equal(demandCharacters().length > searchedCharacters().length, true);
 });
 
 test("voice actors, genres, best-of years and trends: popular or already in search", async () => {

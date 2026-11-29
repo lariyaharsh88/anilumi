@@ -61,7 +61,6 @@ export const SEARCHED_COMPARES = ["/compare/bleach-vs-naruto"];
 
 /** Characters with verified notes (data/character-notes.json): role, debut, arcs, family. */
 export const notedCharacters = () => Object.keys((notes as { characters: Record<string, unknown> }).characters);
-let noted: Set<string> | null = null;
 /**
  * Characters people search by height, age or birthday (data/character-demand.json: Keyword Planner, India + US,
  * at least `min` searches a month combined; "gojo height" alone is 5.4K in India, answered today by spam pages with
@@ -73,7 +72,17 @@ export const demandCharacters = (): string[] => (characterDemand as { chars: { k
  * these and the /characters hub links every one, so none is an orphan Google finds only through the sitemap
  * ("Referring page: None detected" on Luffy's page, Nov 2026).
  */
-export const indexedCharacterSlugs = (): string[] => [...new Set([...notedCharacters(), ...demandCharacters(), ...searchShownPaths("/character/").map((p) => p.slice("/character/".length))])];
+export const indexedCharacterSlugs = (): string[] => [...new Set([...searchedCharacters(), ...searchShownPaths("/character/").map((p) => p.slice("/character/".length))])];
+/**
+ * 29 Nov 2026 cut: 466 indexed character pages brought 245 views in 28 days (0.8% of the site, best page 13), and
+ * with the 364 birthday-date pages made up 30% of the sitemap for under 2% of views. Bing dropped the site to its
+ * homepage on 26 Nov, after the 21-25 Nov burst re-dated all of them. Only characters people search at least
+ * CHARACTER_DEMAND_MIN times a month (height + age + birthday) or that search already shows stay indexed; notes alone
+ * no longer index a page (the pages stay up for visitors, noindex, follow).
+ */
+export const CHARACTER_DEMAND_MIN = 2000;
+const demandVolume = new Map((characterDemand as { chars: { k: string; h?: number; a?: number; b?: number }[] }).chars.map((c) => [c.k, (c.h ?? 0) + (c.a ?? 0) + (c.b ?? 0)]));
+export const searchedCharacters = (): string[] => [...demandVolume].filter(([, v]) => v >= CHARACTER_DEMAND_MIN).map(([k]) => k);
 let demanded: Set<string> | null = null;
 /**
  * A character page is indexed when it has verified notes, people search its facts (demandCharacters), or search
@@ -81,9 +90,8 @@ let demanded: Set<string> | null = null;
  * visitors, noindexed.
  */
 export function characterIndexed(slug: string): boolean {
-  noted ??= new Set(notedCharacters());
-  demanded ??= new Set(demandCharacters());
-  return noted.has(slug) || demanded.has(slug) || searchShown(`/character/${slug}`);
+  demanded ??= new Set(searchedCharacters());
+  return demanded.has(slug) || searchShown(`/character/${slug}`);
 }
 
 /** Voice actors: the most-favourited (people search them by name) and any search already shows. */
