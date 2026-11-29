@@ -242,6 +242,8 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
     // Anime pages Google already shows outside the top 200 (Bing flagged them as missing, Nov 2026). The page
     // indexes itself on the same test (lib/indexing.ts animeIndexed), so this lists nothing that is noindexed.
     for (const p of searchShownPaths("/anime/")) if (/^\/anime\/[^/]+$/.test(p)) out.push({ url: abs(p), lastModified: at(D.anilist), changeFrequency: "weekly", priority: 0.5 });
+    // Episode lists Bing already shows (lib/indexing.ts episodeListIndexed indexes the same ones).
+    for (const p of searchShownPaths("/anime/")) if (/^\/anime\/[^/]+\/episodes$/.test(p)) out.push({ url: abs(p), lastModified: at(D.anilist), changeFrequency: "weekly", priority: 0.4 });
     // Every show with researched sequel news has an indexed next-season page (lib/indexing.ts nextSeasonIndexed),
     // including those outside the top 100 above ("highschool dxd season 5" 3.6K a month, Nov 2026).
     for (const s of sequelNewsSlugs()) out.push({ url: abs(`${animePath({ slug: s })}/next-season`), lastModified: weekly, changeFrequency: "weekly", priority: 0.6 });

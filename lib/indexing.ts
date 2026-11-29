@@ -181,7 +181,10 @@ export const nextSeasonIndexed = (hasNews: boolean) => hasNews;
  * Episode lists: titles and dates any database has (Google dropped most). Indexed only with our own filler list;
  * an airing show's latest episodes are on its anime page, and its short list was thin (15 Nov audit). Page 1 only.
  */
-export const episodeListIndexed = (o: { airing: boolean; curated: boolean; page: number }) => o.page === 1 && o.curated;
+/** Page 1 of a curated (filler-marked) list, or one Bing or Google already shows (data/bing-shown.json: Bing flagged
+ *  three noindexed episode lists it was showing as "important pages", 28 Nov 2026). */
+export const episodeListIndexed = (o: { airing: boolean; curated: boolean; page: number; slug?: string }) =>
+  o.page === 1 && (o.curated || (o.slug ? searchShown(`/anime/${o.slug}/episodes`) : false));
 
 /**
  * 15 Nov audit: cast pages (the character pages' voice credits again) and "how long to watch" (Google answers it

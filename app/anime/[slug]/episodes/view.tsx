@@ -72,7 +72,7 @@ export async function episodesMetadata(slug: string, page: number): Promise<Meta
         ? `${airing ? `${name} has ${count} episodes so far` : `${name} has ${count} episodes in all`}${span}. Every episode is listed ${extras}.`
         : `Every episode of ${a.title} with titles, air dates and synopses.`),
     alternates: { canonical: episodesPath(a.slug, page) },
-    robots: robotsFor(episodeListIndexed({ airing, curated: Boolean(fill), page })),
+    robots: robotsFor(episodeListIndexed({ airing, curated: Boolean(fill), page, slug: a.slug })),
     openGraph: { ...OG_BASE, images: posterUrl(a, "large") ? [{ url: posterUrl(a, "large")! }] : [] },
   };
 }
