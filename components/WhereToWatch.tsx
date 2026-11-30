@@ -83,7 +83,7 @@ export default function WhereToWatch({ animeId, title, links, extra }: { animeId
                 return (
                   <a key={p.id} href={href} target="_blank" rel={affiliateRel} className={`${i || g !== groups[0] ? "btn-outline" : "btn-primary"} gap-2 px-4 py-2.5 font-semibold`} title={`${title} on ${p.name}`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    {p.logo && <img src={p.logo} alt="" width={20} height={20} className="rounded" loading="lazy" />}
+                    {p.logo && <img src={p.logo} alt={`${p.name} logo`} width={20} height={20} className="rounded" loading="lazy" />}
                     {p.name}
                   </a>
                 );

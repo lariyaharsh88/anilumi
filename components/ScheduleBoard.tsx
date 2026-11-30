@@ -37,7 +37,7 @@ export default function ScheduleBoard({ days, today, tba }: { days: BoardDay[]; 
                 {list.map((a) => (
                   <li key={a.id} className="card flex gap-3 p-3 transition hover:border-violet">
                     <Link href={`/anime/${encodeURIComponent(a.slug)}`} aria-hidden="true" tabIndex={-1} className="relative h-20 w-14 shrink-0 overflow-hidden rounded-md bg-bg-2">
-                      {a.poster && <Image src={a.poster} alt="" fill sizes="56px" className="object-cover" />}
+                      {a.poster && <Image src={a.poster} alt={`${a.title} poster`} fill sizes="56px" className="object-cover" />}
                     </Link>
                     <div className="min-w-0 flex-1">
                       <Link href={`/anime/${encodeURIComponent(a.slug)}`} className="line-clamp-2 font-semibold hover:text-violet">{a.title}</Link>

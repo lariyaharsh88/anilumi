@@ -112,7 +112,7 @@ export default function GuessGame({ mode, pool, title, url, fallbackHref }: { mo
               {hits.map((c, i) => (
                 <li key={c.id} role="option" aria-selected={i === active}>
                   <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => guess(c)} className={`flex w-full items-center gap-3 px-3 py-2 text-left text-sm ${i === active ? "bg-white/10" : "hover:bg-white/5"}`}>
-                    {charImage(c) && <img src={charImage(c)!} alt="" width={28} height={40} loading="lazy" className="h-10 w-7 shrink-0 rounded object-cover" />}
+                    {charImage(c) && <img src={charImage(c)!} alt={c.n} width={28} height={40} loading="lazy" className="h-10 w-7 shrink-0 rounded object-cover" />}
                     <span className="min-w-0"><span className="block truncate font-medium text-ink">{c.n}</span>{c.t && <span className="block truncate text-xs text-muted">{c.t}</span>}</span>
                   </button>
                 </li>
@@ -129,7 +129,7 @@ export default function GuessGame({ mode, pool, title, url, fallbackHref }: { mo
             <tbody>
               {[...rows].reverse().map(({ g, cells }) => (
                 <tr key={g.id}>
-                  <td className="w-36 py-1 pr-1 text-left"><span className="flex items-center gap-2">{charImage(g) && <img src={charImage(g)!} alt="" width={28} height={40} loading="lazy" className="h-10 w-7 shrink-0 rounded object-cover" />}<span className="line-clamp-2 font-medium text-ink">{g.n}</span></span></td>
+                  <td className="w-36 py-1 pr-1 text-left"><span className="flex items-center gap-2">{charImage(g) && <img src={charImage(g)!} alt={g.n} width={28} height={40} loading="lazy" className="h-10 w-7 shrink-0 rounded object-cover" />}<span className="line-clamp-2 font-medium text-ink">{g.n}</span></span></td>
                   {cells.map((c) => (
                     <td key={c.k} className={`h-12 rounded-lg px-1 font-semibold ${CELL[c.s]}`} title={c.s === "unknown" ? "Not known for one of the two" : undefined}>
                       <span className="line-clamp-2 leading-tight">{c.v}{c.dir && <span aria-label={c.dir === "up" ? "answer is higher" : "answer is lower"}> {c.dir === "up" ? "↑" : "↓"}</span>}</span>

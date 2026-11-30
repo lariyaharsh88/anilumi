@@ -50,6 +50,8 @@ const nextConfig: NextConfig = {
       { source: "/:path*", has: [{ type: "host", value: "www.anilumi.in" }], destination: "https://anilumi.in/:path*", permanent: true },
       // One page answers every unlicensed-site name (components/AltSitePage.tsx); never one near-identical page each.
       { source: "/:name(anime-world|animetoon)-alternatives", destination: "/anime-salt-alternatives", permanent: true },
+      // Bofuri's Kitsu slug spells "Iya" as "lya"; Bing had the "iya" spelling indexed and now gets a 404 (Nov 2026).
+      { source: "/:kind(anime|watch-order)/itai-no-wa-iya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu", destination: "/:kind/itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu", permanent: true },
       // Episode lists moved from ?page=n to /page/n so they can be cached.
       { source: "/anime/:slug/episodes", has: [{ type: "query", key: "page", value: "(?<p>[2-9]|[1-9][0-9]+)" }], destination: "/anime/:slug/episodes/page/:p", permanent: true },
     ];

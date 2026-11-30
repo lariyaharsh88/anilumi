@@ -35,7 +35,7 @@ function Row({ id, title, link, items, now }: { id: string; title: string; link:
             <li key={`${x.href}-${x.episode}`} className="w-[15.5rem] shrink-0 snap-start">
               <Link href={x.href} className="card group flex h-full items-center gap-3 p-2 pr-3 transition hover:border-violet/60">
                 <span className="relative h-[66px] w-[46px] shrink-0 overflow-hidden rounded-md bg-bg-2">
-                  {x.poster && <Image src={x.poster} alt="" fill sizes="46px" className="object-cover" />}
+                  {x.poster && <Image src={x.poster} alt={`${x.title} poster`} fill sizes="46px" className="object-cover" />}
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="line-clamp-2 text-sm font-semibold leading-snug text-ink group-hover:text-violet-2">{x.title}</span>

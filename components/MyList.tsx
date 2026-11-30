@@ -42,7 +42,7 @@ export default function MyList() {
   // on each update, which drops keyboard focus from the progress buttons.
   const row = (i: (typeof items)[number]) => (
     <li key={i.id} className="card flex items-center gap-3 p-3">
-      <div className="relative h-16 w-11 shrink-0 overflow-hidden rounded bg-bg-2">{i.poster && <Image src={i.poster} alt="" fill sizes="44px" className="object-cover" loading="eager" />}</div>
+      <div className="relative h-16 w-11 shrink-0 overflow-hidden rounded bg-bg-2">{i.poster && <Image src={i.poster} alt={`${i.title} poster`} fill sizes="44px" className="object-cover" loading="eager" />}</div>
       <div className="min-w-0 flex-1">
         <Link href={`/anime/${encodeURIComponent(i.slug)}`} className="line-clamp-1 font-semibold hover:text-violet">{i.title}</Link>
         {(i.listStatus || i.progress !== undefined) && (

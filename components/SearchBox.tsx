@@ -136,7 +136,7 @@ export default function SearchBox({ defaultValue = "", label = "Site search" }: 
               >
                 {h.icon ? <span aria-hidden className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-white/[.06] text-lg">{h.icon}</span> : <span className={`shrink-0 overflow-hidden bg-bg ${h.person ? "h-10 w-10 rounded-full" : "h-12 w-9 rounded"}`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {h.poster && <img src={h.poster} alt="" width={h.person ? 40 : 36} height={h.person ? 40 : 48} loading="lazy" className="h-full w-full object-cover object-top" />}
+                  {h.poster && <img src={h.poster} alt={h.person ? `${h.title} photo` : `${h.title} poster`} width={h.person ? 40 : 36} height={h.person ? 40 : 48} loading="lazy" className="h-full w-full object-cover object-top" />}
                   {!h.poster && h.person && <span aria-hidden className="grid h-full w-full place-items-center text-sm text-muted">🎙️</span>}
                 </span>}
                 <span className="min-w-0 flex-1">

@@ -78,7 +78,7 @@ export default function WrappedCard() {
         <p className="mt-2 text-3xl font-black leading-tight text-snow">{w.persona.title}</p>
         <p className="mt-1 text-sm text-ink/75">{w.persona.line}</p>
         <div className="mt-5 grid grid-cols-4 gap-2">
-          {posters.map((p) => <span key={p.id} className="relative aspect-[5/7] overflow-hidden rounded-lg bg-bg-2">{p.poster && <Image src={p.poster} alt="" fill sizes="100px" className="object-cover" />}</span>)}
+          {posters.map((p) => <span key={p.id} className="relative aspect-[5/7] overflow-hidden rounded-lg bg-bg-2">{p.poster && <Image src={p.poster} alt={`${p.title} poster`} fill sizes="100px" className="object-cover" />}</span>)}
         </div>
         <dl className="mt-6 grid grid-cols-2 gap-4">
           {[[hrs(w.minutesWatched), "watched"], [w.episodesWatched.toLocaleString("en-US"), "episodes"], [String(w.total), "shows on my list"], [hrs(w.minutesPlanned), "still to watch"]].map(([v, l]) => (

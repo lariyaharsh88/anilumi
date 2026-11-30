@@ -146,7 +146,7 @@ export default function HeroSpotlight({ items, children }: { items: Spot[]; chil
                         {/* The card's name is its own text: the title (for screen readers) plus the visible rank and score. */}
                         <span className="sr-only">{s.title}, </span>
                         {s.poster ? (
-                          <Image src={s.poster} alt="" fill sizes="(max-width: 640px) 160px, 250px" className="object-cover transition duration-500 group-hover:scale-105" priority={k === 0} loading={k === 0 ? undefined : Math.abs(k - i) <= 1 ? "eager" : "lazy"} />
+                          <Image src={s.poster} alt={`${s.title} poster`} fill sizes="(max-width: 640px) 160px, 250px" className="object-cover transition duration-500 group-hover:scale-105" priority={k === 0} loading={k === 0 ? undefined : Math.abs(k - i) <= 1 ? "eager" : "lazy"} />
                         ) : <div className="grid h-full place-items-center text-sm text-muted">No image</div>}
                         <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 to-transparent" />
                         {!on && <div className="absolute inset-0 bg-bg/35" aria-hidden />}

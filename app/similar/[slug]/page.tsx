@@ -164,7 +164,7 @@ export default async function SimilarPage({ params }: Props) {
                   <th className="w-28" />
                   {cmp.map((c, i) => (
                     <th key={c.anime.id} scope="col" className={`px-3 pb-2 pt-3 text-left align-bottom ${i === 0 ? "bg-violet/[.07]" : ""}`}>
-                      <span className="relative mb-1.5 block h-16 w-12 overflow-hidden rounded-lg bg-bg-2">{posterUrl(c.anime, "tiny") && <Image src={posterUrl(c.anime, "tiny")!} alt="" fill sizes="48px" className="object-cover" />}</span>
+                      <span className="relative mb-1.5 block h-16 w-12 overflow-hidden rounded-lg bg-bg-2">{posterUrl(c.anime, "tiny") && <Image src={posterUrl(c.anime, "tiny")!} alt={`${c.anime.title} poster`} fill sizes="48px" className="object-cover" />}</span>
                       {i === 0 ? <span className="text-sm font-semibold text-ink">{c.anime.title}</span> : <Link href={animePath(c.anime)} className="text-sm font-semibold text-ink hover:text-violet-2">{c.anime.title}</Link>}
                     </th>
                   ))}
