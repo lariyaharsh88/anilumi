@@ -1,0 +1,49 @@
+name: Static pages for other sites
+# Static copies of kundlijyoti.com's and harshonroads.com's sitemap pages (scripts/site-snapshot.mjs), deployed
+# with each site's front Worker (sites/<site>/wrangler.toml): Cloudflare serves those files without running a
+# Worker. Kept in this repo because it is public (free Actions minutes) and already holds the Cloudflare token.
+# The edge Worker's cron starts it at 18:35 and 23:35 UTC (00:05 and 05:05 IST, so the daily panchang, rashifal
+# and "today" pages are the new day's); the GitHub schedule below is the backup.
+# Needs CLOUDFLARE_API_TOKEN with Workers Scripts and Workers Routes on the kundlijyoti.com and harshonroads.com zones.
+on:
+  schedule:
+    - cron: "50 18 * * *"
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "kundlijyoti, harshonroads, or all"
+        default: all
+concurrency:
+  group: sites-static
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [kundlijyoti, harshonroads]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Skip sites not asked for
+        if: ${{ inputs.site && inputs.site != 'all' && inputs.site != matrix.site }}
+        run: echo "skip=1" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        if: ${{ !env.skip }}
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        if: ${{ !env.skip }}
+        with:
+          node-version: 22
+      - name: Save the pages
+        if: ${{ !env.skip }}
+        run: CONC=8 node scripts/site-snapshot.mjs ${{ matrix.site }}
+      - name: Deploy the front Worker with the pages
+        if: ${{ !env.skip }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4.152.0 deploy --config sites/${{ matrix.site }}/wrangler.toml

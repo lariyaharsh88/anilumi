@@ -19,3 +19,4 @@ public/version.json
 # Chrome Web Store package (npm run extension:zip)
 extension.zip
 static-out/
+sites/*/static-out/

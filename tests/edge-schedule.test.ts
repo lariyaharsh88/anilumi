@@ -11,13 +11,14 @@ test("edge cron: alerts every tick, AniList hourly, airing every 3 h, warm-up an
   assert.deepEqual(at("2026-11-06T03:05:00Z"), ["alerts.yml", "anilist-sync.yml", "airing.yml"]);
   assert.deepEqual(at("2026-11-06T06:35:00Z"), ["alerts.yml", "post.yml"]);
   assert.deepEqual(at("2026-11-06T20:35:00Z"), ["alerts.yml", "static.yml"]);
+  assert.deepEqual(at("2026-11-06T18:35:00Z"), ["alerts.yml", "sites-static.yml"]);
   assert.deepEqual(at("2026-11-06T05:35:00Z"), ["alerts.yml", "health.yml", "post.yml"]);
   assert.deepEqual(at("2026-11-06T06:05:00Z"), ["alerts.yml", "anilist-sync.yml", "airing.yml", "sitemap.yml", "release.yml"]);
   assert.deepEqual(at("2026-11-06T12:05:00Z"), ["alerts.yml", "anilist-sync.yml", "airing.yml", "release.yml"]);
   // Over a day: 48 alert runs, 24 AniList syncs, 8 airing snapshots, 4 warm-ups, 1 health check, 1 sitemap, 4 release checks, 17 channel posts.
   const day = Array.from({ length: 48 }, (_, i) => at(new Date(Date.UTC(2026, 10, 6, Math.floor(i / 2), i % 2 ? 35 : 5)).toISOString())).flat();
   const n = (f: string) => day.filter((x) => x === f).length;
-  assert.deepEqual([n("alerts.yml"), n("anilist-sync.yml"), n("airing.yml"), n("static.yml"), n("health.yml"), n("sitemap.yml"), n("release.yml"), n("post.yml")], [48, 24, 8, 1, 1, 1, 4, 17]);
+  assert.deepEqual([n("alerts.yml"), n("anilist-sync.yml"), n("airing.yml"), n("static.yml"), n("sites-static.yml"), n("health.yml"), n("sitemap.yml"), n("release.yml"), n("post.yml")], [48, 24, 8, 1, 2, 1, 1, 4, 17]);
 });
 
 test("edge cron: dispatches each due workflow on main, and nothing without a token", async () => {

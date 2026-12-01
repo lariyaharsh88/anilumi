@@ -1,0 +1,17 @@
+# kundlijyoti.com in front of the app Worker "kundlijyoti" (repo lariyaharsh88/kundlijyoti, deployed by Workers
+# Builds): static copies of the sitemap pages (scripts/site-snapshot.mjs kundlijyoti, made twice a day by
+# .github/workflows/sites-static.yml) are served free; everything else goes to the app. The app keeps its
+# workers.dev address: the snapshot reads fresh pages there.
+# Roll back: npx wrangler delete --config sites/kundlijyoti/wrangler.toml, then add kundlijyoti.com back as a
+# Custom Domain on the "kundlijyoti" Worker (dashboard: Workers > kundlijyoti > Domains).
+name = "kundlijyoti-edge"
+main = "../edge.js"
+compatibility_date = "2026-10-19"
+workers_dev = false
+services = [{ binding = "APP", service = "kundlijyoti" }]
+routes = [{ pattern = "kundlijyoti.com", custom_domain = true }]
+
+[assets]
+directory = "static-out"
+html_handling = "drop-trailing-slash"
+not_found_handling = "none"

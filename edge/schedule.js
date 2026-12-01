@@ -12,6 +12,8 @@ export const REPO = "lariyaharsh88/anilumi";
  *   airing      every 3 hours: next air times for airing shows
  *   static      daily at 20:35 UTC (02:05 IST): fresh static copies of the indexed pages (scripts/static-snapshot.mjs);
  *               replaced the 6-hourly warm-cache pass, whose renders were part of Nov 2026's bill
+ *   sites-static  daily at 18:35 and 23:35 UTC (00:05 and 05:05 IST): static pages for kundlijyoti.com and
+ *               harshonroads.com (.github/workflows/sites-static.yml)
  *   health      daily at 05:35 UTC (11:05 IST)
  *   sitemap     daily at 06:05 UTC: resubmit the sitemap to Google, changed URLs to IndexNow
  *   release     every 6 hours (:05); the workflow itself only releases once the last release is 48 hours old
@@ -26,6 +28,7 @@ export function dueWorkflows(date) {
   if (first) out.push("anilist-sync.yml");
   if (first && h % 3 === 0) out.push("airing.yml");
   if (!first && h === 20) out.push("static.yml");
+  if (!first && (h === 18 || h === 23)) out.push("sites-static.yml");
   if (!first && h === 5) out.push("health.yml");
   if (first && h === 6) out.push("sitemap.yml");
   if (first && h % 6 === 0) out.push("release.yml");

@@ -1,0 +1,20 @@
+# www.harshonroads.com and harshonroads.com in front of the app Worker "harshonroads" (repo
+# lariyaharsh88/final-harsh-on-roads): static copies of the sitemap pages (scripts/site-snapshot.mjs harshonroads,
+# .github/workflows/sites-static.yml) are served free; everything else goes to the app, which keeps its
+# workers.dev address for the snapshot.
+# Roll back: npx wrangler delete --config sites/harshonroads/wrangler.toml, then add both hostnames back as Custom
+# Domains on the "harshonroads" Worker.
+name = "harshonroads-edge"
+main = "../edge.js"
+compatibility_date = "2026-10-19"
+workers_dev = false
+services = [{ binding = "APP", service = "harshonroads" }]
+routes = [
+  { pattern = "www.harshonroads.com", custom_domain = true },
+  { pattern = "harshonroads.com", custom_domain = true },
+]
+
+[assets]
+directory = "static-out"
+html_handling = "drop-trailing-slash"
+not_found_handling = "none"
