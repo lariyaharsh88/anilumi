@@ -11,14 +11,16 @@
 // edge Worker and the app as before.
 //
 // Runs from .github/workflows/static.yml (daily, and after each release), then `wrangler deploy` uploads only the
-// files that changed. Usage: node scripts/static-snapshot.mjs [baseUrl]   (env: WARM_KEY, CONC=4, LIMIT, OUT)
-import { mkdirSync, writeFileSync, rmSync, readdirSync, statSync, copyFileSync, existsSync } from "node:fs";
+// files that changed. Usage: node scripts/static-snapshot.mjs [baseUrl]   (env: WARM_KEY, CONC=4, LIMIT, OUT, FULL=1)
+// Daily runs render only the pages due (dueToday) and keep the rest from the live static copies; FULL=1 renders all.
+import { mkdirSync, writeFileSync, rmSync, readdirSync, statSync, copyFileSync, existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const base = (process.argv[2] || "https://anilumi.in").replace(/\/$/, "");
 const OUT = process.env.OUT || "static-out";
 const CONC = Number(process.env.CONC) || 4;
 const LIMIT = Number(process.env.LIMIT) || Infinity;
+const FULL = process.env.FULL === "1" || process.env.FULL === "true"; // after a release: render every page
 const UA = "AniLumi static snapshot (+https://anilumi.in)";
 // The zone's bot rules let requests with the warm-up key through (Cloudflare custom rule 1).
 const headers = { "user-agent": UA, ...(process.env.WARM_KEY ? { "x-anilumi-warm": process.env.WARM_KEY } : {}) };
@@ -31,6 +33,20 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export const DYNAMIC = /^\/(top|best|genre|season\/\d{4}\/(winter|spring|summer|fall)$|short-anime|tonight|search|compare$|tier-list|quiz\/results|subscribed|unsubscribe|admin|my|api|embed|random$|__render)(\/|$)/;
 /** Whether a sitemap path gets a static copy. Pure. */
 export const snapshotted = (path) => !DYNAMIC.test(path) && !/\.[a-z0-9]+$/i.test(path) && !path.includes("?");
+
+/**
+ * Pages re-rendered every day: the hubs whose lists, dates and countdowns change daily, and the pages visitors open
+ * most (data/warm-priority.json `visitors`). Exported for tests.
+ */
+export const DAILY = /^\/($|hi\/hindi-dub|hindi-dub|tamil-dub|telugu-dub|dub-schedule|new-dubs|schedule|upcoming-seasons|anime-trailers|news|on-this-day|birthdays|season\/|what-anime-is-this$|anime-streaming-sites$|best-anime$|hype|trends)/;
+/** Stable 0-6 bucket for a path: each other page is re-rendered once a week, on its own day. Pure. */
+export const weekday = (path) => [...path].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 7;
+/**
+ * Whether a page is rendered today (FULL after a release: every page), or its current static copy is kept. A kept
+ * copy is read from anilumi.in itself, where Cloudflare serves it as a static file: no render, no Worker, no cost.
+ * Each render is ~0.5 s of Worker CPU; 2,000 a day would use the plan's whole monthly CPU allowance. Pure.
+ */
+export const dueToday = (path, day, full, daily = new Set()) => full || DAILY.test(path) || daily.has(path) || weekday(path) === day;
 
 async function get(url, tries = 3) {
   for (let i = 1; ; i++) {
@@ -68,20 +84,31 @@ async function main() {
 
   const builds = new Map(); // x-build -> pages
   const assets = new Set();
-  const tally = { saved: 0, skipped: 0, failed: 0 };
+  const tally = { saved: 0, rendered: 0, kept: 0, skipped: 0, failed: 0 };
+  // Day of the week in IST (the run starts ~02:05 IST), so each page's weekly turn is a fixed day.
+  const day = new Date(Date.now() + 5.5 * 3600_000).getUTCDay();
+  let visitors = new Set();
+  try { visitors = new Set(JSON.parse(readFileSync(new URL("../data/warm-priority.json", import.meta.url), "utf8")).visitors || []); } catch { /* none */ }
   const saved = [];
   let next = 0;
   async function worker() {
     while (next < paths.length) {
       const path = paths[next++];
       try {
-        const res = await get(`${base}/__render${path === "/" ? "/" : path}`);
+        let res = null, reused = false;
+        if (!dueToday(path, day, FULL, visitors)) {
+          // Today's copy is the one Cloudflare already serves as a static file, if there is one.
+          res = await get(`${base}${path}`);
+          if (res.status === 200 && res.headers.get("x-edge-cache") === "STATIC") reused = true;
+          else { await res.body?.cancel(); res = null; }
+        }
+        res ??= await get(`${base}/__render${path === "/" ? "/" : path}`);
         const type = res.headers.get("content-type") || "";
         if (res.status !== 200 || !type.includes("text/html")) { tally.skipped++; console.log(`skip ${res.status} ${path}`); await res.body?.cancel(); continue; }
         const html = await res.text();
         if (!html.includes("</html>")) { tally.failed++; console.log(`cut short ${path}`); continue; }
-        const build = res.headers.get("x-build") || "?";
-        builds.set(build, (builds.get(build) || 0) + 1);
+        const build = reused ? "kept" : res.headers.get("x-build") || "?";
+        if (reused) tally.kept++; else { tally.rendered++; builds.set(build, (builds.get(build) || 0) + 1); }
         saved.push({ path, build, html });
         // Script and style tags name /_next/static/…; the inline React payload names its chunks static/chunks/….
         for (const [, ref] of html.matchAll(/["'(](?:\/_next\/)?(static\/[^"'()\\\s]+?\.(?:js|css|woff2?|ttf|png|svg|jpg|webp))/g)) assets.add("/_next/" + ref);
@@ -95,15 +122,16 @@ async function main() {
   }
   await Promise.all(Array.from({ length: CONC }, worker));
 
-  // A release mid-run would mix builds: keep only the newest build's pages (the rest fall back to the app).
+  // A release mid-run would mix builds: keep only the newest build's renders (the rest fall back to the app). Kept
+  // copies carry their own build files, saved below like any page's.
   const [live] = [...builds].sort((a, b) => b[1] - a[1])[0] || ["?"];
-  let kept = 0;
+  let written = 0;
   for (const p of saved) {
-    if (p.build !== live) continue;
+    if (p.build !== live && p.build !== "kept") continue;
     write(fileFor(p.path), p.html);
-    kept++;
+    written++;
   }
-  console.log(`builds seen: ${JSON.stringify(Object.fromEntries(builds))}; kept ${kept} pages from ${live}`);
+  console.log(`builds seen: ${JSON.stringify(Object.fromEntries(builds))}; wrote ${written} pages (renders from ${live})`);
 
   // Build files the pages name, and the fonts and images their CSS names.
   const todo = [...assets];
@@ -127,12 +155,12 @@ async function main() {
   // The app's public files (icons, fonts, robots.txt, llms.txt…), minus files the app writes per build.
   copyDir("public", OUT, new Set(["version.json", "_headers"]));
   write(join(OUT, "_headers"), HEADERS);
-  write(join(OUT, "snapshot.json"), JSON.stringify({ build: live, pages: kept, at: new Date().toISOString() }));
+  write(join(OUT, "snapshot.json"), JSON.stringify({ build: live, pages: written, full: FULL, at: new Date().toISOString() }));
 
-  console.log(JSON.stringify({ ...tally, kept, live }));
+  console.log(JSON.stringify({ ...tally, written, live }));
   // Never ship a broken copy: below 80% of the expected pages, stop before the deploy step.
-  if (kept < paths.length * 0.8) {
-    console.error(`::error::only ${kept} of ${paths.length} pages saved; not deploying`);
+  if (written < paths.length * 0.8) {
+    console.error(`::error::only ${written} of ${paths.length} pages saved; not deploying`);
     process.exit(1);
   }
 }

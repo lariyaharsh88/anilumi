@@ -8,3 +8,19 @@ test("static snapshot: pages that read the query string or are per-visitor stay 
   for (const p of ["/top/rated", "/best/2026", "/genre/action", "/season/2026/fall", "/short-anime", "/tonight", "/search", "/compare", "/tier-list", "/quiz/results", "/subscribed", "/unsubscribe", "/admin", "/my", "/api/geo", "/embed/x", "/random", "/__render/x", "/feed.xml", "/sitemaps/anime.xml"])
     assert.equal(snapshotted(p), false, p);
 });
+
+import { dueToday, weekday } from "../scripts/static-snapshot.mjs";
+
+test("static snapshot: hubs daily, every other page once a week on a fixed day, everything after a release", () => {
+  for (const p of ["/", "/hindi-dub", "/hindi-dub/movies/doraemon", "/tamil-dub/best", "/hi/hindi-dub", "/schedule", "/season/2026/fall/india", "/birthdays/december/1"])
+    for (let d = 0; d < 7; d++) assert.equal(dueToday(p, d, false), true, `${p} day ${d}`);
+  const p = "/watch-order/naruto";
+  const days = [0, 1, 2, 3, 4, 5, 6].filter((d) => dueToday(p, d, false));
+  assert.deepEqual(days, [weekday(p)]);
+  assert.equal(dueToday(p, (weekday(p) + 1) % 7, true), true);
+  assert.equal(dueToday("/anime/naruto-shippuden", (weekday("/anime/naruto-shippuden") + 1) % 7, false, new Set(["/anime/naruto-shippuden"])), true);
+  // About a seventh of the long tail each day.
+  const tail = Array.from({ length: 700 }, (_, i) => `/anime/show-${i}`);
+  const today = tail.filter((x) => dueToday(x, 3, false)).length;
+  assert.ok(today > 60 && today < 140, String(today));
+});
