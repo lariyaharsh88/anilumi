@@ -55,10 +55,13 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const startsAt = Date.UTC(Number(year), START_MONTH[season] ?? 0, 1);
   const soon = !current && startsAt > Date.now() && startsAt - Date.now() <= 45 * 86400_000;
   const first = Number(page) > 1 ? null : await getSeason(Number(year), season as Season, 1, 20).catch(() => null);
-  const total = first?.total ?? 0;
   // The shows people know, by the names they search: AniList's English titles and popularity from the season preview
   // snapshot when it has the season, else Kitsu's most followed. Short names only, so the snippet keeps its point.
   const preview = previewSnapshot().seasons[`${year}-${season}`] ?? [];
+  // Kitsu's count, else the preview snapshot's: when the Kitsu call failed during a render, the cached page kept the
+  // fallback title ("Fall 2026 Anime – Full Season Chart") and lost the searched wording (live 2 Dec 2026, where
+  // Bing had it at #2 for "anime airing in fall 2026" with 596 impressions and no clicks over 3 months).
+  const total = first?.total || preview.length;
   const short = (t: string) => t.length <= 28;
   const tops = (preview.length
     ? [...preview].sort((a, b) => b.popularity - a.popularity).map((i) => i.title)

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import Link from "@/components/Link";
-import { SEASONS, cap, shiftSeason, animePath, type Season } from "@/lib/kitsu";
+import { SEASONS, cap, shiftSeason, animePath, previewInWindow, type Season } from "@/lib/kitsu";
 import { getSeasonPreview, premiereCalendar, previewSnapshot, type PreviewItem } from "@/lib/preview";
 import PageHero from "@/components/PageHero";
 import Faq, { type FaqItem } from "@/components/Faq";
@@ -47,7 +47,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: items.length >= 5 ? fitTitle([`${cap(s)} ${y} Anime: ${items.length} Shows, Release Dates & Most Anticipated`, `${cap(s)} ${y} Anime: ${items.length} Shows & Release Dates`]) : fitTitle([`${cap(s)} ${y} Anime Preview: Every New Show, Sequel & Premiere Date`, `${cap(s)} ${y} Anime Preview: New Shows & Premiere Dates`]),
     description: fitDescription(`${items.length} ${cap(s)} ${y} anime (${MONTHS[s]} ${y}) with premiere dates, studios and which are sequels${top.length ? `: ${top.join(", ")} and more` : ""}.`),
     alternates: { canonical: `/season/${y}/${s}/preview` },
-    ...(items.length >= 5 ? {} : { robots: { index: false } }),
+    // Indexed only for the seasons the sitemap lists (this one and the next two) and with enough confirmed shows.
+    ...(items.length >= 5 && previewInWindow(y, s) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 

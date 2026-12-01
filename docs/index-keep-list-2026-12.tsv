@@ -1,0 +1,2163 @@
+decision	path	why kept
+KEEP	/hi	hub/researched type
+KEEP	/hindi-dub	bing 9396, bing shown, visits 2092, hub/researched type
+KEEP	/hi/hindi-dub	bing 2135, bing shown, visits 590, hub/researched type
+KEEP	/new-dubs	visits 29, hub/researched type
+KEEP	/tamil-dub	visits 399, hub/researched type
+KEEP	/telugu-dub	visits 181, hub/researched type
+KEEP	/hindi-dub/crunchyroll	visits 117, hub/researched type
+KEEP	/hindi-dub/muse-india	visits 6, hub/researched type
+KEEP	/hindi-dub/youtube	visits 95, hub/researched type
+KEEP	/hindi-dub/netflix	visits 20, hub/researched type
+KEEP	/hindi-dub/prime-video	visits 12, hub/researched type
+KEEP	/hindi-dub/jiohotstar	visits 9, hub/researched type
+KEEP	/hindi-dub/mx-player	visits 20, hub/researched type
+KEEP	/hindi-dub/sony-yay	visits 7, hub/researched type
+KEEP	/hindi-dub/cartoon-network	visits 5, hub/researched type
+KEEP	/hindi-dub/hungama	hub/researched type
+KEEP	/hindi-dub/disney-channel	visits 4, hub/researched type
+KEEP	/hindi-dub/nickelodeon	hub/researched type
+KEEP	/hindi-dub/kids-tv	hub/researched type
+KEEP	/anime/attack-on-titan/hindi-dub	bing 136, visits 43, hub/researched type
+KEEP	/anime/boku-no-hero-academia/hindi-dub	bing 25, visits 11, hub/researched type
+KEEP	/anime/one-punch-man/hindi-dub	bing 25, visits 13, hub/researched type
+KEEP	/anime/death-note/hindi-dub	visits 44, hub/researched type
+KEEP	/anime/fullmetal-alchemist-brotherhood/hindi-dub	hub/researched type
+KEEP	/anime/fullmetal-alchemist/hindi-dub	hub/researched type
+KEEP	/anime/kimi-no-na-wa/hindi-dub	visits 7, hub/researched type
+KEEP	/anime/hunter-x-hunter-2011/hindi-dub	visits 14, hub/researched type
+KEEP	/anime/kimetsu-no-yaiba/hindi-dub	bing 66, visits 49, hub/researched type
+KEEP	/anime/one-piece/hindi-dub	bing 11, visits 98, hub/researched type
+KEEP	/anime/spirited-away/hindi-dub	hub/researched type
+KEEP	/anime/ansatsu-kyoushitsu-tv/hindi-dub	visits 3, hub/researched type
+KEEP	/anime/haikyuu/hindi-dub	visits 8, hub/researched type
+KEEP	/anime/jujutsu-kaisen/hindi-dub	visits 71, hub/researched type
+KEEP	/anime/shigatsu-wa-kimi-no-uso/hindi-dub	visits 7, hub/researched type
+KEEP	/anime/naruto/hindi-dub	bing 288, visits 188, hub/researched type
+KEEP	/anime/sword-art-online/hindi-dub	visits 5, hub/researched type
+KEEP	/anime/code-geass-lelouch-of-the-rebellion/hindi-dub	visits 10, hub/researched type
+KEEP	/anime/tokyo-ghoul/hindi-dub	visits 3, hub/researched type
+KEEP	/anime/howl-s-moving-castle/hindi-dub	hub/researched type
+KEEP	/anime/shokugeki-no-souma/hindi-dub	hub/researched type
+KEEP	/anime/mob-psycho-100/hindi-dub	hub/researched type
+KEEP	/anime/re-zero-kara-hajimeru-isekai-seikatsu/hindi-dub	visits 5, hub/researched type
+KEEP	/anime/princess-mononoke/hindi-dub	hub/researched type
+KEEP	/anime/my-neighbor-totoro/hindi-dub	hub/researched type
+KEEP	/anime/fairy-tail/hindi-dub	visits 19, hub/researched type
+KEEP	/anime/dr-stone/hindi-dub	hub/researched type
+KEEP	/anime/kono-subarashii-sekai-ni-shukufuku-wo/hindi-dub	visits 3, hub/researched type
+KEEP	/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen/hindi-dub	visits 5, hub/researched type
+KEEP	/anime/bleach/hindi-dub	bing 92, visits 38, hub/researched type
+KEEP	/anime/black-clover-tv/hindi-dub	visits 55, hub/researched type
+KEEP	/anime/gintama/hindi-dub	hub/researched type
+KEEP	/anime/darling-in-the-franxx/hindi-dub	hub/researched type
+KEEP	/anime/dragon-ball/hindi-dub	visits 23, hub/researched type
+KEEP	/anime/tokyo-revengers/hindi-dub	visits 61, hub/researched type
+KEEP	/anime/black-butler/hindi-dub	hub/researched type
+KEEP	/anime/spy-x-family/hindi-dub	visits 10, hub/researched type
+KEEP	/anime/zankyou-no-terror/hindi-dub	hub/researched type
+KEEP	/anime/tenki-no-ko-weathering-with-you/hindi-dub	hub/researched type
+KEEP	/anime/vinland-saga/hindi-dub	visits 3, hub/researched type
+KEEP	/anime/horimiya/hindi-dub	visits 5, hub/researched type
+KEEP	/anime/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-tv/hindi-dub	bing 11, visits 20, hub/researched type
+KEEP	/anime/chainsaw-man/hindi-dub	hub/researched type
+KEEP	/anime/mushoku-tensei-isekai-ittara-honki-dasu/hindi-dub	visits 8, hub/researched type
+KEEP	/anime/pokemon/hindi-dub	visits 24, hub/researched type
+KEEP	/anime/detective-conan/hindi-dub	visits 6, hub/researched type
+KEEP	/anime/sono-bisque-doll-wa-koi-wo-suru/hindi-dub	hub/researched type
+KEEP	/anime/kanojo-okarishimasu/hindi-dub	visits 6, hub/researched type
+KEEP	/anime/arifureta-shokugyou-de-sekai-saikyou/hindi-dub	visits 7, hub/researched type
+KEEP	/anime/solo-leveling/hindi-dub	visits 29, hub/researched type
+KEEP	/anime/blue-lock/hindi-dub	hub/researched type
+KEEP	/anime/kaijuu-8-gou/hindi-dub	hub/researched type
+KEEP	/anime/suzume-no-tojimari/hindi-dub	hub/researched type
+KEEP	/anime/baki-ona/hindi-dub	visits 5, hub/researched type
+KEEP	/anime/oemojisangjuui/hindi-dub	hub/researched type
+KEEP	/anime/wind-breaker/hindi-dub	hub/researched type
+KEEP	/anime/crayon-shin-chan/hindi-dub	visits 28, hub/researched type
+KEEP	/anime/beyblade-burst/hindi-dub	visits 6, hub/researched type
+KEEP	/anime/gachiakuta/hindi-dub	hub/researched type
+KEEP	/anime/doraemon-2005/hindi-dub	visits 72, hub/researched type
+KEEP	/anime/temppal-item-no-chikara/hindi-dub	visits 4, hub/researched type
+KEEP	/anime/attack-on-titan/tamil-dub	visits 8, hub/researched type
+KEEP	/anime/boku-no-hero-academia/tamil-dub	hub/researched type
+KEEP	/anime/one-punch-man/tamil-dub	hub/researched type
+KEEP	/anime/death-note/tamil-dub	hub/researched type
+KEEP	/anime/fullmetal-alchemist-brotherhood/tamil-dub	hub/researched type
+KEEP	/anime/kimetsu-no-yaiba/tamil-dub	visits 13, hub/researched type
+KEEP	/anime/one-piece/tamil-dub	visits 10, hub/researched type
+KEEP	/anime/ansatsu-kyoushitsu-tv/tamil-dub	hub/researched type
+KEEP	/anime/haikyuu/tamil-dub	hub/researched type
+KEEP	/anime/jujutsu-kaisen/tamil-dub	visits 4, hub/researched type
+KEEP	/anime/naruto/tamil-dub	bing 19, visits 35, hub/researched type
+KEEP	/anime/sword-art-online/tamil-dub	hub/researched type
+KEEP	/anime/tokyo-ghoul/tamil-dub	hub/researched type
+KEEP	/anime/mob-psycho-100/tamil-dub	hub/researched type
+KEEP	/anime/dr-stone/tamil-dub	hub/researched type
+KEEP	/anime/kono-subarashii-sekai-ni-shukufuku-wo/tamil-dub	hub/researched type
+KEEP	/anime/tensei-shitara-slime-datta-ken/tamil-dub	hub/researched type
+KEEP	/anime/tate-no-yuusha-no-nariagari/tamil-dub	hub/researched type
+KEEP	/anime/jojo-s-bizarre-adventure-2012/tamil-dub	hub/researched type
+KEEP	/anime/black-clover-tv/tamil-dub	visits 6, hub/researched type
+KEEP	/anime/darling-in-the-franxx/tamil-dub	hub/researched type
+KEEP	/anime/dragon-ball/tamil-dub	visits 3, hub/researched type
+KEEP	/anime/overlord/tamil-dub	hub/researched type
+KEEP	/anime/black-butler/tamil-dub	hub/researched type
+KEEP	/anime/spy-x-family/tamil-dub	hub/researched type
+KEEP	/anime/attack-on-titan/telugu-dub	visits 6, hub/researched type
+KEEP	/anime/boku-no-hero-academia/telugu-dub	hub/researched type
+KEEP	/anime/one-punch-man/telugu-dub	hub/researched type
+KEEP	/anime/death-note/telugu-dub	visits 3, hub/researched type
+KEEP	/anime/fullmetal-alchemist-brotherhood/telugu-dub	hub/researched type
+KEEP	/anime/kimetsu-no-yaiba/telugu-dub	visits 4, hub/researched type
+KEEP	/anime/one-piece/telugu-dub	visits 5, hub/researched type
+KEEP	/anime/ansatsu-kyoushitsu-tv/telugu-dub	hub/researched type
+KEEP	/anime/haikyuu/telugu-dub	hub/researched type
+KEEP	/anime/jujutsu-kaisen/telugu-dub	hub/researched type
+KEEP	/anime/naruto/telugu-dub	visits 21, hub/researched type
+KEEP	/anime/sword-art-online/telugu-dub	hub/researched type
+KEEP	/anime/tokyo-ghoul/telugu-dub	hub/researched type
+KEEP	/anime/mob-psycho-100/telugu-dub	hub/researched type
+KEEP	/anime/dr-stone/telugu-dub	hub/researched type
+KEEP	/anime/kono-subarashii-sekai-ni-shukufuku-wo/telugu-dub	hub/researched type
+KEEP	/anime/tensei-shitara-slime-datta-ken/telugu-dub	hub/researched type
+KEEP	/anime/tate-no-yuusha-no-nariagari/telugu-dub	hub/researched type
+KEEP	/anime/jojo-s-bizarre-adventure-2012/telugu-dub	hub/researched type
+KEEP	/anime/black-clover-tv/telugu-dub	visits 9, hub/researched type
+KEEP	/anime/darling-in-the-franxx/telugu-dub	hub/researched type
+KEEP	/anime/dragon-ball/telugu-dub	hub/researched type
+KEEP	/anime/overlord/telugu-dub	hub/researched type
+KEEP	/anime/black-butler/telugu-dub	hub/researched type
+KEEP	/anime/spy-x-family/telugu-dub	hub/researched type
+KEEP	/tamil-dub/crunchyroll	hub/researched type
+KEEP	/tamil-dub/muse-india	hub/researched type
+KEEP	/tamil-dub/netflix	hub/researched type
+KEEP	/telugu-dub/crunchyroll	visits 4, hub/researched type
+KEEP	/telugu-dub/muse-india	hub/researched type
+KEEP	/telugu-dub/netflix	hub/researched type
+KEEP	/tamil-dub/best	hub/researched type
+KEEP	/telugu-dub/best	hub/researched type
+KEEP	/anime/Black-Clover-Season-2/hindi-dub	hub/researched type
+KEEP	/anime/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu/hindi-dub	hub/researched type
+KEEP	/anime/nanatsu-no-taizai/hindi-dub	hub/researched type
+KEEP	/anime/koe-no-katachi/hindi-dub	hub/researched type
+KEEP	/anime/no-game-no-life/hindi-dub	hub/researched type
+KEEP	/anime/steins-gate/hindi-dub	hub/researched type
+KEEP	/anime/yakusoku-no-neverland/hindi-dub	hub/researched type
+KEEP	/anime/toradora/hindi-dub	hub/researched type
+KEEP	/anime/noragami/hindi-dub	hub/researched type
+KEEP	/anime/boku-dake-ga-inai-machi/hindi-dub	hub/researched type
+KEEP	/anime/kiseijuu/hindi-dub	hub/researched type
+KEEP	/anime/cowboy-bebop/hindi-dub	hub/researched type
+KEEP	/anime/violet-evergarden/hindi-dub	hub/researched type
+KEEP	/anime/fate-zero/hindi-dub	hub/researched type
+KEEP	/anime/angel-beats/hindi-dub	hub/researched type
+KEEP	/anime/tengen-toppa-gurren-lagann/hindi-dub	hub/researched type
+KEEP	/anime/anohana-the-flower-we-saw-that-day/hindi-dub	hub/researched type
+KEEP	/anime/psycho-pass/hindi-dub	hub/researched type
+KEEP	/anime/death-parade/hindi-dub	hub/researched type
+KEEP	/anime/mirai-nikki-tv/hindi-dub	hub/researched type
+KEEP	/anime/kill-la-kill/hindi-dub	hub/researched type
+KEEP	/anime/wolf-children/hindi-dub	hub/researched type
+KEEP	/anime/ao-no-exorcist/hindi-dub	hub/researched type
+KEEP	/anime/bakemonogatari/hindi-dub	hub/researched type
+KEEP	/anime/ouran-koukou-host-club/hindi-dub	hub/researched type
+KEEP	/anime/clannad/hindi-dub	hub/researched type
+KEEP	/anime/neon-genesis-evangelion/hindi-dub	hub/researched type
+KEEP	/anime/the-devil-is-a-part-timer/hindi-dub	hub/researched type
+KEEP	/anime/soul-eater/hindi-dub	hub/researched type
+KEEP	/anime/akame-ga-kill/hindi-dub	hub/researched type
+KEEP	/anime/durarara/hindi-dub	hub/researched type
+KEEP	/anime/seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-wo-minai/hindi-dub	hub/researched type
+KEEP	/hindi-dub/this-week	visits 28, hub/researched type
+KEEP	/hindi-dub/movies	bing 16, visits 47, hub/researched type
+KEEP	/hindi-dub/best	visits 22, hub/researched type
+KEEP	/hindi-dub/movies/doraemon	bing 1453, visits 242, hub/researched type
+KEEP	/tamil-dub/movies/doraemon	visits 29, hub/researched type
+KEEP	/telugu-dub/movies/doraemon	visits 48, hub/researched type
+KEEP	/hindi-dub/movies/shinchan	bing 542, visits 128, hub/researched type
+KEEP	/tamil-dub/movies/shinchan	visits 28, hub/researched type
+KEEP	/telugu-dub/movies/shinchan	visits 14, hub/researched type
+KEEP	/hindi-dub/movies/pokemon	visits 11, hub/researched type
+KEEP	/hindi-dub/movies/dragon-ball	visits 6, hub/researched type
+KEEP	/tamil-dub/movies/dragon-ball	hub/researched type
+KEEP	/telugu-dub/movies/dragon-ball	hub/researched type
+KEEP	/hindi-dub/movies/naruto	visits 18, hub/researched type
+KEEP	/anime-streaming-sites	bing 994, visits 93, hub/researched type
+KEEP	/hianime-alternatives	hub/researched type
+KEEP	/free-anime-websites	visits 77, hub/researched type
+KEEP	/anime-salt-alternatives	visits 32, hub/researched type
+KEEP	/download-anime-in-hindi	bing 59, visits 49, hub/researched type
+KEEP	/crunchyroll-price-india	visits 3, hub/researched type
+KEEP	/crunchyroll-price	hub/researched type
+KEEP	/funimation	hub/researched type
+KEEP	/hi/anime/attack-on-titan	visits 6
+KEEP	/hi/anime/naruto	visits 12
+KEEP	/hi/anime/one-piece	visits 15
+NOINDEX	/hi/anime/boku-no-hero-academia	
+KEEP	/hi/anime/kimetsu-no-yaiba	visits 19
+KEEP	/hi/anime/jujutsu-kaisen	visits 14
+NOINDEX	/hi/anime/fullmetal-alchemist-brotherhood	
+NOINDEX	/hi/anime/fullmetal-alchemist	
+NOINDEX	/hi/anime/hunter-x-hunter-2011	
+KEEP	/hi/anime/dragon-ball	visits 4
+KEEP	/hi/anime/sword-art-online	visits 3
+NOINDEX	/hi/anime/re-zero-kara-hajimeru-isekai-seikatsu	
+NOINDEX	/hi/anime/haikyuu	
+NOINDEX	/hi/anime/tokyo-ghoul	
+KEEP	/hi/anime/bleach	visits 5
+KEEP	/hi/anime/mob-psycho-100	visits 3
+NOINDEX	/hi/anime/overlord	
+NOINDEX	/hi/anime/kono-subarashii-sekai-ni-shukufuku-wo	
+NOINDEX	/hi/anime/sousou-no-frieren	
+KEEP	/hi/anime/spy-x-family	visits 7
+NOINDEX	/hi/anime/chainsaw-man	
+NOINDEX	/hi/anime/vinland-saga	
+NOINDEX	/hi/anime/code-geass-lelouch-of-the-rebellion	
+NOINDEX	/hi/anime/jojo-s-bizarre-adventure-2012	
+NOINDEX	/hi/anime/gintama	
+NOINDEX	/hi/anime/fairy-tail	
+NOINDEX	/hi/anime/mushoku-tensei-isekai-ittara-honki-dasu	
+NOINDEX	/hi/anime/tensei-shitara-slime-datta-ken	
+NOINDEX	/hi/anime/tate-no-yuusha-no-nariagari	
+KEEP	/hi/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen	visits 4
+NOINDEX	/hi/anime/solo-leveling	
+NOINDEX	/hi/anime/dr-stone	
+NOINDEX	/hi/anime/blue-lock	
+KEEP	/hi/anime/tokyo-revengers	visits 31
+NOINDEX	/hi/anime/one-punch-man	
+NOINDEX	/hi/anime/black-butler	
+NOINDEX	/hi/anime/ansatsu-kyoushitsu-tv	
+NOINDEX	/hi/anime/shokugeki-no-souma	
+KEEP	/hi/anime/black-clover-tv	visits 12
+NOINDEX	/hi/anime/log-horizon	
+NOINDEX	/hi/anime/mahoutsukai-no-yome	
+NOINDEX	/hi/anime/yuri-on-ice	
+NOINDEX	/hi/anime/ghost-in-the-shell-stand-alone-complex	
+NOINDEX	/hi/anime/trigun	
+KEEP	/hi/anime/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-tv	visits 4
+NOINDEX	/hi/anime/goblin-slayer	
+NOINDEX	/hi/anime/sk8	
+NOINDEX	/hi/anime/dragon-ball-z-movie-14-kami-to-kami	
+NOINDEX	/hi/anime/masamune-kun-no-revenge	
+KEEP	/hi/anime/death-note	visits 4
+NOINDEX	/hi/anime/darling-in-the-franxx	
+NOINDEX	/hi/anime/hataraku-saibou-tv	
+NOINDEX	/hi/anime/tower-of-god	
+NOINDEX	/hi/anime/detective-conan	
+NOINDEX	/hi/anime/kanojo-okarishimasu	
+NOINDEX	/hi/anime/arifureta-shokugyou-de-sekai-saikyou	
+NOINDEX	/hi/anime/mononoke	
+NOINDEX	/hi/anime/gantz	
+NOINDEX	/hi/anime/mairimashita-iruma-kun	
+NOINDEX	/hi/anime/ousama-ranking	
+NOINDEX	/hi/anime/ranma-nettou-hen	
+NOINDEX	/hi/anime/tsuki-ga-michibiku-isekai-douchuu	
+KEEP	/birthdays	visits 23, hub/researched type
+KEEP	/birthdays/january	hub/researched type
+KEEP	/birthdays/february	hub/researched type
+KEEP	/birthdays/march	hub/researched type
+KEEP	/birthdays/april	hub/researched type
+KEEP	/birthdays/may	hub/researched type
+KEEP	/birthdays/june	hub/researched type
+KEEP	/birthdays/july	visits 3, hub/researched type
+KEEP	/birthdays/august	hub/researched type
+KEEP	/birthdays/september	visits 3, hub/researched type
+KEEP	/birthdays/october	hub/researched type
+KEEP	/birthdays/november	visits 10, hub/researched type
+KEEP	/birthdays/december	visits 6, hub/researched type
+KEEP	/on-this-day	hub/researched type
+KEEP	/characters	visits 41, hub/researched type
+KEEP	/characters/naruto-vs-luffy	hub/researched type
+KEEP	/characters/luffy-vs-kaido	hub/researched type
+KEEP	/characters/luffy-vs-katakuri	hub/researched type
+KEEP	/characters/gojo-vs-sukuna	hub/researched type
+KEEP	/characters/naruto-vs-sasuke	hub/researched type
+KEEP	/characters/madara-vs-naruto	hub/researched type
+KEEP	/characters/itachi-vs-sasuke	hub/researched type
+KEEP	/characters/gojo-vs-toji	hub/researched type
+KEEP	/characters/yuji-vs-sukuna	hub/researched type
+KEEP	/characters/goku-vs-saitama	hub/researched type
+KEEP	/characters/goku-vs-naruto	hub/researched type
+KEEP	/characters/blood-type	hub/researched type
+KEEP	/characters/blood-type/a	hub/researched type
+KEEP	/characters/blood-type/b	hub/researched type
+KEEP	/characters/blood-type/o	hub/researched type
+KEEP	/characters/blood-type/ab	hub/researched type
+KEEP	/character/jujutsu-kaisen-satoru-gojou/powers	hub/researched type
+KEEP	/character/goku-son/powers	hub/researched type
+KEEP	/character/naruto-uzumaki/powers	hub/researched type
+KEEP	/character/luffy-monkey-d/powers	hub/researched type
+KEEP	/character/jujutsu-kaisen-sukuna/powers	hub/researched type
+KEEP	/character/sung-jin-woo/powers	hub/researched type
+KEEP	/character/itachi-uchiha/powers	hub/researched type
+KEEP	/character/jujutsu-kaisen-satoru-gojou	search-demand list
+KEEP	/character/luffy-monkey-d	search-demand list
+KEEP	/character/naruto-uzumaki	google
+KEEP	/character/goku-son	search-demand list
+KEEP	/character/katsuki-bakugou	bing 58, google
+KEEP	/character/jujutsu-kaisen-megumi-fushiguro	search-demand list
+KEEP	/character/nezuko-kamado	search-demand list
+KEEP	/character/zoro-roronoa	search-demand list
+KEEP	/character/jujutsu-kaisen-yuji-itadori	google
+KEEP	/character/sasuke-uchiha	search-demand list
+KEEP	/character/light-yagami	google
+KEEP	/character/tanjirou-kamado	search-demand list
+KEEP	/character/izuku-midoriya	bing 95
+KEEP	/character/nami	search-demand list
+KEEP	/character/jujutsu-kaisen-touji-fushiguro	search-demand list
+KEEP	/character/vegeta	google
+KEEP	/character/shinobu-kochou	search-demand list
+KEEP	/character/jujutsu-kaisen-sukuna	search-demand list
+KEEP	/character/sanji	search-demand list
+KEEP	/character/kakashi-hatake	google
+KEEP	/character/suguru-geto	search-demand list
+KEEP	/character/chainsaw-man-denji	search-demand list
+KEEP	/character/mitsuri-kanroji	search-demand list
+KEEP	/character/chainsaw-man-reze	search-demand list
+KEEP	/character/mikasa-ackerman	google
+KEEP	/character/levi	google
+KEEP	/character/maki-zen-in	search-demand list
+KEEP	/character/itachi-uchiha	search-demand list
+KEEP	/character/tornado	search-demand list
+KEEP	/character/all-might	google
+KEEP	/character/chainsaw-man-makima	search-demand list
+KEEP	/character/jujutsu-kaisen-choso	search-demand list
+KEEP	/character/ichigo-kurosaki	search-demand list
+KEEP	/character/jujutsu-kaisen-nobara-kugisaki	google
+KEEP	/character/zenitsu-agatsuma	search-demand list
+KEEP	/character/kyoujurou-rengoku	search-demand list
+KEEP	/character/jujutsu-kaisen-kento-nanami	search-demand list
+KEEP	/character/shouta-aizawa	search-demand list
+KEEP	/character/l-lawliet	google
+KEEP	/character/kurapika	google
+KEEP	/character/chainsaw-man-aki-hayakawa	search-demand list
+KEEP	/character/hinata-hyuuga	search-demand list
+KEEP	/character/jujutsu-kaisen-yuta-okkotsu	search-demand list
+KEEP	/character/killua-zoldyck	google
+KEEP	/character/inosuke-hashibira	search-demand list
+KEEP	/character/rukia-kuchiki	google
+KEEP	/character/edward-elric	search-demand list
+KEEP	/character/eijirou-kirishima	search-demand list
+KEEP	/character/shanks	search-demand list
+KEEP	/character/yor-forger	search-demand list
+KEEP	/character/loid-forger	search-demand list
+KEEP	/character/dabi	search-demand list
+KEEP	/character/giyuu-tomioka	search-demand list
+KEEP	/character/kiyotaka-ayanokouji	search-demand list
+KEEP	/character/tomura-shigaraki	google
+KEEP	/character/jotaro-kujo	search-demand list
+KEEP	/character/hisoka	search-demand list
+KEEP	/character/saitama	google
+KEEP	/character/eren-jager	google
+KEEP	/character/yoichi-isagi	search-demand list
+KEEP	/character/johnny-joestar	search-demand list
+KEEP	/character/osamu-dazai-5df9c678-bb69-4154-84e6-62ec3186738c	google
+KEEP	/character/shouto-todoroki	search-demand list
+KEEP	/character/joseph-joestar	search-demand list
+KEEP	/character/asuta-sutaria	search-demand list
+KEEP	/character/seishiro-nagi	search-demand list
+KEEP	/character/tobio-kageyama	google
+KEEP	/character/jiraiya	search-demand list
+KEEP	/character/rias-gremory	google
+KEEP	/character/yoruichi-shihouin	search-demand list
+KEEP	/character/meguru-bachira	search-demand list
+KEEP	/character/guts	search-demand list
+KEEP	/character/sousuke-aizen	search-demand list
+KEEP	/character/thorfinn	search-demand list
+KEEP	/character/chuuya-nakahara	search-demand list
+KEEP	/character/jujutsu-kaisen-toge-inumaki	search-demand list
+KEEP	/character/tengen-uzui	search-demand list
+KEEP	/character/gyro-zeppeli	search-demand list
+KEEP	/character/abengane	google
+KEEP	/character/accelerator	google
+KEEP	/character/agon	google
+KEEP	/character/ai-haibara	google
+KEEP	/character/akemi-homura	google
+KEEP	/character/akiha	google
+KEEP	/character/akira-hayama	google
+KEEP	/character/alexander-anderson	google
+KEEP	/character/arataka-reigen	google
+KEEP	/character/asahi-azumane	google
+KEEP	/character/ayu	google
+KEEP	/character/benimaru-d2d3ecad-8be4-4e0e-b8c3-6f2d73ab000d	google
+KEEP	/character/bertolt-hoover	google
+KEEP	/character/bishamon	google
+KEEP	/character/black-star	google
+KEEP	/character/bollard	google
+KEEP	/character/calcifer	google
+KEEP	/character/caynz	google
+KEEP	/character/chikara-ennoshita	google
+KEEP	/character/eijun-sawamura	google
+KEEP	/character/envy	google
+KEEP	/character/erina-nakiri	google
+KEEP	/character/franky	google
+KEEP	/character/genos	google
+KEEP	/character/gintoki-sakata	bing 3, google
+KEEP	/character/gliese	google
+KEEP	/character/gray-fullbuster	google
+KEEP	/character/greed	google
+KEEP	/character/hajime-nagumo	google
+KEEP	/character/haku-e244892b-b626-4c5f-a509-b7c600052bf3	google
+KEEP	/character/haru-yoshida	google
+KEEP	/character/haruhi-suzumiya	google
+KEEP	/character/hei	google
+KEEP	/character/howl	google
+KEEP	/character/inori-yuzuriha	google
+KEEP	/character/isaac-dian	google
+KEEP	/character/juliet-persia	google
+KEEP	/character/kaoru-yamazaki	google
+KEEP	/character/karma-akabane	google
+KEEP	/character/kaworu-nagisa	google
+KEEP	/character/kazu-ishi	google
+KEEP	/character/ken-kaneki	bing 8, google, bing shown
+KEEP	/character/kenny-ackerman	google
+KEEP	/character/ki-ja	google
+KEEP	/character/kirei-kotomine	google
+KEEP	/character/koutaro-bokuto	google
+KEEP	/character/lelouch-lamperouge	google
+KEEP	/character/lucy-maud-montgomery	google
+KEEP	/character/mamoru-endou	google
+KEEP	/character/markl	google
+KEEP	/character/megumi-katou	google
+KEEP	/character/meiko-honma	google
+KEEP	/character/meliodas	google
+KEEP	/character/mikazuki-augus	google
+KEEP	/character/mikuru-asahina	google
+KEEP	/character/minako-aino	google
+KEEP	/character/mio-akiyama	google
+KEEP	/character/misaki-nakahara	google
+KEEP	/character/misato-katsuragi	google
+KEEP	/character/mohammed-avdol	google
+KEEP	/character/nagito-komaeda	google
+KEEP	/character/nanachi	google
+KEEP	/character/natsu-dragneel	google
+KEEP	/character/nicholas-d-wolfwood	google
+KEEP	/character/nobume-imai	google
+KEEP	/character/origami-tobiichi	google
+KEEP	/character/orihime-inoue	google
+KEEP	/character/phosphophyllite	google
+KEEP	/character/rachel-gardner	google
+KEEP	/character/rei-kiriyama	google
+KEEP	/character/reiner-braun	google
+KEEP	/character/rin-okumura	google
+KEEP	/character/rin-tohsaka	google
+KEEP	/character/rintarou-okabe	google
+KEEP	/character/rory-mercury	google
+KEEP	/character/ryuk	google
+KEEP	/character/sakura-haruno	google
+KEEP	/character/sakura-kinomoto	google
+KEEP	/character/sawako-kuronuma	google
+KEEP	/character/sayaka-miki	google
+KEEP	/character/seto-kaiba	google
+KEEP	/character/shidou-itsuka	google
+KEEP	/character/shinji-ikari	google
+KEEP	/character/shinya-hiiragi	google
+KEEP	/character/shirou-fujimoto	google
+KEEP	/character/suguha-kirigaya	google
+KEEP	/character/suzaku-kururugi	google
+KEEP	/character/sweet-mask	google
+KEEP	/character/tachikoma	google
+KEEP	/character/taiga-kagami	google
+KEEP	/character/tomoe-5	google
+KEEP	/character/tomoyo-daidouji	google
+KEEP	/character/totoro	google
+KEEP	/character/touka-kirishima	google
+KEEP	/character/touta-matsuda	google
+KEEP	/character/utena-tenjou	google
+KEEP	/character/vincent-law	google
+KEEP	/character/yato	google
+KEEP	/character/yui-hirasawa	google
+KEEP	/character/yuuko-aioi	google
+KEEP	/character/miwako-sakurada	bing 1, bing shown
+KEEP	/watch-order	visits 5, hub/researched type
+KEEP	/watch-order/attack-on-titan	bing 1, google, bing shown, visits 11, hand-checked order
+KEEP	/watch-order/naruto	google, visits 3, hand-checked order
+KEEP	/watch-order/one-piece	google, visits 7, hand-checked order
+KEEP	/watch-order/boku-no-hero-academia	visits 3, hand-checked order
+KEEP	/watch-order/kimetsu-no-yaiba	bing 135, bing shown, visits 9, hand-checked order
+KEEP	/watch-order/jujutsu-kaisen	google, hand-checked order
+KEEP	/watch-order/fullmetal-alchemist-brotherhood	hand-checked order
+KEEP	/watch-order/fullmetal-alchemist	google, hand-checked order
+KEEP	/watch-order/hunter-x-hunter-2011	visits 3, hand-checked order
+KEEP	/watch-order/dragon-ball	hand-checked order
+KEEP	/watch-order/sword-art-online	hand-checked order
+KEEP	/watch-order/re-zero-kara-hajimeru-isekai-seikatsu	hand-checked order
+KEEP	/watch-order/steins-gate	hand-checked order
+KEEP	/watch-order/haikyuu	google, hand-checked order
+KEEP	/watch-order/tokyo-ghoul	hand-checked order
+KEEP	/watch-order/bleach	google, hand-checked order
+KEEP	/watch-order/mob-psycho-100	visits 3, hand-checked order
+KEEP	/watch-order/overlord	google, hand-checked order
+KEEP	/watch-order/kono-subarashii-sekai-ni-shukufuku-wo	hand-checked order
+KEEP	/watch-order/sousou-no-frieren	hand-checked order
+KEEP	/watch-order/fate-zero	hand-checked order
+KEEP	/watch-order/bakemonogatari	google, hand-checked order
+KEEP	/watch-order/spy-x-family	hand-checked order
+KEEP	/watch-order/chainsaw-man	hand-checked order
+KEEP	/watch-order/vinland-saga	hand-checked order
+KEEP	/watch-order/made-in-abyss	hand-checked order
+KEEP	/watch-order/code-geass-lelouch-of-the-rebellion	hand-checked order
+KEEP	/watch-order/jojo-s-bizarre-adventure-2012	visits 3, hand-checked order
+KEEP	/watch-order/neon-genesis-evangelion	google, hand-checked order
+KEEP	/watch-order/gintama	google, hand-checked order
+KEEP	/watch-order/fairy-tail	google, hand-checked order
+KEEP	/watch-order/mushoku-tensei-isekai-ittara-honki-dasu	hand-checked order
+KEEP	/watch-order/tensei-shitara-slime-datta-ken	bing 3, google, bing shown, hand-checked order
+KEEP	/watch-order/tate-no-yuusha-no-nariagari	bing 2, hand-checked order
+KEEP	/watch-order/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-no-darou-ka	bing 51, bing shown, hand-checked order
+KEEP	/watch-order/psycho-pass	hand-checked order
+KEEP	/watch-order/cowboy-bebop	hand-checked order
+KEEP	/watch-order/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen	hand-checked order
+KEEP	/watch-order/oshi-no-ko	hand-checked order
+KEEP	/watch-order/solo-leveling	hand-checked order
+KEEP	/watch-order/dr-stone	hand-checked order
+KEEP	/watch-order/blue-lock	google, hand-checked order
+KEEP	/watch-order/tokyo-revengers	bing 495, visits 18, hand-checked order
+KEEP	/watch-order/one-punch-man	google, hand-checked order
+KEEP	/watch-order/yakusoku-no-neverland	hand-checked order
+KEEP	/watch-order/bungou-stray-dogs	google, hand-checked order
+KEEP	/watch-order/black-butler	google, hand-checked order
+KEEP	/watch-order/fruits-basket-2019	hand-checked order
+KEEP	/watch-order/toaru-majutsu-no-index	bing 2, bing shown, hand-checked order
+KEEP	/watch-order/natsume-yuujinchou	hand-checked order
+KEEP	/watch-order/kuroko-no-basket	hand-checked order
+KEEP	/watch-order/clannad	bing 3, hand-checked order
+KEEP	/watch-order/tengen-toppa-gurren-lagann	bing 4, google, bing shown, hand-checked order
+KEEP	/watch-order/nanatsu-no-taizai	bing 2, bing shown, hand-checked order
+KEEP	/watch-order/ansatsu-kyoushitsu-tv	hand-checked order
+KEEP	/watch-order/no-game-no-life	hand-checked order
+KEEP	/watch-order/noragami	hand-checked order
+KEEP	/watch-order/shokugeki-no-souma	bing 6, hand-checked order
+KEEP	/watch-order/violet-evergarden	hand-checked order
+KEEP	/watch-order/anohana-the-flower-we-saw-that-day	hand-checked order
+KEEP	/watch-order/mirai-nikki-tv	hand-checked order
+KEEP	/watch-order/ao-no-exorcist	hand-checked order
+KEEP	/watch-order/the-devil-is-a-part-timer	hand-checked order
+KEEP	/watch-order/soul-eater	hand-checked order
+KEEP	/watch-order/durarara	hand-checked order
+KEEP	/watch-order/seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-wo-minai	bing 13, bing shown, hand-checked order
+KEEP	/watch-order/another	hand-checked order
+KEEP	/watch-order/mahou-shoujo-madoka-magica	bing 87, google, bing shown, hand-checked order
+KEEP	/watch-order/saiki-kusuo-no-psi-nan-tv	hand-checked order
+KEEP	/watch-order/chuunibyou-demo-koi-ga-shitai	bing 46, bing shown, visits 3, hand-checked order
+KEEP	/watch-order/yahari-ore-no-seishun-love-comedy-wa-machigatteiru	hand-checked order
+KEEP	/watch-order/black-clover-tv	bing 11, google, visits 3, hand-checked order
+KEEP	/watch-order/kobayashi-san-chi-no-maid-dragon	bing 7, bing shown, hand-checked order
+KEEP	/watch-order/magi-the-kingdom-of-magic	hand-checked order
+KEEP	/watch-order/nichijou	google, hand-checked order
+KEEP	/watch-order/high-school-dxd	visits 8, hand-checked order
+KEEP	/watch-order/log-horizon	google, hand-checked order
+KEEP	/watch-order/kyoukai-no-kanata	bing 4, bing shown, hand-checked order
+KEEP	/watch-order/hellsing-ultimate	bing 4, bing shown, hand-checked order
+KEEP	/watch-order/spice-and-wolf	google, hand-checked order
+KEEP	/watch-order/guilty-crown	hand-checked order
+KEEP	/watch-order/the-disappearance-of-haruhi-suzumiya	hand-checked order
+KEEP	/watch-order/mahoutsukai-no-yome	bing 17, bing shown, visits 4, hand-checked order
+KEEP	/watch-order/owari-no-seraph	hand-checked order
+KEEP	/watch-order/nisekoi	google, hand-checked order
+KEEP	/watch-order/kakegurui	hand-checked order
+KEEP	/watch-order/darker-than-black	google, hand-checked order
+KEEP	/watch-order/mushishi	google, hand-checked order
+KEEP	/watch-order/k-on	google, hand-checked order
+KEEP	/watch-order/black-lagoon	hand-checked order
+KEEP	/watch-order/yuri-on-ice	hand-checked order
+KEEP	/watch-order/mahouka-koukou-no-rettousei	bing 9, bing shown, hand-checked order
+KEEP	/watch-order/kimi-ni-todoke	hand-checked order
+KEEP	/watch-order/danganronpa-kibou-no-gakuen-to-zetsubou-no-koukousei-the-animation	hand-checked order
+KEEP	/watch-order/flcl	hand-checked order
+KEEP	/watch-order/date-a-live	hand-checked order
+KEEP	/watch-order/ghost-in-the-shell-2015	hand-checked order
+KEEP	/watch-order/ghost-in-the-shell-stand-alone-complex	hand-checked order
+KEEP	/watch-order/trigun	hand-checked order
+KEEP	/watch-order/fate-kaleid-liner-prisma-illya	hand-checked order
+KEEP	/watch-order/kekkai-sensen	hand-checked order
+KEEP	/watch-order/barakamon	hand-checked order
+KEEP	/watch-order/boku-wa-tomodachi-ga-sukunai	hand-checked order
+KEEP	/watch-order/higurashi-no-naku-koro-ni	bing 20, bing shown, hand-checked order
+KEEP	/watch-order/k-project	hand-checked order
+KEEP	/watch-order/oreimo	hand-checked order
+KEEP	/watch-order/free	hand-checked order
+KEEP	/watch-order/given	hand-checked order
+KEEP	/watch-order/yu-yu-hakusho	hand-checked order
+KEEP	/watch-order/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-tv	hand-checked order
+KEEP	/watch-order/zero-no-tsukaima	visits 5, hand-checked order
+KEEP	/watch-order/berserk	hand-checked order
+KEEP	/watch-order/inuyasha	hand-checked order
+KEEP	/watch-order/the-world-god-only-knows	hand-checked order
+KEEP	/watch-order/accel-world	hand-checked order
+KEEP	/watch-order/youjo-senki	hand-checked order
+KEEP	/watch-order/eden-of-the-east	hand-checked order
+KEEP	/watch-order/gate-jieitai-kanochi-nite-kaku-tatakaeri	hand-checked order
+KEEP	/watch-order/trinity-seven	hand-checked order
+KEEP	/watch-order/akagami-no-shirayuki-hime	hand-checked order
+KEEP	/watch-order/goblin-slayer	hand-checked order
+KEEP	/watch-order/sk8	hand-checked order
+KEEP	/watch-order/blood-lad	hand-checked order
+KEEP	/watch-order/koutetsujou-no-kabaneri	hand-checked order
+KEEP	/watch-order/lucky-star	hand-checked order
+KEEP	/watch-order/baka-to-test-to-shoukanjuu	hand-checked order
+KEEP	/watch-order/dragon-ball-z-movie-14-kami-to-kami	hand-checked order
+KEEP	/watch-order/amagi-brilliant-park	hand-checked order
+KEEP	/watch-order/sukitte-ii-na-yo	hand-checked order
+KEEP	/watch-order/kore-wa-zombie-desu-ka	hand-checked order
+KEEP	/watch-order/bakuman	hand-checked order
+KEEP	/watch-order/masamune-kun-no-revenge	hand-checked order
+KEEP	/watch-order/sankarea	hand-checked order
+KEEP	/watch-order/rurouni-kenshin	hand-checked order
+KEEP	/watch-order/aldnoah-zero	hand-checked order
+KEEP	/watch-order/3-gatsu-no-lion	hand-checked order
+KEEP	/watch-order/is-infinite-stratos	hand-checked order
+KEEP	/watch-order/strike-the-blood	hand-checked order
+KEEP	/watch-order/91-days	hand-checked order
+KEEP	/watch-order/hajime-no-ippo	hand-checked order
+KEEP	/watch-order/eureka-seven	hand-checked order
+KEEP	/watch-order/himouto-umaru-chan	hand-checked order
+KEEP	/watch-order/to-love-ru	hand-checked order
+KEEP	/watch-order/saenai-heroine-no-sodate-kata	hand-checked order
+KEEP	/watch-order/chihayafuru	hand-checked order
+KEEP	/watch-order/shakugan-no-shana	hand-checked order
+KEEP	/watch-order/the-tatami-galaxy	hand-checked order
+KEEP	/watch-order/full-metal-panic	hand-checked order
+KEEP	/watch-order/shirobako	hand-checked order
+KEEP	/watch-order/grisaia-no-kajitsu	hand-checked order
+KEEP	/watch-order/shinmai-maou-no-testament	hand-checked order
+KEEP	/watch-order/seitokai-yakuindomo	hand-checked order
+KEEP	/watch-order/death-note	hand-checked order
+KEEP	/watch-order/toradora	google, hand-checked order
+KEEP	/watch-order/angel-beats	google, hand-checked order
+KEEP	/watch-order/death-parade	hand-checked order
+KEEP	/watch-order/ouran-koukou-host-club	google, hand-checked order
+KEEP	/watch-order/akame-ga-kill	hand-checked order
+KEEP	/watch-order/hyouka	hand-checked order
+KEEP	/watch-order/elfen-lied	hand-checked order
+KEEP	/watch-order/kaichou-wa-maid-sama	hand-checked order
+KEEP	/watch-order/high-school-of-the-dead	hand-checked order
+KEEP	/watch-order/charlotte	hand-checked order
+KEEP	/watch-order/darling-in-the-franxx	google, hand-checked order
+KEEP	/watch-order/deadman-wonderland	google, hand-checked order
+KEEP	/watch-order/my-little-monster	hand-checked order
+KEEP	/watch-order/dororo	hand-checked order
+KEEP	/watch-order/monster	google, hand-checked order
+KEEP	/watch-order/banana-fish	hand-checked order
+KEEP	/watch-order/grand-blue	hand-checked order
+KEEP	/watch-order/hataraku-saibou-tv	hand-checked order
+KEEP	/watch-order/mekaku-city-actors	hand-checked order
+KEEP	/watch-order/beastars	hand-checked order
+KEEP	/watch-order/kara-no-kyoukai-1-fukan-fuukei	hand-checked order
+KEEP	/watch-order/tower-of-god	hand-checked order
+KEEP	/watch-order/heaven-s-lost-property	hand-checked order
+KEEP	/watch-order/drifters-tv	hand-checked order
+KEEP	/watch-order/5-toubun-no-hanayome	hand-checked order
+KEEP	/watch-order/isekai-maou-to-shoukan-shoujo-no-dorei-majutsu	hand-checked order
+KEEP	/watch-order/hibike-euphonium	hand-checked order
+KEEP	/watch-order/working-1	hand-checked order
+KEEP	/watch-order/detective-conan	google, visits 3, hand-checked order
+KEEP	/watch-order/non-non-biyori	hand-checked order
+KEEP	/watch-order/cardcaptor-sakura	hand-checked order
+KEEP	/watch-order/love-live-school-idol-project	hand-checked order
+KEEP	/watch-order/shingeki-no-bahamut-genesis	hand-checked order
+KEEP	/watch-order/yuru-camp	hand-checked order
+KEEP	/watch-order/fumetsu-no-anata-e	hand-checked order
+KEEP	/watch-order/kanojo-okarishimasu	hand-checked order
+KEEP	/watch-order/kino-no-tabi-the-beautiful-world	hand-checked order
+KEEP	/watch-order/karakai-jouzu-no-takagi-san	hand-checked order
+KEEP	/watch-order/sayonara-zetsubou-sensei	hand-checked order
+KEEP	/watch-order/yuru-yuri	hand-checked order
+KEEP	/watch-order/haiyore-nyaruko-san	hand-checked order
+KEEP	/watch-order/world-trigger	hand-checked order
+KEEP	/watch-order/nodame-cantabile	hand-checked order
+KEEP	/watch-order/arifureta-shokugyou-de-sekai-saikyou	hand-checked order
+KEEP	/watch-order/maou-gakuin-no-futekigousha-shijou-saikyou-no-maou-no-shiso-tensei-shite-shison-tachi-no-gakkou-e-kayou	hand-checked order
+KEEP	/watch-order/bishoujo-senshi-sailor-moon	hand-checked order
+KEEP	/watch-order/amagami-ss	hand-checked order
+KEEP	/watch-order/zombieland-saga	hand-checked order
+KEEP	/watch-order/jigoku-shoujo	hand-checked order
+KEEP	/watch-order/little-busters	hand-checked order
+KEEP	/watch-order/digimon-adventure	hand-checked order
+KEEP	/watch-order/mononoke	hand-checked order
+KEEP	/watch-order/school-rumble	hand-checked order
+KEEP	/watch-order/ginga-eiyuu-densetsu	hand-checked order
+KEEP	/watch-order/gantz	hand-checked order
+KEEP	/watch-order/tales-of-zestiria-the-x	hand-checked order
+KEEP	/watch-order/ef-a-tale-of-memories	hand-checked order
+KEEP	/watch-order/girls-und-panzer	hand-checked order
+KEEP	/watch-order/xxxholic	hand-checked order
+KEEP	/watch-order/initial-d-first-stage	hand-checked order
+KEEP	/watch-order/dorohedoro	hand-checked order
+KEEP	/watch-order/gatchaman-crowds	hand-checked order
+KEEP	/watch-order/tiger-bunny	hand-checked order
+KEEP	/watch-order/mairimashita-iruma-kun	hand-checked order
+KEEP	/watch-order/uchuu-kyoudai	hand-checked order
+KEEP	/watch-order/golden-kamuy	hand-checked order
+KEEP	/watch-order/sidonia-no-kishi	hand-checked order
+KEEP	/watch-order/maken-ki	hand-checked order
+KEEP	/watch-order/slam-dunk	hand-checked order
+KEEP	/watch-order/gochuumon-wa-usagi-desu-ka	hand-checked order
+KEEP	/watch-order/kantai-collection	hand-checked order
+KEEP	/watch-order/yowamushi-pedal	hand-checked order
+KEEP	/watch-order/otome-game-no-hametsu-flag-shika-nai-akuyaku-reijou-ni-tensei-shiteshimatta	hand-checked order
+KEEP	/watch-order/squid-girl	hand-checked order
+KEEP	/watch-order/mobile-suit-gundam-00	hand-checked order
+KEEP	/watch-order/gunslinger-girl	hand-checked order
+KEEP	/watch-order/hayate-no-gotoku-1	hand-checked order
+KEEP	/watch-order/hetalia-axis-powers	hand-checked order
+KEEP	/watch-order/ousama-ranking	hand-checked order
+KEEP	/watch-order/diamond-no-ace	hand-checked order
+KEEP	/watch-order/kiniro-mosaic	hand-checked order
+KEEP	/watch-order/tsubasa-chronicle	hand-checked order
+KEEP	/watch-order/genshiken	hand-checked order
+KEEP	/watch-order/ranma-nettou-hen	hand-checked order
+KEEP	/watch-order/aria-the-animation	hand-checked order
+KEEP	/watch-order/kage-no-jitsuryokusha-ni-naritakute	hand-checked order
+KEEP	/watch-order/gokushufudou	hand-checked order
+KEEP	/watch-order/selector-infected-wixoss	hand-checked order
+KEEP	/watch-order/shugo-chara	hand-checked order
+KEEP	/watch-order/junjou-romantica	hand-checked order
+KEEP	/watch-order/sekaiichi-hatsukoi	hand-checked order
+KEEP	/watch-order/hyakka-ryouran-samurai-girls	hand-checked order
+KEEP	/watch-order/aggressive-retsuko-ona	hand-checked order
+KEEP	/watch-order/kingdom	hand-checked order
+KEEP	/watch-order/yuuki-yuuna-wa-yuusha-de-aru	hand-checked order
+KEEP	/watch-order/honzuki-no-gekujou-shisho-ni-naru-tame-niwa-shudan-o-erandeiramasen	hand-checked order
+KEEP	/watch-order/osomatsu-san	hand-checked order
+KEEP	/watch-order/bocchi-the-rock	hand-checked order
+KEEP	/watch-order/high-score-girl	hand-checked order
+KEEP	/watch-order/utawarerumono	hand-checked order
+KEEP	/watch-order/prince-of-tennis	hand-checked order
+KEEP	/watch-order/uta-no-prince-sama-maji-love-1000	hand-checked order
+KEEP	/watch-order/macross	hand-checked order
+KEEP	/watch-order/top-wo-nerae	hand-checked order
+KEEP	/watch-order/mobile-suit-gundam-seed	hand-checked order
+KEEP	/watch-order/fate-grand-order-zettai-majuu-sensen-babylonia	hand-checked order
+KEEP	/watch-order/tsuki-ga-michibiku-isekai-douchuu	hand-checked order
+KEEP	/watch-order/sengoku-basara	hand-checked order
+KEEP	/watch-order/cencoroll	hand-checked order
+KEEP	/watch-order/garo-honoo-no-kokuin	hand-checked order
+KEEP	/watch-order/uchuu-senkan-yamato-2199	hand-checked order
+KEEP	/watch-order/uq-holder	hand-checked order
+KEEP	/watch-order/ikkitousen	hand-checked order
+KEEP	/watch-order/aa-megami-sama-tv	hand-checked order
+KEEP	/watch-order/hakuouki	hand-checked order
+KEEP	/watch-order/senki-zesshou-symphogear-meteoroid-falling-burning-and-disappear-then	hand-checked order
+KEEP	/watch-order/hoozuki-no-reitetsu	hand-checked order
+KEEP	/watch-order/noblesse	hand-checked order
+KEEP	/watch-order/dies-irae	hand-checked order
+KEEP	/watch-order/slayers	hand-checked order
+KEEP	/watch-order/nogizaka-haruka-no-himitsu	hand-checked order
+KEEP	/watch-order/baki-the-grappler	hand-checked order
+KEEP	/watch-order/persona-5-the-animation	hand-checked order
+KEEP	/watch-order/the-idolm-ster	hand-checked order
+KEEP	/watch-order/papa-no-iukoto-wo-kikinasai	hand-checked order
+KEEP	/watch-order/horizon-in-the-middle-of-nowhere	hand-checked order
+KEEP	/watch-order/strike-witches	hand-checked order
+KEEP	/watch-order/princess-principal	hand-checked order
+KEEP	/watch-order/minami-ke	hand-checked order
+KEEP	/watch-order/terra-formars	hand-checked order
+KEEP	/watch-order/dog-days	hand-checked order
+KEEP	/watch-order/hack-sign	hand-checked order
+KEEP	/watch-order/kimi-no-na-wa	bing shown
+NOINDEX	/watch-order/avatar-the-last-airbender-book-3-fire	
+KEEP	/watch-order/zankyou-no-terror	google
+KEEP	/watch-order/jibaku-shounen-hanako-kun	bing 3, bing shown
+KEEP	/watch-order/pokemon	search-demand list
+NOINDEX	/watch-order/spider-man-into-the-spider-verse	
+NOINDEX	/watch-order/quan-zhi-gao-shou	
+KEEP	/watch-order/itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu	bing shown
+NOINDEX	/watch-order/adventure-time-1	
+NOINDEX	/watch-order/castlevania	
+NOINDEX	/watch-order/rwby	
+NOINDEX	/watch-order/mo-dao-zu-shi	
+NOINDEX	/watch-order/xian-wang-de-richang-shenghuo	
+NOINDEX	/watch-order/hitori-no-shita-the-outcast	
+NOINDEX	/watch-order/steven-universe	
+KEEP	/genre	google, visits 8, hub/researched type
+KEEP	/lists	hub/researched type
+KEEP	/trends	visits 8, hub/researched type
+KEEP	/trends/fantasy	google, hub/researched type
+KEEP	/trends/horror	google, hub/researched type
+KEEP	/trends/school-life	google, hub/researched type
+KEEP	/short-anime	google, hub/researched type
+KEEP	/how-long-to-watch	google, hub/researched type
+KEEP	/parents-guide	hub/researched type
+KEEP	/upcoming-seasons	bing 19, visits 5, hub/researched type
+KEEP	/filler-lists	hub/researched type
+KEEP	/anime-to-manga	hub/researched type
+KEEP	/best-anime	hub/researched type
+KEEP	/similar	hub/researched type
+KEEP	/studio/mappa	google
+KEEP	/studio/ufotable	google
+KEEP	/studio/kyoto-animation	search-demand list
+KEEP	/studio/wit-studio	search-demand list
+KEEP	/studio/bones	google
+KEEP	/studio/madhouse	google
+KEEP	/studio/toei-animation	search-demand list
+KEEP	/studio/a-1-pictures	google
+KEEP	/studio/production-i-g	search-demand list
+KEEP	/studio/sunrise	search-demand list
+KEEP	/studio/trigger	search-demand list
+KEEP	/studio/cloverworks	search-demand list
+KEEP	/studio/studio-pierrot	search-demand list
+KEEP	/studio/shaft	search-demand list
+KEEP	/studio/j-c-staff	search-demand list
+KEEP	/studio/david-production	search-demand list
+KEEP	/studio/white-fox	search-demand list
+KEEP	/studio/doga-kobo	search-demand list
+KEEP	/studio/lerche	search-demand list
+KEEP	/studio/silver-link	search-demand list
+KEEP	/studio/kinema-citrus	search-demand list
+KEEP	/studio/science-saru	search-demand list
+KEEP	/studio/studio-deen	search-demand list
+KEEP	/studio/tms-entertainment	search-demand list
+KEEP	/studio/olm	bing 1
+KEEP	/studio/p-a-works	search-demand list
+KEEP	/studio/comix-wave-films	search-demand list
+KEEP	/studio/8bit	search-demand list
+KEEP	/studio/brains-base	search-demand list
+KEEP	/studio/lidenfilms	search-demand list
+KEEP	/studio/studio-bind	search-demand list
+KEEP	/studio/cygames-pictures	search-demand list
+KEEP	/studio/sunrise-beyond	search-demand list
+KEEP	/anime-openings	hub/researched type
+KEEP	/tier-list	visits 5, hub/researched type
+KEEP	/best/2026	google, visits 7, hub/researched type
+KEEP	/best/2025	google, hub/researched type
+KEEP	/best/2024	hub/researched type
+KEEP	/best/2023	hub/researched type
+KEEP	/best/2022	hub/researched type
+KEEP	/best/2021	hub/researched type
+KEEP	/best/2020	hub/researched type
+KEEP	/best/2019	hub/researched type
+KEEP	/best/2018	google, hub/researched type
+KEEP	/best/2017	hub/researched type
+KEEP	/best/2012	google, hub/researched type
+KEEP	/best/2008	google, hub/researched type
+KEEP	/best/2005	google, hub/researched type
+KEEP	/top/rated	bing 961, bing shown, visits 17, hub/researched type
+KEEP	/top/popular	google, visits 3, hub/researched type
+KEEP	/top/airing	google, hub/researched type
+KEEP	/top/upcoming	hub/researched type
+KEEP	/top/movies	hub/researched type
+KEEP	/top/tv	hub/researched type
+KEEP	/season/2024/fall	hub/researched type
+KEEP	/season/2025/winter	hub/researched type
+KEEP	/season/2025/spring	hub/researched type
+KEEP	/season/2025/summer	hub/researched type
+KEEP	/season/2025/fall	hub/researched type
+KEEP	/season/2026/winter	hub/researched type
+KEEP	/season/2026/spring	google, hub/researched type
+KEEP	/season/2026/summer	hub/researched type
+KEEP	/season/2026/fall	bing 703, bing shown, visits 29, hub/researched type
+KEEP	/season/2026/fall/preview	google, visits 4, hub/researched type
+KEEP	/season/2027/winter	hub/researched type
+KEEP	/season/2027/winter/preview	bing 120, bing shown, visits 6, hub/researched type
+KEEP	/season/2027/winter/india	hub/researched type
+KEEP	/season/2027/spring	hub/researched type
+KEEP	/season/2027/spring/preview	google, hub/researched type
+KEEP	/genre/romance	visits 10, hub/researched type
+KEEP	/genre/fantasy	bing 5, bing shown, hub/researched type
+KEEP	/genre/comedy	bing 23, hub/researched type
+KEEP	/genre/action	hub/researched type
+KEEP	/genre/drama	hub/researched type
+KEEP	/genre/school-life	hub/researched type
+KEEP	/genre/adventure	hub/researched type
+KEEP	/genre/slice-of-life	hub/researched type
+KEEP	/genre/yaoi	google, hub/researched type
+KEEP	/genre/science-fiction	hub/researched type
+KEEP	/genre/supernatural	hub/researched type
+KEEP	/genre/music	hub/researched type
+KEEP	/genre/historical	hub/researched type
+KEEP	/genre/sports	hub/researched type
+KEEP	/genre/magic	hub/researched type
+KEEP	/genre/mystery	hub/researched type
+KEEP	/genre/shounen	hub/researched type
+KEEP	/genre/psychological	hub/researched type
+KEEP	/genre/seinen	hub/researched type
+KEEP	/genre/japan	google, hub/researched type
+KEEP	/genre/horror	google, hub/researched type
+KEEP	/genre/isekai	visits 8, hub/researched type
+KEEP	/genre/thriller	hub/researched type
+KEEP	/genre/shoujo	google, hub/researched type
+KEEP	/genre/martial-arts	hub/researched type
+KEEP	/genre/mecha	hub/researched type
+KEEP	/genre/demon	google, hub/researched type
+KEEP	/genre/super-power	hub/researched type
+KEEP	/genre/josei	hub/researched type
+KEEP	/genre/military	google, hub/researched type
+KEEP	/genre/parody	visits 7, hub/researched type
+KEEP	/genre/space	hub/researched type
+KEEP	/genre/friendship	google, hub/researched type
+KEEP	/genre/cops	google, hub/researched type
+KEEP	/compare	hub/researched type
+KEEP	/compare/bleach-vs-naruto	hub/researched type
+KEEP	/similar/solo-leveling	search-demand list
+KEEP	/similar/death-note	search-demand list
+KEEP	/similar/kimetsu-no-yaiba	search-demand list
+KEEP	/similar/black-clover-tv	google
+KEEP	/similar/naruto	search-demand list
+KEEP	/similar/naruto-shippuden	search-demand list
+KEEP	/similar/attack-on-titan	search-demand list
+KEEP	/similar/kimi-no-na-wa	search-demand list
+KEEP	/similar/spy-x-family	search-demand list
+KEEP	/similar/one-piece	search-demand list
+KEEP	/similar/jujutsu-kaisen	search-demand list
+KEEP	/similar/haikyuu	search-demand list
+KEEP	/similar/tokyo-ghoul	search-demand list
+NOINDEX	/similar/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-tv	
+KEEP	/similar/tokyo-revengers	google
+NOINDEX	/similar/horimiya	
+NOINDEX	/similar/vinland-saga	
+NOINDEX	/similar/mushoku-tensei-isekai-ittara-honki-dasu	
+NOINDEX	/similar/blue-lock	
+NOINDEX	/similar/chainsaw-man	
+KEEP	/similar/akatsuki-no-yona	google
+KEEP	/similar/banana-fish	google
+KEEP	/similar/doraemon-2005	google
+KEEP	/similar/fairy-tail-2018	google
+KEEP	/similar/goblin-slayer	google
+KEEP	/similar/high-school-dxd-new	google
+KEEP	/similar/howl-s-moving-castle	google
+KEEP	/similar/jibaku-shounen-hanako-kun	google
+KEEP	/similar/kimi-ni-todoke	google
+KEEP	/similar/oreimo	google
+KEEP	/similar/perfect-blue	google
+KEEP	/similar/shinsekai-yori	google
+KEEP	/similar/steins-gate	google
+KEEP	/similar/youjo-senki	google
+KEEP	/anime/naruto/filler-list	google, visits 3, hub/researched type
+KEEP	/anime/naruto-shippuden/filler-list	google, hub/researched type
+KEEP	/anime/bleach/filler-list	google, visits 9, hub/researched type
+KEEP	/anime/one-piece/filler-list	google, visits 12, hub/researched type
+KEEP	/anime/boruto-naruto-next-generations/filler-list	hub/researched type
+KEEP	/anime/black-clover-tv/filler-list	visits 8, hub/researched type
+KEEP	/anime/fairy-tail/filler-list	hub/researched type
+KEEP	/anime/fairy-tail-2014/filler-list	hub/researched type
+KEEP	/anime/fairy-tail-2018/filler-list	hub/researched type
+KEEP	/anime/dragon-ball/filler-list	hub/researched type
+KEEP	/anime/dragon-ball-z/filler-list	hub/researched type
+KEEP	/anime/dragon-ball-super/filler-list	hub/researched type
+KEEP	/anime/hunter-x-hunter-2011/filler-list	hub/researched type
+KEEP	/anime/inuyasha/filler-list	hub/researched type
+KEEP	/anime/detective-conan/filler-list	visits 11, hub/researched type
+KEEP	/anime/gintama/filler-list	hub/researched type
+KEEP	/anime/d-gray-man/filler-list	hub/researched type
+KEEP	/anime/katekyo-hitman-reborn/filler-list	hub/researched type
+KEEP	/anime/yu-yu-hakusho/filler-list	hub/researched type
+KEEP	/anime/solo-leveling/manga	hub/researched type
+KEEP	/anime/Solo-Leveling-Season-2-Arise-from-the-Shadow/manga	hub/researched type
+KEEP	/anime/yakusoku-no-neverland/manga	hub/researched type
+KEEP	/anime/chainsaw-man/manga	hub/researched type
+KEEP	/anime/Chainsaw-Man--The-Movie-Reze-Arc/manga	hub/researched type
+KEEP	/anime/sousou-no-frieren/manga	hub/researched type
+KEEP	/anime/jujutsu-kaisen-2/manga	hub/researched type
+KEEP	/anime/tokyo-revengers-tenjikuhen/manga	hub/researched type
+KEEP	/anime/vinland-saga-season-2/manga	hub/researched type
+KEEP	/anime/made-in-abyss-retsujitsu-no-ougonkyou/manga	hub/researched type
+KEEP	/anime/Kimetsu-no-Yaiba-Hashira-Geikohen/manga	google, hub/researched type
+KEEP	/anime/overlord-sei-oukoku-hen/manga	hub/researched type
+KEEP	/anime/Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-2-Part-2/manga	hub/researched type
+KEEP	/anime/attack-on-titan/where-to-watch	visits 54, hub/researched type
+KEEP	/anime/boku-no-hero-academia/where-to-watch	hub/researched type
+KEEP	/anime/one-punch-man/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/death-note/where-to-watch	visits 39, hub/researched type
+KEEP	/anime/fullmetal-alchemist-brotherhood/where-to-watch	hub/researched type
+KEEP	/anime/fullmetal-alchemist/where-to-watch	hub/researched type
+KEEP	/anime/kimi-no-na-wa/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/hunter-x-hunter-2011/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/kimetsu-no-yaiba/where-to-watch	hub/researched type
+KEEP	/anime/nanatsu-no-taizai/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/koe-no-katachi/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/one-piece/where-to-watch	visits 39, hub/researched type
+KEEP	/anime/spirited-away/where-to-watch	hub/researched type
+KEEP	/anime/ansatsu-kyoushitsu-tv/where-to-watch	hub/researched type
+KEEP	/anime/haikyuu/where-to-watch	hub/researched type
+KEEP	/anime/no-game-no-life/where-to-watch	hub/researched type
+KEEP	/anime/steins-gate/where-to-watch	hub/researched type
+KEEP	/anime/jujutsu-kaisen/where-to-watch	hub/researched type
+KEEP	/anime/shigatsu-wa-kimi-no-uso/where-to-watch	visits 6, hub/researched type
+KEEP	/anime/naruto/where-to-watch	bing 14, visits 29, hub/researched type
+KEEP	/anime/yakusoku-no-neverland/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/toradora/where-to-watch	hub/researched type
+KEEP	/anime/sword-art-online/where-to-watch	hub/researched type
+KEEP	/anime/code-geass-lelouch-of-the-rebellion/where-to-watch	visits 8, hub/researched type
+KEEP	/anime/tokyo-ghoul/where-to-watch	visits 10, hub/researched type
+KEEP	/anime/noragami/where-to-watch	hub/researched type
+KEEP	/anime/howl-s-moving-castle/where-to-watch	hub/researched type
+KEEP	/anime/shokugeki-no-souma/where-to-watch	hub/researched type
+KEEP	/anime/boku-dake-ga-inai-machi/where-to-watch	hub/researched type
+KEEP	/anime/kiseijuu/where-to-watch	visits 6, hub/researched type
+KEEP	/anime/mob-psycho-100/where-to-watch	hub/researched type
+KEEP	/anime/cowboy-bebop/where-to-watch	hub/researched type
+KEEP	/anime/re-zero-kara-hajimeru-isekai-seikatsu/where-to-watch	hub/researched type
+KEEP	/anime/violet-evergarden/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/fate-zero/where-to-watch	hub/researched type
+KEEP	/anime/princess-mononoke/where-to-watch	hub/researched type
+KEEP	/anime/angel-beats/where-to-watch	hub/researched type
+KEEP	/anime/tengen-toppa-gurren-lagann/where-to-watch	visits 7, hub/researched type
+KEEP	/anime/anohana-the-flower-we-saw-that-day/where-to-watch	hub/researched type
+KEEP	/anime/my-neighbor-totoro/where-to-watch	hub/researched type
+KEEP	/anime/psycho-pass/where-to-watch	hub/researched type
+KEEP	/anime/death-parade/where-to-watch	hub/researched type
+KEEP	/anime/fairy-tail/where-to-watch	hub/researched type
+KEEP	/anime/mirai-nikki-tv/where-to-watch	hub/researched type
+KEEP	/anime/kill-la-kill/where-to-watch	hub/researched type
+KEEP	/anime/ao-no-exorcist/where-to-watch	hub/researched type
+KEEP	/anime/dr-stone/where-to-watch	hub/researched type
+KEEP	/anime/kono-subarashii-sekai-ni-shukufuku-wo/where-to-watch	hub/researched type
+KEEP	/anime/bakemonogatari/where-to-watch	hub/researched type
+KEEP	/anime/ouran-koukou-host-club/where-to-watch	hub/researched type
+KEEP	/anime/clannad/where-to-watch	hub/researched type
+KEEP	/anime/neon-genesis-evangelion/where-to-watch	hub/researched type
+KEEP	/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen/where-to-watch	hub/researched type
+KEEP	/anime/the-devil-is-a-part-timer/where-to-watch	hub/researched type
+KEEP	/anime/soul-eater/where-to-watch	hub/researched type
+KEEP	/anime/akame-ga-kill/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/durarara/where-to-watch	hub/researched type
+KEEP	/anime/seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-wo-minai/where-to-watch	hub/researched type
+KEEP	/anime/another/where-to-watch	hub/researched type
+KEEP	/anime/bleach/where-to-watch	visits 14, hub/researched type
+KEEP	/anime/mahou-shoujo-madoka-magica/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/samurai-champloo/where-to-watch	hub/researched type
+KEEP	/anime/hyouka/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/chuunibyou-demo-koi-ga-shitai/where-to-watch	hub/researched type
+KEEP	/anime/made-in-abyss/where-to-watch	hub/researched type
+KEEP	/anime/kuroko-no-basket/where-to-watch	hub/researched type
+KEEP	/anime/kaichou-wa-maid-sama/where-to-watch	hub/researched type
+KEEP	/anime/tensei-shitara-slime-datta-ken/where-to-watch	hub/researched type
+KEEP	/anime/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-no-darou-ka/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/tate-no-yuusha-no-nariagari/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/jojo-s-bizarre-adventure-2012/where-to-watch	hub/researched type
+KEEP	/anime/high-school-of-the-dead/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/yahari-ore-no-seishun-love-comedy-wa-machigatteiru/where-to-watch	visits 12, hub/researched type
+KEEP	/anime/black-clover-tv/where-to-watch	bing 20, visits 9, hub/researched type
+KEEP	/anime/gintama/where-to-watch	hub/researched type
+KEEP	/anime/charlotte/where-to-watch	hub/researched type
+KEEP	/anime/kobayashi-san-chi-no-maid-dragon/where-to-watch	hub/researched type
+KEEP	/anime/darling-in-the-franxx/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/high-school-dxd/where-to-watch	visits 10, hub/researched type
+KEEP	/anime/deadman-wonderland/where-to-watch	hub/researched type
+KEEP	/anime/overlord/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/kyoukai-no-kanata/where-to-watch	hub/researched type
+KEEP	/anime/tokyo-revengers/where-to-watch	visits 84, hub/researched type
+KEEP	/anime/black-butler/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/spy-x-family/where-to-watch	visits 8, hub/researched type
+KEEP	/anime/zankyou-no-terror/where-to-watch	hub/researched type
+KEEP	/anime/owari-no-seraph/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/my-little-monster/where-to-watch	hub/researched type
+KEEP	/anime/bungou-stray-dogs/where-to-watch	hub/researched type
+KEEP	/anime/nisekoi/where-to-watch	hub/researched type
+KEEP	/anime/kakegurui/where-to-watch	hub/researched type
+KEEP	/anime/five-centimeters-per-second/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/dororo/where-to-watch	hub/researched type
+KEEP	/anime/tenki-no-ko-weathering-with-you/where-to-watch	hub/researched type
+KEEP	/anime/k-on/where-to-watch	visits 7, hub/researched type
+KEEP	/anime/monster/where-to-watch	visits 10, hub/researched type
+KEEP	/anime/banana-fish/where-to-watch	hub/researched type
+KEEP	/anime/mahouka-koukou-no-rettousei/where-to-watch	hub/researched type
+KEEP	/anime/golden-time/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/the-garden-of-words/where-to-watch	hub/researched type
+KEEP	/anime/kimi-ni-todoke/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/vinland-saga/where-to-watch	hub/researched type
+KEEP	/anime/date-a-live/where-to-watch	hub/researched type
+KEEP	/anime/relife/where-to-watch	visits 5, hub/researched type
+KEEP	/anime/horimiya/where-to-watch	visits 6, hub/researched type
+KEEP	/anime/prison-school/where-to-watch	visits 8, hub/researched type
+KEEP	/anime/devilman-crybaby/where-to-watch	hub/researched type
+KEEP	/anime/plastic-memories/where-to-watch	hub/researched type
+KEEP	/anime/fruits-basket-2019/where-to-watch	hub/researched type
+KEEP	/anime/serial-experiments-lain/where-to-watch	hub/researched type
+KEEP	/anime/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-tv/where-to-watch	visits 10, hub/researched type
+KEEP	/anime/chainsaw-man/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/youjo-senki/where-to-watch	hub/researched type
+KEEP	/anime/rakudai-kishi-no-cavalry/where-to-watch	hub/researched type
+KEEP	/anime/goblin-slayer/where-to-watch	hub/researched type
+KEEP	/anime/perfect-blue/where-to-watch	hub/researched type
+KEEP	/anime/mushoku-tensei-isekai-ittara-honki-dasu/where-to-watch	visits 6, hub/researched type
+KEEP	/anime/beastars/where-to-watch	hub/researched type
+KEEP	/anime/tower-of-god/where-to-watch	hub/researched type
+KEEP	/anime/5-toubun-no-hanayome/where-to-watch	hub/researched type
+KEEP	/anime/wonder-egg-priority/where-to-watch	hub/researched type
+KEEP	/anime/the-god-of-highschool-series/where-to-watch	hub/researched type
+KEEP	/anime/sono-bisque-doll-wa-koi-wo-suru/where-to-watch	visits 4, hub/researched type
+KEEP	/anime/fumetsu-no-anata-e/where-to-watch	hub/researched type
+KEEP	/anime/kanojo-okarishimasu/where-to-watch	visits 3, hub/researched type
+KEEP	/anime/komi-san-wa-komyushou-desu/where-to-watch	hub/researched type
+KEEP	/anime/maou-gakuin-no-futekigousha-shijou-saikyou-no-maou-no-shiso-tensei-shite-shison-tachi-no-gakkou-e-kayou/where-to-watch	hub/researched type
+KEEP	/anime/tonikaku-kawaii/where-to-watch	visits 6, hub/researched type
+KEEP	/anime/ijiranaide-nagatoro-san/where-to-watch	hub/researched type
+KEEP	/anime/eighty-six/where-to-watch	hub/researched type
+KEEP	/anime/cyberpunk-edgerunners/where-to-watch	hub/researched type
+KEEP	/anime/sousou-no-frieren/where-to-watch	hub/researched type
+KEEP	/anime/oshi-no-ko/where-to-watch	hub/researched type
+KEEP	/anime/solo-leveling/where-to-watch	visits 36, hub/researched type
+KEEP	/anime/blue-lock/where-to-watch	visits 10, hub/researched type
+KEEP	/anime/kage-no-jitsuryokusha-ni-naritakute/where-to-watch	visits 38, hub/researched type
+KEEP	/anime/jigokuraku/where-to-watch	visits 12, hub/researched type
+KEEP	/anime/yofukashi-no-uta/where-to-watch	hub/researched type
+KEEP	/anime/bocchi-the-rock/where-to-watch	hub/researched type
+KEEP	/anime/enen-no-shouboutai/where-to-watch	hub/researched type
+KEEP	/anime/DAN-DA-DAN/where-to-watch	hub/researched type
+KEEP	/anime/kusuriya-no-hitorigoto/where-to-watch	visits 15, hub/researched type
+KEEP	/anime/mashle/where-to-watch	visits 12, hub/researched type
+KEEP	/anime/kaijuu-8-gou/where-to-watch	hub/researched type
+KEEP	/anime/gachiakuta/where-to-watch	hub/researched type
+KEEP	/anime/jujutsu-kaisen/characters	search-demand list
+KEEP	/anime/attack-on-titan/characters	search-demand list
+KEEP	/anime/one-piece/characters	search-demand list
+KEEP	/anime/hunter-x-hunter-2011/characters	search-demand list
+KEEP	/anime/death-note/characters	search-demand list
+KEEP	/anime/sousou-no-frieren/characters	search-demand list
+KEEP	/anime/chainsaw-man/characters	search-demand list
+KEEP	/anime/naruto/characters	search-demand list
+KEEP	/anime/kimetsu-no-yaiba/characters	search-demand list
+KEEP	/anime/boku-no-hero-academia/characters	search-demand list
+KEEP	/anime/solo-leveling/characters	search-demand list
+KEEP	/anime/haikyuu/characters	search-demand list
+KEEP	/anime/bleach/characters	search-demand list
+KEEP	/anime/spy-x-family/characters	search-demand list
+KEEP	/anime/black-clover-tv/characters	search-demand list
+KEEP	/anime/blue-lock/characters	search-demand list
+KEEP	/anime/pokemon/characters	search-demand list
+KEEP	/anime/one-piece	visits 8, own research
+KEEP	/anime/one-piece/next-season	hub/researched type
+KEEP	/anime/one-piece/openings-endings	bing 3, google, visits 6, hub/researched type
+KEEP	/anime/one-piece/parents-guide	google, hub/researched type
+KEEP	/anime/detective-conan	visits 3, own research
+KEEP	/anime/detective-conan/parents-guide	google, hub/researched type
+KEEP	/anime/crayon-shin-chan	own research
+NOINDEX	/anime/tensei-shitara-ken-deshita-2nd-season	
+KEEP	/anime/tensei-shitara-ken-deshita-2nd-season/next-season	hub/researched type
+NOINDEX	/anime/holo-no-graffiti	
+KEEP	/anime/doraemon-2005	visits 25, own research
+NOINDEX	/anime/fate-grand-order-cms	
+NOINDEX	/anime/suponjibobu-anime	
+NOINDEX	/anime/touhou-gensou-mangekyou-the-memories-of-phantasm	
+KEEP	/anime/Kusuriya-no-Hitorigoto-3rd-season	bing 30, own research
+KEEP	/anime/Kusuriya-no-Hitorigoto-3rd-season/next-season	google, hub/researched type
+KEEP	/anime/Pocket-Monsters-2023	bing 3
+NOINDEX	/anime/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season	
+KEEP	/anime/kikansha-no-mahou-wa-tokubetsu-desu-2nd-season/next-season	hub/researched type
+KEEP	/anime/tantei-wa-mou-shindeiru-season-2	own research
+KEEP	/anime/tantei-wa-mou-shindeiru-season-2/next-season	hub/researched type
+KEEP	/anime/Black-Clover-Season-2	bing 38, visits 39, own research
+NOINDEX	/anime/sazae-san	
+NOINDEX	/anime/nintama-rantarou	
+NOINDEX	/anime/ryoutei-no-aji	
+NOINDEX	/anime/chibi-maruko-chan-1995	
+KEEP	/anime/hotaru-no-yomeiri	bing 227, bing shown, visits 32, own research
+KEEP	/anime/hotaru-no-yomeiri/next-season	hub/researched type
+NOINDEX	/anime/sasaki-to-pii-chan-2nd-season	
+NOINDEX	/anime/sore-ike-anpanman	
+NOINDEX	/anime/arknights	
+NOINDEX	/anime/bonobono-2016	
+NOINDEX	/anime/chiikawa	
+NOINDEX	/anime/xian-ni	
+NOINDEX	/anime/ojarumaru	
+KEEP	/anime/dragon-ball-super-beerus	bing 15, visits 6
+NOINDEX	/anime/hifuu-club-activity-record-the-sealed-esoteric-history	
+NOINDEX	/anime/kanojo-no-tomodachi	
+KEEP	/anime/Ranma-12-2024-3	bing 8, own research
+NOINDEX	/anime/ninjala	
+NOINDEX	/anime/shadowverse-web	
+KEEP	/anime/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu	bing 573, bing shown, visits 37, own research
+KEEP	/anime/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu/next-season	hub/researched type
+KEEP	/anime/attack-on-titan	visits 43, own research
+KEEP	/anime/attack-on-titan/next-season	hub/researched type
+KEEP	/anime/boku-no-hero-academia	own research
+KEEP	/anime/boku-no-hero-academia/next-season	hub/researched type
+NOINDEX	/anime/boku-no-hero-academia-2nd-season	
+KEEP	/anime/boku-no-hero-academia-2nd-season/next-season	hub/researched type
+KEEP	/anime/one-punch-man	visits 3, own research
+KEEP	/anime/one-punch-man/next-season	hub/researched type
+NOINDEX	/anime/boku-no-hero-academia-3rd-season	
+KEEP	/anime/boku-no-hero-academia-3rd-season/next-season	hub/researched type
+KEEP	/anime/death-note	google, visits 18, own research
+KEEP	/anime/death-note/next-season	google, hub/researched type
+KEEP	/anime/death-note/openings-endings	google, hub/researched type
+KEEP	/anime/fullmetal-alchemist-brotherhood	own research
+KEEP	/anime/fullmetal-alchemist-brotherhood/next-season	google, hub/researched type
+KEEP	/anime/fullmetal-alchemist-brotherhood/openings-endings	google, visits 4, hub/researched type
+KEEP	/anime/kimi-no-na-wa	own research
+KEEP	/anime/hunter-x-hunter-2011	visits 14, own research
+KEEP	/anime/hunter-x-hunter-2011/next-season	google, hub/researched type
+KEEP	/anime/kimetsu-no-yaiba	own research
+KEEP	/anime/kimetsu-no-yaiba/next-season	google, hub/researched type
+KEEP	/anime/nanatsu-no-taizai	own research
+KEEP	/anime/nanatsu-no-taizai/next-season	hub/researched type
+NOINDEX	/anime/shingeki-no-kyojin-2	
+KEEP	/anime/shingeki-no-kyojin-2/next-season	hub/researched type
+KEEP	/anime/koe-no-katachi	own research
+NOINDEX	/anime/shingeki-no-kyojin-3	
+KEEP	/anime/shingeki-no-kyojin-3/next-season	hub/researched type
+KEEP	/anime/spirited-away	own research
+NOINDEX	/anime/shingeki-no-kyojin-3-part-2	
+KEEP	/anime/shingeki-no-kyojin-3-part-2/next-season	hub/researched type
+NOINDEX	/anime/ansatsu-kyoushitsu-tv-2	
+KEEP	/anime/ansatsu-kyoushitsu-tv-2/next-season	hub/researched type
+KEEP	/anime/haikyuu	visits 7, own research
+KEEP	/anime/haikyuu/next-season	hub/researched type
+KEEP	/anime/ansatsu-kyoushitsu-tv	own research
+KEEP	/anime/ansatsu-kyoushitsu-tv/next-season	hub/researched type
+NOINDEX	/anime/nanatsu-no-taizai-imashime-no-fukkatsu	
+KEEP	/anime/nanatsu-no-taizai-imashime-no-fukkatsu/next-season	hub/researched type
+KEEP	/anime/no-game-no-life	own research
+KEEP	/anime/no-game-no-life/next-season	hub/researched type
+KEEP	/anime/steins-gate	google, own research
+KEEP	/anime/steins-gate/next-season	hub/researched type
+NOINDEX	/anime/kimetsu-no-yaiba-movie-mugen-ressha-hen	
+KEEP	/anime/shigatsu-wa-kimi-no-uso	own research
+KEEP	/anime/shigatsu-wa-kimi-no-uso/next-season	hub/researched type
+KEEP	/anime/jujutsu-kaisen	visits 26, own research
+KEEP	/anime/jujutsu-kaisen/next-season	hub/researched type
+KEEP	/anime/shingeki-no-kyojin-the-final-season	own research
+KEEP	/anime/shingeki-no-kyojin-the-final-season/next-season	hub/researched type
+KEEP	/anime/naruto-shippuden	visits 109, own research
+KEEP	/anime/naruto-shippuden/next-season	hub/researched type
+KEEP	/anime/yakusoku-no-neverland	own research
+KEEP	/anime/yakusoku-no-neverland/next-season	hub/researched type
+KEEP	/anime/toradora	google, visits 3, own research
+KEEP	/anime/toradora/next-season	hub/researched type
+NOINDEX	/anime/haikyuu-2	
+KEEP	/anime/haikyuu-2/next-season	hub/researched type
+KEEP	/anime/sword-art-online	own research
+KEEP	/anime/sword-art-online/next-season	hub/researched type
+KEEP	/anime/code-geass-lelouch-of-the-rebellion	own research
+KEEP	/anime/code-geass-lelouch-of-the-rebellion/next-season	hub/researched type
+KEEP	/anime/noragami	google, own research
+KEEP	/anime/noragami/next-season	hub/researched type
+KEEP	/anime/tokyo-ghoul	own research
+KEEP	/anime/tokyo-ghoul/next-season	hub/researched type
+KEEP	/anime/howl-s-moving-castle	own research
+KEEP	/anime/shokugeki-no-souma	own research
+KEEP	/anime/shokugeki-no-souma/next-season	hub/researched type
+NOINDEX	/anime/noragami-aragoto	
+KEEP	/anime/noragami-aragoto/next-season	hub/researched type
+KEEP	/anime/boku-dake-ga-inai-machi	own research
+KEEP	/anime/boku-dake-ga-inai-machi/next-season	hub/researched type
+NOINDEX	/anime/haikyuu-karasuno-koukou-vs-shiratorizawa-gakuen-koukou	
+KEEP	/anime/haikyuu-karasuno-koukou-vs-shiratorizawa-gakuen-koukou/next-season	hub/researched type
+KEEP	/anime/kiseijuu	own research
+KEEP	/anime/kiseijuu/next-season	hub/researched type
+KEEP	/anime/naruto	visits 64, own research
+KEEP	/anime/mob-psycho-100	own research
+KEEP	/anime/cowboy-bebop	google, own research
+KEEP	/anime/cowboy-bebop/next-season	hub/researched type
+NOINDEX	/anime/boku-no-hero-academia-5th-season	
+KEEP	/anime/code-geass-lelouch-of-the-rebellion-r2	visits 13
+KEEP	/anime/code-geass-lelouch-of-the-rebellion-r2/next-season	hub/researched type
+KEEP	/anime/re-zero-kara-hajimeru-isekai-seikatsu	visits 6, own research
+KEEP	/anime/violet-evergarden	own research
+KEEP	/anime/fullmetal-alchemist	google, own research
+KEEP	/anime/fate-zero	own research
+KEEP	/anime/princess-mononoke	own research
+KEEP	/anime/angel-beats	own research
+KEEP	/anime/angel-beats/next-season	hub/researched type
+NOINDEX	/anime/avatar-the-last-airbender-book-3-fire	
+KEEP	/anime/tengen-toppa-gurren-lagann	own research
+KEEP	/anime/tengen-toppa-gurren-lagann/next-season	hub/researched type
+KEEP	/anime/anohana-the-flower-we-saw-that-day	own research
+KEEP	/anime/my-neighbor-totoro	own research
+KEEP	/anime/psycho-pass	own research
+NOINDEX	/anime/one-punch-man-2	
+NOINDEX	/anime/fairy-tail-2018	
+KEEP	/anime/death-parade	own research
+KEEP	/anime/death-parade/next-season	hub/researched type
+KEEP	/anime/mirai-nikki-tv	own research
+NOINDEX	/anime/kimetsu-no-yaiba-yuukaku-hen	
+KEEP	/anime/kill-la-kill	google, own research
+KEEP	/anime/wolf-children	own research
+KEEP	/anime/ao-no-exorcist	own research
+NOINDEX	/anime/fate-zero-2nd-season	
+KEEP	/anime/dr-stone	google, own research
+KEEP	/anime/shingeki-no-kyojin-kuinaki-sentaku	visits 9
+NOINDEX	/anime/ansatsu-kyoushitsu-tv-2nd-season-kagaijugyou-hen	
+KEEP	/anime/kono-subarashii-sekai-ni-shukufuku-wo	own research
+KEEP	/anime/bakemonogatari	own research
+KEEP	/anime/ouran-koukou-host-club	own research
+NOINDEX	/anime/clannad-after-story	
+NOINDEX	/anime/avatar-the-last-airbender-book-2-earth	
+NOINDEX	/anime/shokugeki-no-souma-ni-no-sara	
+NOINDEX	/anime/kono-subarashii-sekai-ni-shukufuku-wo-2	
+KEEP	/anime/neon-genesis-evangelion	own research
+NOINDEX	/anime/sword-art-online-ii	
+KEEP	/anime/fairy-tail	own research
+NOINDEX	/anime/kimetsu-no-yaiba-natagumo-yama-hen	
+KEEP	/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen	google, own research
+KEEP	/anime/the-devil-is-a-part-timer	own research
+KEEP	/anime/soul-eater	google, own research
+KEEP	/anime/durarara	own research
+KEEP	/anime/hunter-x-hunter	visits 3
+KEEP	/anime/akame-ga-kill	own research
+KEEP	/anime/seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-wo-minai	own research
+KEEP	/anime/another	google, visits 6, own research
+KEEP	/anime/mahou-shoujo-madoka-magica	google, own research
+NOINDEX	/anime/no-game-no-life-zero	
+KEEP	/anime/hotarubi-no-mori-e	own research
+KEEP	/anime/saiki-kusuo-no-psi-nan-tv	own research
+KEEP	/anime/bleach	google, visits 47, own research
+NOINDEX	/anime/shingeki-no-kyojin-season-3-specials	
+NOINDEX	/anime/mob-psycho-100-ii	
+KEEP	/anime/tokyo-ghoul-2	own research
+KEEP	/anime/samurai-champloo	own research
+KEEP	/anime/hyouka	google, visits 6, own research
+NOINDEX	/anime/shokugeki-no-souma-san-no-sara	
+KEEP	/anime/clannad	own research
+KEEP	/anime/elfen-lied	own research
+NOINDEX	/anime/avatar-the-last-airbender-book-1-water	
+KEEP	/anime/chuunibyou-demo-koi-ga-shitai	own research
+KEEP	/anime/kuroko-no-basket	own research
+KEEP	/anime/kaichou-wa-maid-sama	own research
+NOINDEX	/anime/haikyuu-to-the-top	
+KEEP	/anime/made-in-abyss	own research
+KEEP	/anime/sakurasou-no-pet-na-kanojo	own research
+NOINDEX	/anime/kimetsu-no-yaiba-mugen-ressha-hen	
+KEEP	/anime/yahari-ore-no-seishun-love-comedy-wa-machigatteiru	own research
+KEEP	/anime/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-no-darou-ka	own research
+NOINDEX	/anime/kimetsu-no-yaiba-hashira-gou-kaigi-chouyashiki-hen	
+KEEP	/anime/high-school-of-the-dead	visits 3, own research
+KEEP	/anime/tensei-shitara-slime-datta-ken	own research
+KEEP	/anime/the-girl-who-leapt-through-time	google, own research
+KEEP	/anime/jojo-s-bizarre-adventure-2012	own research
+KEEP	/anime/tate-no-yuusha-no-nariagari	own research
+KEEP	/anime/gintama	own research
+NOINDEX	/anime/fairy-tail-2014	
+KEEP	/anime/kobayashi-san-chi-no-maid-dragon	own research
+NOINDEX	/anime/haikyuu-to-the-top-2	
+KEEP	/anime/black-clover-tv	visits 45, own research
+KEEP	/anime/magi-the-kingdom-of-magic	own research
+NOINDEX	/anime/shingeki-no-kyojin-movie-3-kakusei-no-houkou	
+KEEP	/anime/charlotte	own research
+KEEP	/anime/nichijou	own research
+KEEP	/anime/baccano	own research
+NOINDEX	/anime/hunter-x-hunter-greed-island	
+NOINDEX	/anime/dragon-ball-z	
+KEEP	/anime/high-school-dxd	own research
+KEEP	/anime/darling-in-the-franxx	google, own research
+KEEP	/anime/tokyo-ghoul-re	own research
+KEEP	/anime/log-horizon	own research
+KEEP	/anime/deadman-wonderland	own research
+KEEP	/anime/kyoukai-no-kanata	google, own research
+KEEP	/anime/overlord	own research
+KEEP	/anime/spice-and-wolf	own research
+KEEP	/anime/hellsing-ultimate	own research
+KEEP	/anime/guilty-crown	own research
+KEEP	/anime/fate-stay-night-unlimited-blade-works-2014	google
+KEEP	/anime/tokyo-revengers	bing 29, visits 19, own research
+KEEP	/anime/black-butler	own research
+KEEP	/anime/nanatsu-no-taizai-movie-tenkuu-no-torawarebito	google
+NOINDEX	/anime/shingeki-no-kyojin-movie-2-jiyuu-no-tsubasa	
+KEEP	/anime/zankyou-no-terror	own research
+KEEP	/anime/the-disappearance-of-haruhi-suzumiya	own research
+NOINDEX	/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen-2	
+KEEP	/anime/mahoutsukai-no-yome	own research
+KEEP	/anime/owari-no-seraph	own research
+KEEP	/anime/my-little-monster	own research
+NOINDEX	/anime/magi-the-labyrinth-of-magic	
+KEEP	/anime/spy-x-family	visits 3, own research
+NOINDEX	/anime/the-melancholy-of-haruhi-suzumiya	
+KEEP	/anime/bungou-stray-dogs	google, own research
+KEEP	/anime/nisekoi	own research
+KEEP	/anime/darker-than-black	own research
+NOINDEX	/anime/deleted-kakashi	
+KEEP	/anime/mushishi	own research
+KEEP	/anime/kakegurui	google, own research
+NOINDEX	/anime/neon-genesis-evangelion-the-end-of-evangelion	
+KEEP	/anime/kimi-no-suizou-wo-tabetai	visits 8, own research
+KEEP	/anime/five-centimeters-per-second	own research
+NOINDEX	/anime/kuroko-no-basket-2	
+NOINDEX	/anime/yahari-ore-no-seishun-love-comedy-wa-machigatteiru-zoku	
+KEEP	/anime/gekkan-shoujo-nozaki-kun	own research
+KEEP	/anime/k-on	own research
+KEEP	/anime/black-lagoon	own research
+KEEP	/anime/banana-fish	own research
+KEEP	/anime/tenki-no-ko-weathering-with-you	own research
+KEEP	/anime/dororo	own research
+NOINDEX	/anime/monogatari-series-second-season	
+NOINDEX	/anime/jojo-s-bizarre-adventure-stardust-crusaders-2	
+KEEP	/anime/dragon-ball	visits 3, own research
+NOINDEX	/anime/saiki-kusuo-no-psi-nan-2	
+KEEP	/anime/monster	google, visits 38, own research
+KEEP	/anime/yuri-on-ice	own research
+KEEP	/anime/kiki-s-delivery-service	own research
+KEEP	/anime/jojo-s-bizarre-adventure-diamond-is-unbreakable	own research
+KEEP	/anime/shinsekai-yori	google, visits 5, own research
+NOINDEX	/anime/kuroko-no-basket-3rd-season	
+KEEP	/anime/danshi-koukousei-no-nichijou	own research
+NOINDEX	/anime/shokugeki-no-souma-san-no-sara-toutsuki-ressha-hen	
+NOINDEX	/anime/boku-no-hero-academia-4th-season	
+KEEP	/anime/mahouka-koukou-no-rettousei	own research
+NOINDEX	/anime/fate-stay-night-unlimited-blade-works-tv-2	
+KEEP	/anime/the-garden-of-words	own research
+NOINDEX	/anime/peace-sign	
+KEEP	/anime/golden-time	google, own research
+KEEP	/anime/welcome-to-the-n-h-k	own research
+KEEP	/anime/kimi-ni-todoke	own research
+KEEP	/anime/danganronpa-kibou-no-gakuen-to-zetsubou-no-koukousei-the-animation	own research
+KEEP	/anime/boruto-naruto-next-generations	google, visits 15
+KEEP	/anime/akatsuki-no-yona	own research
+KEEP	/anime/flcl	own research
+KEEP	/anime/grave-of-the-fireflies	visits 5, own research
+NOINDEX	/anime/jojo-s-bizarre-adventure-stardust-crusaders	
+KEEP	/anime/kimetsu-no-yaiba-kyoudai-no-kizuna	google
+KEEP	/anime/date-a-live	own research
+NOINDEX	/anime/ghost-in-the-shell	
+NOINDEX	/anime/kimetsu-no-yaiba-tsuzumi-yashiki-hen	
+KEEP	/anime/sekai-saikyou-no-majo-hajimemashita	bing 8
+NOINDEX	/anime/romeria-senki-maou-wo-taoshita-nochi-mo-jinrui-yabasou-dakara-guntai-soshiki-shita	
+KEEP	/anime/koori-no-jouheki-2nd-season	bing 11, own research
+NOINDEX	/anime/magical-knight-rayearth-2026	
+NOINDEX	/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku	
+NOINDEX	/anime/toaru-anbu-no-item	
+NOINDEX	/anime/tensei-shita-dai-seijo-wa-seijo-de-aru-koto-wo-hita-kakusu	
+NOINDEX	/anime/kyouran-reijou-nia-liston	
+NOINDEX	/anime/blue-archive-anime-pv	
+NOINDEX	/anime/tougen-anki-nikko-kegon-falls-arc	
+NOINDEX	/anime/enter-the-garden	
+NOINDEX	/anime/azur-lane-anime-pv	
+KEEP	/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-ii	own research
+NOINDEX	/anime/beyblade-x	
+NOINDEX	/anime/douluo-dalu-2-jueshi-tangmen	
+NOINDEX	/anime/lian-qi-shi-wan-nian	
+NOINDEX	/anime/ni-tian-zhizun	
+NOINDEX	/anime/hanakappa	
+NOINDEX	/anime/puzzle-dragon	
+NOINDEX	/anime/girigiri-warukunai-watame	
+KEEP	/anime/yowaki-max-reijou-nano-ni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta	bing 21, bing shown, visits 4, own research
+NOINDEX	/anime/shikaru-neko	
+KEEP	/anime/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu	visits 5
+NOINDEX	/anime/sensha-isu-tank-chair	
+NOINDEX	/anime/meitantei-precure	
+NOINDEX	/anime/tunshi-xingkong-4	
+NOINDEX	/anime/shiotaiou-no-satou-san-ga-ore-ni-dake-amai	
+NOINDEX	/anime/tom-to-jerry-2022	
+KEEP	/anime/temppal-item-no-chikara	own research
+NOINDEX	/anime/zombie-sagashitemasu	
+NOINDEX	/anime/vertex-force	
+NOINDEX	/anime/zhe-tian	
+NOINDEX	/anime/fx-fighter-kurumi-chan	
+NOINDEX	/anime/chitose-kun-wa-ramune-bin-no-naka-part-2	
+NOINDEX	/anime/yamato-yo-towa-ni-rebel3199	
+KEEP	/anime/uchi-no-otouto-domo-ga-sumimasen	visits 4
+NOINDEX	/anime/mezametara-saikyou-soubi-to-uchuusen-mochi-datta-node-ikkodate-mezashite-youhei-to-shite-jiyuu-ni-ikitai	
+NOINDEX	/anime/yu-gi-oh-card-game-the-chronicles-ona	
+NOINDEX	/anime/shuiro-no-kamen	
+KEEP	/anime/choujun-choujou-senpai	bing 1
+NOINDEX	/anime/kanata-kara	
+NOINDEX	/anime/tensei-goblin-dakedo-shitsumon-aru	
+NOINDEX	/anime/mashle-season-3	
+NOINDEX	/anime/isekai-de-cheat-skill-wo-te-ni-shita-ore-wa-genjitsu-sekai-wo-mo-musou-suru-level-up-wa-jinsei-wo-kaeta-shin-anime	
+NOINDEX	/anime/sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru-2nd-season	
+NOINDEX	/anime/one-piece-wit	
+NOINDEX	/anime/Tokidoki-Bosotto-Russiago-de-Dereru-Tonari-no-Alyasan-Season-2	
+NOINDEX	/anime/shangri-la-frontier-3rd-season	
+NOINDEX	/anime/spice-and-wolf-merchant-meets-the-wise-wolf-season-2	
+NOINDEX	/anime/sakamoto-days-season-2	
+KEEP	/anime/Kusuriya-no-Hitorigoto-Bouhi-no-Hihou	bing 4
+NOINDEX	/anime/one-punch-man-3-part-2	
+NOINDEX	/anime/kininatteru-hito-ga-otoko-ja-nakatta	
+NOINDEX	/anime/sekiro-no-defeat	
+NOINDEX	/anime/kakunaru-ue-wa	
+NOINDEX	/anime/Kuroiwa-Medaka-ni-Watashi-no-Kawaii-ga-Tsuujinai-2nd-Season	
+NOINDEX	/anime/blue-eye-samurai-season-2	
+NOINDEX	/anime/bang-dream-it-s-mygo-ave-mujica-zoku-hen	
+NOINDEX	/anime/akane-banashi-2nd-season	
+NOINDEX	/anime/historie	
+NOINDEX	/anime/marriagetoxin-2nd-season	
+NOINDEX	/anime/medalist-movie	
+NOINDEX	/anime/hirayasumi	
+NOINDEX	/anime/bless	
+NOINDEX	/anime/jirai-nan-desu-ka-chihara-san	
+NOINDEX	/anime/ghost-yoru-no-hate	
+NOINDEX	/anime/shin-samurai-den-yaiba-2	
+NOINDEX	/anime/killtube	
+NOINDEX	/anime/isekai-tensei-soudouki	
+NOINDEX	/anime/neko-to-ryuu-2nd-season	
+NOINDEX	/anime/ramen-aka-neko-2nd-season	
+NOINDEX	/anime/game-sekai-tensei-dankatsu-gamer-wa-dungeon-shuukatsu-no-susume-wo-hajime-kara-play-suru	
+NOINDEX	/anime/spirit-circle	
+NOINDEX	/anime/monster-strike-meraxdeath-shinigami-to-boku-no-ijou-na-koi	
+KEEP	/anime/futsutsuka-na-akujo-de-wa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2	bing 2, bing shown
+NOINDEX	/anime/shishite-ikiru-sss-kyuu-hunter	
+NOINDEX	/anime/isshiki-san-wa-koi-wo-shiritai	
+NOINDEX	/anime/arafou-kenja-no-isekai-seikatsu-nikki	
+NOINDEX	/anime/megane-tokidoki-yankee-kun	
+NOINDEX	/anime/mairimashita-iruma-kun-if-episode-of-mafia	
+NOINDEX	/anime/kono-hon-wo-nusumu-mono-wa	
+NOINDEX	/anime/hinagiku-no-jinsei	
+NOINDEX	/anime/kusunoki-no-bannin	
+KEEP	/anime/vinland-saga	own research
+KEEP	/anime/relife	google, visits 4, own research
+KEEP	/anime/horimiya	visits 6, own research
+KEEP	/anime/prison-school	google, visits 6, own research
+KEEP	/anime/devilman-crybaby	google, own research
+KEEP	/anime/plastic-memories	own research
+KEEP	/anime/fruits-basket-2019	own research
+KEEP	/anime/serial-experiments-lain	google, own research
+KEEP	/anime/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-tv	own research
+KEEP	/anime/chainsaw-man	own research
+KEEP	/anime/youjo-senki	own research
+KEEP	/anime/rakudai-kishi-no-cavalry	own research
+KEEP	/anime/goblin-slayer	own research
+KEEP	/anime/perfect-blue	own research
+KEEP	/anime/mushoku-tensei-isekai-ittara-honki-dasu	own research
+KEEP	/anime/beastars	own research
+KEEP	/anime/tower-of-god	own research
+KEEP	/anime/5-toubun-no-hanayome	own research
+KEEP	/anime/wonder-egg-priority	own research
+KEEP	/anime/the-god-of-highschool-series	own research
+KEEP	/anime/sono-bisque-doll-wa-koi-wo-suru	own research
+KEEP	/anime/fumetsu-no-anata-e	own research
+KEEP	/anime/kanojo-okarishimasu	own research
+KEEP	/anime/komi-san-wa-komyushou-desu	own research
+KEEP	/anime/maou-gakuin-no-futekigousha-shijou-saikyou-no-maou-no-shiso-tensei-shite-shison-tachi-no-gakkou-e-kayou	own research
+KEEP	/anime/tonikaku-kawaii	own research
+KEEP	/anime/ijiranaide-nagatoro-san	own research
+KEEP	/anime/eighty-six	own research
+KEEP	/anime/cyberpunk-edgerunners	own research
+KEEP	/anime/sousou-no-frieren	own research
+KEEP	/anime/oshi-no-ko	own research
+KEEP	/anime/solo-leveling	bing 1, visits 8, own research
+KEEP	/anime/blue-lock	own research
+KEEP	/anime/kage-no-jitsuryokusha-ni-naritakute	google, own research
+KEEP	/anime/jigokuraku	own research
+KEEP	/anime/yofukashi-no-uta	own research
+KEEP	/anime/bocchi-the-rock	own research
+KEEP	/anime/enen-no-shouboutai	visits 3, own research
+KEEP	/anime/DAN-DA-DAN	own research
+KEEP	/anime/kusuriya-no-hitorigoto	own research
+KEEP	/anime/mashle	own research
+KEEP	/anime/kaijuu-8-gou	own research
+KEEP	/anime/gachiakuta	own research
+KEEP	/anime/ghost-in-the-shell-2015	own research
+KEEP	/anime/ghost-in-the-shell-stand-alone-complex	own research
+KEEP	/anime/ghost-in-the-shell-2-0	own research
+KEEP	/anime/toaru-majutsu-no-index	own research
+KEEP	/anime/jibaku-shounen-hanako-kun	own research
+KEEP	/anime/black-bullet	own research
+KEEP	/anime/great-teacher-onizuka	own research
+KEEP	/anime/trigun	own research
+KEEP	/anime/kokoro-connect	own research
+KEEP	/anime/fate-kaleid-liner-prisma-illya	own research
+KEEP	/anime/kekkai-sensen	own research
+KEEP	/anime/barakamon	own research
+KEEP	/anime/boku-wa-tomodachi-ga-sukunai	own research
+KEEP	/anime/suzume-no-tojimari	own research
+KEEP	/anime/masamune-kun-no-revenge	own research
+KEEP	/anime/sk8	own research
+KEEP	/anime/dragon-ball-z-movie-14-kami-to-kami	own research
+KEEP	/anime/rurouni-kenshin-meiji-kenkaku-romantan-2023	own research
+KEEP	/anime/btooom	own research
+KEEP	/anime/higurashi-no-naku-koro-ni	google, own research
+KEEP	/anime/wotaku-ni-koi-wa-muzukashii	own research
+KEEP	/anime/akira	own research
+KEEP	/anime/k-project	own research
+KEEP	/anime/oreimo	own research
+KEEP	/anime/kamisama-hajimemashita-kiss	visits 3, own research
+KEEP	/anime/free	own research
+KEEP	/anime/given	visits 3, own research
+KEEP	/anime/yu-yu-hakusho	own research
+KEEP	/anime/ao-haru-ride	own research
+KEEP	/anime/zero-no-tsukaima	own research
+KEEP	/anime/summer-wars	own research
+KEEP	/anime/berserk	visits 5, own research
+KEEP	/anime/inuyasha	google, own research
+KEEP	/anime/the-world-god-only-knows	own research
+KEEP	/anime/watashi-ga-motenai-no-wa-dou-kangaetemo-omaera-ga-warui	own research
+KEEP	/anime/katanagatari	own research
+KEEP	/anime/accel-world	own research
+KEEP	/anime/laputa-castle-in-the-sky	own research
+KEEP	/anime/eden-of-the-east	own research
+KEEP	/anime/gate-jieitai-kanochi-nite-kaku-tatakaeri	google, own research
+KEEP	/anime/trinity-seven	own research
+KEEP	/anime/akagami-no-shirayuki-hime	own research
+KEEP	/anime/kiznaiver	own research
+KEEP	/anime/shimoneta-to-iu-gainen-ga-sonzai-shinai-taikutsu-na-sekai	own research
+KEEP	/anime/blood-lad	own research
+KEEP	/anime/orange	own research
+KEEP	/anime/koutetsujou-no-kabaneri	own research
+KEEP	/anime/nagi-no-asukara	own research
+KEEP	/anime/yamada-kun-to-7-nin-no-majo-tv	own research
+KEEP	/anime/lucky-star	own research
+KEEP	/anime/baka-to-test-to-shoukanjuu	own research
+KEEP	/anime/claymore	own research
+KEEP	/anime/ore-monogatari	own research
+KEEP	/anime/amagi-brilliant-park	own research
+KEEP	/anime/ergo-proxy	own research
+KEEP	/anime/d-gray-man	own research
+KEEP	/anime/sakamoto-desu-ga	own research
+KEEP	/anime/hai-to-gensou-no-grimgar	own research
+KEEP	/anime/sukitte-ii-na-yo	own research
+KEEP	/anime/natsume-yuujinchou	google, own research
+KEEP	/anime/kore-wa-zombie-desu-ka	own research
+KEEP	/anime/bakuman	own research
+KEEP	/anime/zetsuen-no-tempest	own research
+KEEP	/anime/rosario-vampire	own research
+KEEP	/anime/bunny-drop	own research
+KEEP	/anime/sankarea	own research
+KEEP	/anime/rurouni-kenshin	own research
+KEEP	/anime/bakemono-no-ko	own research
+KEEP	/anime/little-witch-academia-tv	own research
+KEEP	/anime/aldnoah-zero	google, own research
+KEEP	/anime/monster-musume-no-iru-nichijou	google, own research
+KEEP	/anime/3-gatsu-no-lion	own research
+KEEP	/anime/is-infinite-stratos	own research
+KEEP	/anime/strike-the-blood	own research
+KEEP	/anime/shiki-anime	google, own research
+KEEP	/anime/nana	google, visits 3, own research
+KEEP	/anime/91-days	visits 4, own research
+KEEP	/anime/school-days	google, own research
+KEEP	/anime/nausicaa-of-the-valley-of-the-wind	own research
+KEEP	/anime/problem-children-are-coming-from-another-world-aren-t-they	own research
+KEEP	/anime/hajime-no-ippo	own research
+KEEP	/anime/stand-by-me-doraemon	own research
+KEEP	/anime/baki-ona	own research
+KEEP	/anime/gantz	own research
+KEEP	/anime/Ranma-12-2024	visits 4, own research
+KEEP	/anime/oemojisangjuui	own research
+KEEP	/anime/akuma-kun-shin	own research
+KEEP	/anime/dungeon-meshi	own research
+KEEP	/anime/watashi-no-shiawase-na-kekkon	own research
+KEEP	/anime/ao-no-hako	own research
+KEEP	/anime/sakamoto-days	own research
+KEEP	/anime/hikaru-ga-shinda-natsu	own research
+KEEP	/anime/tongari-boushi-no-atelier	own research
+KEEP	/anime/daemons-of-the-shadow-realm	own research
+KEEP	/anime/garouden-the-way-of-the-lone-wolf	own research
+KEEP	/anime/suki-demo-kirai-na-ama-no-jaku	own research
+KEEP	/anime/scarlet	own research
+KEEP	/anime/Mononoke-Karakasa	own research
+KEEP	/anime/pokemon	own research
+KEEP	/anime/wind-breaker	own research
+KEEP	/anime/shangri-la-frontier	own research
+KEEP	/anime/mairimashita-iruma-kun	own research
+KEEP	/anime/vanitas-no-carte	own research
+KEEP	/anime/arifureta-shokugyou-de-sekai-saikyou	visits 3, own research
+KEEP	/anime/otomege-sekai-wa-mob-ni-kibishii-sekai-desu	own research
+KEEP	/anime/xian-wang-de-richang-shenghuo	visits 4, own research
+KEEP	/anime/nige-jouzu-no-wakagimi	own research
+KEEP	/anime/tsue-to-tsurugi-no-wistoria	own research
+KEEP	/anime/make-heroine-ga-oosugiru	own research
+KEEP	/anime/bye-bye-earth	own research
+KEEP	/anime/kakkou-no-iinazuke	own research
+KEEP	/anime/ansatsusha-de-aru-ore-no-status-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-no-da-ga	own research
+KEEP	/anime/clevatess-majuu-no-ou-to-akago-to-kabane-no-yuusha	own research
+KEEP	/anime/izure-saikyou-no-renkinjutsushi	own research
+KEEP	/anime/kenka-dokugaku	own research
+KEEP	/anime/maou-sama-retry	own research
+KEEP	/anime/yaiba	own research
+KEEP	/anime/isekai-nonbiri-nouka	own research
+KEEP	/anime/otonari-no-tenshisama-ni-itsunomanika-dame-ningen-ni-sareteita-Ken	bing 2, bing shown, own research
+KEEP	/anime/amagami-san-chi-no-enmusubi	own research
+KEEP	/anime/akebi-chan-no-sailor-fuku	own research
+KEEP	/anime/kono-sekai-wa-fukanzen-sugiru	own research
+KEEP	/anime/beyblade-burst	own research
+KEEP	/anime/ousama-ranking	own research
+KEEP	/anime/hataraku-saibou-tv	own research
+KEEP	/anime/itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu	own research
+KEEP	/anime/tsuki-ga-michibiku-isekai-douchuu	own research
+KEEP	/anime/tondemo-skill-de-isekai-hourou-meshi	own research
+KEEP	/anime/tensei-shitara-dai-nana-ouji-dattanode-kimamani-majutsu-wo-kiwamemasu	bing 1, own research
+KEEP	/anime/fool-night	own research
+KEEP	/anime/okiraku-ryoushu-no-tanoshii-ryouchi-bouei	own research
+KEEP	/anime/zom-100-zombie-ni-naru-made-ni-shitai-100-no-koto	own research
+KEEP	/anime/demons-crest	own research
+KEEP	/anime/nige-jouzu-no-wakagimi-2nd-season	own research
+KEEP	/anime/tsuihou-sareta-tensei-juukishi-wa-game-sashiki-de-musou-suru	bing 39, own research
+KEEP	/anime/tensei-shitara-slime-datta-ken-4th-season	own research
+KEEP	/anime/black-torch	own research
+KEEP	/anime/Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-3	visits 8, own research
+KEEP	/anime/steel-ball-run-jojo-no-kimyou-na-bouken	own research
+KEEP	/anime/ao-no-hako-2	own research
+KEEP	/anime/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu	visits 67, own research
+KEEP	/anime/re-zero-kara-hajimeru-isekai-seikatsu-4	own research
+KEEP	/anime/yasei-no-last-boss-ga-arawareta-2nd-season	own research
+KEEP	/anime/psyren	own research
+KEEP	/anime/hanaori-san-wa-tensei-shite-mo-kenka-ga-shitai	own research
+KEEP	/anime/arifureta-shokugyou-de-sekai-saikyou-3rd-season	own research
+KEEP	/anime/oshi-no-ko-season-3	own research
+KEEP	/anime/tenmaku-no-jaadugar	own research
+KEEP	/anime/Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-2-Part-2	own research
+KEEP	/anime/hanazakari-no-kimitachi-e-2nd-season	own research
+KEEP	/anime/mairimashita-iruma-kun-3rd-season	own research
+KEEP	/anime/Mononoke-Hebigami	own research
+KEEP	/anime/kono-subarashii-sekai-ni-bakuen-wo	own research
+KEEP	/anime/watashi-no-shiawase-na-kekkon-shinsaku-anime	own research
+KEEP	/anime/bleach-sennen-kessen-hen-kashintan	own research
+NOINDEX	/anime/eureka-seven	
+NOINDEX	/anime/himouto-umaru-chan	
+NOINDEX	/anime/to-love-ru	
+NOINDEX	/anime/saenai-heroine-no-sodate-kata	
+NOINDEX	/anime/chihayafuru	
+NOINDEX	/anime/shakugan-no-shana	
+NOINDEX	/anime/the-tatami-galaxy	
+NOINDEX	/anime/full-metal-panic	
+NOINDEX	/anime/shirobako	
+NOINDEX	/anime/grisaia-no-kajitsu	
+NOINDEX	/anime/shinmai-maou-no-testament	
+NOINDEX	/anime/seitokai-yakuindomo	
+KEEP	/anime/grand-blue	google
+NOINDEX	/anime/mekaku-city-actors	
+NOINDEX	/anime/kara-no-kyoukai-1-fukan-fuukei	
+NOINDEX	/anime/heaven-s-lost-property	
+NOINDEX	/anime/drifters-tv	
+NOINDEX	/anime/isekai-maou-to-shoukan-shoujo-no-dorei-majutsu	
+NOINDEX	/anime/hibike-euphonium	
+NOINDEX	/anime/working-1	
+NOINDEX	/anime/non-non-biyori	
+NOINDEX	/anime/cardcaptor-sakura	
+NOINDEX	/anime/love-live-school-idol-project	
+NOINDEX	/anime/shingeki-no-bahamut-genesis	
+NOINDEX	/anime/yuru-camp	
+NOINDEX	/anime/kino-no-tabi-the-beautiful-world	
+NOINDEX	/anime/karakai-jouzu-no-takagi-san	
+NOINDEX	/anime/sayonara-zetsubou-sensei	
+NOINDEX	/anime/yuru-yuri	
+NOINDEX	/anime/haiyore-nyaruko-san	
+NOINDEX	/anime/world-trigger	
+NOINDEX	/anime/nodame-cantabile	
+NOINDEX	/anime/bishoujo-senshi-sailor-moon	
+NOINDEX	/anime/amagami-ss	
+NOINDEX	/anime/zombieland-saga	
+NOINDEX	/anime/jigoku-shoujo	
+NOINDEX	/anime/little-busters	
+KEEP	/anime/digimon-adventure	visits 5
+NOINDEX	/anime/mononoke	
+NOINDEX	/anime/school-rumble	
+NOINDEX	/anime/ginga-eiyuu-densetsu	
+NOINDEX	/anime/tales-of-zestiria-the-x	
+NOINDEX	/anime/ef-a-tale-of-memories	
+NOINDEX	/anime/girls-und-panzer	
+NOINDEX	/anime/xxxholic	
+NOINDEX	/anime/initial-d-first-stage	
+NOINDEX	/anime/dorohedoro	
+NOINDEX	/anime/gatchaman-crowds	
+NOINDEX	/anime/tiger-bunny	
+NOINDEX	/anime/uchuu-kyoudai	
+NOINDEX	/anime/golden-kamuy	
+NOINDEX	/anime/sidonia-no-kishi	
+NOINDEX	/anime/maken-ki	
+NOINDEX	/anime/slam-dunk	
+NOINDEX	/anime/gochuumon-wa-usagi-desu-ka	
+NOINDEX	/anime/kantai-collection	
+NOINDEX	/anime/yowamushi-pedal	
+NOINDEX	/anime/otome-game-no-hametsu-flag-shika-nai-akuyaku-reijou-ni-tensei-shiteshimatta	
+NOINDEX	/anime/squid-girl	
+NOINDEX	/anime/mobile-suit-gundam-00	
+NOINDEX	/anime/gunslinger-girl	
+NOINDEX	/anime/hayate-no-gotoku-1	
+NOINDEX	/anime/hetalia-axis-powers	
+NOINDEX	/anime/diamond-no-ace	
+NOINDEX	/anime/kiniro-mosaic	
+NOINDEX	/anime/tsubasa-chronicle	
+NOINDEX	/anime/genshiken	
+NOINDEX	/anime/ranma-nettou-hen	
+NOINDEX	/anime/aria-the-animation	
+NOINDEX	/anime/gokushufudou	
+NOINDEX	/anime/selector-infected-wixoss	
+NOINDEX	/anime/shugo-chara	
+NOINDEX	/anime/junjou-romantica	
+NOINDEX	/anime/sekaiichi-hatsukoi	
+NOINDEX	/anime/hyakka-ryouran-samurai-girls	
+NOINDEX	/anime/aggressive-retsuko-ona	
+NOINDEX	/anime/kingdom	
+NOINDEX	/anime/yuuki-yuuna-wa-yuusha-de-aru	
+NOINDEX	/anime/honzuki-no-gekujou-shisho-ni-naru-tame-niwa-shudan-o-erandeiramasen	
+NOINDEX	/anime/osomatsu-san	
+NOINDEX	/anime/high-score-girl	
+NOINDEX	/anime/utawarerumono	
+NOINDEX	/anime/prince-of-tennis	
+NOINDEX	/anime/uta-no-prince-sama-maji-love-1000	
+NOINDEX	/anime/macross	
+NOINDEX	/anime/top-wo-nerae	
+NOINDEX	/anime/mobile-suit-gundam-seed	
+NOINDEX	/anime/fate-grand-order-zettai-majuu-sensen-babylonia	
+NOINDEX	/anime/sengoku-basara	
+NOINDEX	/anime/cencoroll	
+NOINDEX	/anime/garo-honoo-no-kokuin	
+NOINDEX	/anime/uchuu-senkan-yamato-2199	
+NOINDEX	/anime/uq-holder	
+NOINDEX	/anime/ikkitousen	
+NOINDEX	/anime/aa-megami-sama-tv	
+NOINDEX	/anime/hakuouki	
+NOINDEX	/anime/senki-zesshou-symphogear-meteoroid-falling-burning-and-disappear-then	
+NOINDEX	/anime/hoozuki-no-reitetsu	
+NOINDEX	/anime/noblesse	
+NOINDEX	/anime/dies-irae	
+NOINDEX	/anime/slayers	
+NOINDEX	/anime/nogizaka-haruka-no-himitsu	
+NOINDEX	/anime/baki-the-grappler	
+NOINDEX	/anime/persona-5-the-animation	
+NOINDEX	/anime/the-idolm-ster	
+NOINDEX	/anime/papa-no-iukoto-wo-kikinasai	
+KEEP	/anime/horizon-in-the-middle-of-nowhere	google
+NOINDEX	/anime/strike-witches	
+NOINDEX	/anime/princess-principal	
+NOINDEX	/anime/minami-ke	
+NOINDEX	/anime/terra-formars	
+NOINDEX	/anime/dog-days	
+NOINDEX	/anime/hack-sign	
+KEEP	/anime/dragon-ball-kai	search-demand list
+KEEP	/anime/nande-koko-ni-sensei-ga	bing shown, visits 3
+KEEP	/anime/pokemon-advanced-generation-pokemon-ranger-to-umi-no-ouji-manaphy	bing shown
+KEEP	/anime/pokemon-sun-moon	search-demand list
+KEEP	/anime/dandadan-2	search-demand list
+KEEP	/anime/goblin-slayer-2nd-season	search-demand list
+KEEP	/anime/Solo-Leveling-Season-2-Arise-from-the-Shadow	google
+KEEP	/anime/bishoujo-senshi-sailor-moon-r-the-movie	google
+KEEP	/anime/elfen-lied-special	google
+KEEP	/anime/gakkou-gurashi	google
+KEEP	/anime/hajime-no-ippo-special	google
+KEEP	/anime/hellsing	google
+KEEP	/anime/kaoru-hana-wa-rin-to-saku	google, visits 4
+KEEP	/anime/katekyo-hitman-reborn	google
+KEEP	/anime/nozoki-ana	google
+KEEP	/anime/rurouni-kenshin-tsuiokuhen	google
+KEEP	/anime/the-hentai-prince-and-the-stony-cat	google
+KEEP	/anime/Made-in-Abyss-Mezameru-Shinpi	bing 20, bing shown, visits 9
+KEEP	/anime/Tensei-Kizoku-Kantei-Skill-de-Nariagaru-3rd-Season	bing 27, bing shown, visits 9
+KEEP	/anime/attack-on-titan-ova	bing shown, visits 6
+KEEP	/anime/dawang-raoming	bing shown
+KEEP	/anime/futsutsuka-na-akujo-de-wa-gozaimasu-ga-hinamiya-chou-nezumi-torikae-den	bing 4, bing shown
+KEEP	/anime/kimetsu-no-yaiba-katanakaji-no-satohen	bing shown
+KEEP	/anime/mahou-shoujo-ni-akogarete	bing 23, bing shown, visits 6
+KEEP	/anime/mushoku-tensei-isekai-ittara-honki-dasu-part-2	bing shown
+KEEP	/anime/pokemon-advanced-generation-nanayo-no-negaiboshi-jirachi	bing shown
+KEEP	/anime/sasaki-to-miyano-movie-sotsugyou-hen	bing shown
+KEEP	/anime/seitokai-ni-mo-ana-wa-aru	bing 104, bing shown, visits 14
+KEEP	/anime/sousou-no-frieren-season-2	bing shown
+KEEP	/anime/tate-no-yuusha-no-nariagari-2	bing shown
+KEEP	/anime/tenjou-tenge	bing 5, bing shown
+KEEP	/anime/yuusha-no-kuzu	bing 2, bing shown
+KEEP	/anime/amagi-brilliant-park/episodes	google
+KEEP	/anime/avatar-the-last-airbender-book-2-earth/episodes	google
+KEEP	/anime/avatar-the-last-airbender-book-3-fire/episodes	google
+KEEP	/anime/black-clover-tv/episodes	google
+KEEP	/anime/bleach/episodes	google
+KEEP	/anime/btooom/episodes	google
+KEEP	/anime/crayon-shin-chan/episodes	google
+KEEP	/anime/death-note/episodes	google
+KEEP	/anime/fate-grand-order-cms/episodes	google
+KEEP	/anime/fullmetal-alchemist-brotherhood/episodes	google
+KEEP	/anime/golden-time/episodes	google
+KEEP	/anime/hunter-x-hunter/episodes	google
+KEEP	/anime/kimi-ni-todoke/episodes	google
+KEEP	/anime/nana/episodes	google
+KEEP	/anime/nisekoi/episodes	google
+KEEP	/anime/pokemon/episodes	google
+KEEP	/anime/serial-experiments-lain/episodes	google
+KEEP	/anime/shingeki-no-kyojin-3/episodes	google
+KEEP	/anime/shingeki-no-kyojin-the-final-season-part-2/episodes	google
+KEEP	/anime/shingeki-no-kyojin-the-final-season/episodes	google
+KEEP	/anime/tokyo-ghoul-re-2/episodes	google
+KEEP	/anime/vampire-knight/episodes	google
+KEEP	/anime/welcome-to-the-n-h-k/episodes	google
+KEEP	/anime/zankyou-no-terror/episodes	google
+KEEP	/anime/zetsuen-no-tempest/episodes	google
+KEEP	/anime/Black-Clover-Season-2/episodes	bing shown
+KEEP	/anime/Pocket-Monsters-2023/episodes	bing shown
+KEEP	/anime/pokemon-sun-moon/episodes	bing shown
+KEEP	/anime/ouran-koukou-host-club/next-season	hub/researched type
+KEEP	/anime/ansatsu-kyoushitsu-tv-2nd-season-kagaijugyou-hen/next-season	hub/researched type
+KEEP	/anime/clannad-after-story/next-season	hub/researched type
+KEEP	/anime/soul-eater/next-season	hub/researched type
+KEEP	/anime/akame-ga-kill/next-season	google, hub/researched type
+KEEP	/anime/another/next-season	hub/researched type
+KEEP	/anime/chainsaw-man/next-season	google, hub/researched type
+KEEP	/anime/high-school-dxd-hero/next-season	visits 3, hub/researched type
+KEEP	/anime/tsuki-ga-michibiku-isekai-douchuu-2/next-season	hub/researched type
+KEEP	/anime/kami-no-tou-koubou-sen/next-season	hub/researched type
+KEEP	/anime/vinland-saga-season-2/next-season	hub/researched type
+KEEP	/anime/kono-subarashii-sekai-ni-shukufuku-wo-3/next-season	hub/researched type
+KEEP	/anime/arifureta-shokugyou-de-sekai-saikyou-3rd-season/next-season	hub/researched type
+KEEP	/anime/overlord-iv/next-season	hub/researched type
+KEEP	/anime/mob-psycho-100-iii/next-season	hub/researched type
+KEEP	/anime/log-horizon-3rd-season/next-season	hub/researched type
+KEEP	/anime/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-darou-ka-v/next-season	hub/researched type
+KEEP	/anime/tensei-kizoku-kantei-skill-de-nariagaru-2nd-season/next-season	hub/researched type
+KEEP	/anime/Kimetsu-no-Yaiba-Hashira-Geikohen/next-season	hub/researched type
+KEEP	/anime/haikyuu-to-the-top-2/next-season	hub/researched type
+KEEP	/anime/Jujutsu-Kaisen-3/next-season	hub/researched type
+KEEP	/anime/one-punch-man-3/next-season	hub/researched type
+KEEP	/anime/black-clover-tv/next-season	google, hub/researched type
+KEEP	/anime/Solo-Leveling-Season-2-Arise-from-the-Shadow/next-season	hub/researched type
+KEEP	/anime/Blue-Lock-VS-U20-JAPAN/next-season	hub/researched type
+KEEP	/anime/tokyo-revengers-tenjikuhen/next-season	hub/researched type
+KEEP	/anime/spy-x-family-season-3/next-season	hub/researched type
+KEEP	/anime/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season-2-nensei-hen-1-gakki/next-season	hub/researched type
+KEEP	/anime/Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-3/next-season	hub/researched type
+KEEP	/anime/tensei-shitara-slime-datta-ken-4th-season/next-season	hub/researched type
+KEEP	/anime/oemojisangjuui/next-season	hub/researched type
+KEEP	/anime/re-zero-kara-hajimeru-isekai-seikatsu-4/next-season	hub/researched type
+KEEP	/anime/Kaiju-No8-SEASON-2/next-season	hub/researched type
+KEEP	/anime/sakamoto-days-part-2/next-season	hub/researched type
+KEEP	/anime/Sono-Bisque-Doll-wa-Koi-wo-Suru-Season-2/next-season	hub/researched type
+KEEP	/anime/wind-breaker-season-2/next-season	hub/researched type
+KEEP	/anime/dandadan-2/next-season	hub/researched type
+KEEP	/anime/jigokuraku-2nd-season/next-season	visits 4, hub/researched type
+KEEP	/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen-3/next-season	hub/researched type
+KEEP	/anime/Cyberpunk-Edgerunners-II/next-season	hub/researched type
+KEEP	/anime/temppal-item-no-chikara/next-season	hub/researched type
+KEEP	/anime/seitokai-ni-mo-ana-wa-aru/next-season	hub/researched type
+KEEP	/anime/tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu/next-season	hub/researched type
+KEEP	/anime/ao-no-hako-2/next-season	hub/researched type
+KEEP	/anime/koori-no-jouheki-2nd-season/next-season	hub/researched type
+KEEP	/anime/Tokyo-Revengers-Zokuhen/next-season	hub/researched type
+KEEP	/anime/kyouran-reijou-nia-liston/next-season	hub/researched type
+KEEP	/anime/mezametara-saikyou-soubi-to-uchuusen-mochi-datta-node-ikkodate-mezashite-youhei-to-shite-jiyuu-ni-ikitai/next-season	hub/researched type
+KEEP	/anime/dark-summoner-to-dekiteiru/next-season	hub/researched type
+KEEP	/anime/Tensei-Kizoku-Kantei-Skill-de-Nariagaru-3rd-Season/next-season	hub/researched type
+KEEP	/anime/aoashi-2nd-season/next-season	hub/researched type
+KEEP	/anime/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu/next-season	hub/researched type
+KEEP	/anime/magical-explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo-game-chishiki-tsukatte-jiyuu-ni-ikiru/next-season	hub/researched type
+KEEP	/anime/fool-night/next-season	hub/researched type
+KEEP	/anime/yasei-no-last-boss-ga-arawareta-2nd-season/next-season	hub/researched type
+KEEP	/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/next-season	hub/researched type
+KEEP	/anime/psyren/next-season	hub/researched type
+KEEP	/anime/shiotaiou-no-satou-san-ga-ore-ni-dake-amai/next-season	hub/researched type
+KEEP	/anime/tensei-goblin-dakedo-shitsumon-aru/next-season	hub/researched type
+KEEP	/	bing 1236, google, bing shown, visits 444, hub/researched type
+KEEP	/schedule	bing 314, bing shown, visits 8, hub/researched type
+KEEP	/anime-trailers	hub/researched type
+KEEP	/best-anime-for-beginners	hub/researched type
+KEEP	/schedule/crunchyroll	visits 7, hub/researched type
+KEEP	/anime-on-netflix-india	hub/researched type
+KEEP	/studio-ghibli	hub/researched type
+KEEP	/donghua	bing 58, visits 55, hub/researched type
+KEEP	/donghua/battle-through-the-heavens	visits 12, hub/researched type
+KEEP	/donghua/soul-land	hub/researched type
+KEEP	/donghua/soul-land-2	hub/researched type
+KEEP	/donghua/swallowed-star	visits 5, hub/researched type
+KEEP	/donghua/renegade-immortal	visits 6, hub/researched type
+KEEP	/donghua/tomb-of-fallen-gods	hub/researched type
+KEEP	/donghua/perfect-world	hub/researched type
+KEEP	/donghua/a-will-eternal	hub/researched type
+KEEP	/donghua/shrouding-the-heavens	hub/researched type
+KEEP	/where-to-watch	bing 411, bing shown, visits 128, hub/researched type
+KEEP	/dub-schedule	bing 46, bing shown, visits 164, hub/researched type
+KEEP	/sub-vs-dub	hub/researched type
+KEEP	/classic-anime-movies	hub/researched type
+KEEP	/anime-movies/satoshi-kon	hub/researched type
+KEEP	/anime-movies/mamoru-hosoda	hub/researched type
+KEEP	/anime-movies/makoto-shinkai	hub/researched type
+KEEP	/one-piece-bounties	hub/researched type
+KEEP	/strongest-anime-characters	hub/researched type
+KEEP	/strongest/one-piece	hub/researched type
+KEEP	/strongest/naruto	hub/researched type
+KEEP	/strongest/dragon-ball	hub/researched type
+KEEP	/strongest/jujutsu-kaisen	hub/researched type
+KEEP	/strongest/demon-slayer	hub/researched type
+KEEP	/strongest/solo-leveling	hub/researched type
+KEEP	/strongest/bleach	hub/researched type
+KEEP	/strongest/my-hero-academia	hub/researched type
+KEEP	/overpowered-mc-anime	hub/researched type
+KEEP	/underrated-anime	hub/researched type
+KEEP	/christmas-anime	hub/researched type
+KEEP	/what-anime-is-this	bing 1383, bing shown, visits 851, hub/researched type
+KEEP	/what-anime-is-this/describe	hub/researched type
+KEEP	/news	bing 92, google, bing shown, hub/researched type
+KEEP	/comic-con-india	hub/researched type
+KEEP	/quiz	hub/researched type
+KEEP	/japanese-name-generator	hub/researched type
+KEEP	/anime-name-generator	hub/researched type
+KEEP	/anime-dictionary	hub/researched type
+KEEP	/anime-dictionary/tsundere	hub/researched type
+KEEP	/anime-dictionary/yandere	hub/researched type
+KEEP	/anime-dictionary/kuudere	hub/researched type
+KEEP	/anime-dictionary/dandere	hub/researched type
+KEEP	/anime-dictionary/deredere	hub/researched type
+KEEP	/anime-dictionary/senpai	hub/researched type
+KEEP	/anime-dictionary/sensei	hub/researched type
+KEEP	/anime-dictionary/kawaii	hub/researched type
+KEEP	/anime-dictionary/otaku	hub/researched type
+KEEP	/anime-dictionary/baka	hub/researched type
+KEEP	/anime-dictionary/sugoi	hub/researched type
+KEEP	/anime-dictionary/nani	hub/researched type
+KEEP	/anime-dictionary/arigato	hub/researched type
+KEEP	/anime-dictionary/sayonara	hub/researched type
+KEEP	/anime-dictionary/konnichiwa	hub/researched type
+KEEP	/anime-dictionary/moshi-moshi	hub/researched type
+KEEP	/anime-dictionary/daijoubu	hub/researched type
+KEEP	/anime-dictionary/itadakimasu	hub/researched type
+KEEP	/anime-dictionary/dattebayo	hub/researched type
+KEEP	/anime-dictionary/onii-chan	hub/researched type
+KEEP	/anime-dictionary/onee-chan	hub/researched type
+KEEP	/anime-dictionary/san	hub/researched type
+KEEP	/anime-dictionary/kun	hub/researched type
+KEEP	/anime-dictionary/chan	hub/researched type
+KEEP	/anime-dictionary/sama	hub/researched type
+KEEP	/anime-dictionary/dono	hub/researched type
+KEEP	/anime-dictionary/tan	hub/researched type
+KEEP	/anime-dictionary/nakama	hub/researched type
+KEEP	/anime-dictionary/waifu	hub/researched type
+KEEP	/anime-dictionary/isekai	hub/researched type
+KEEP	/anime-dictionary/shonen	hub/researched type
+KEEP	/anime-dictionary/seinen	hub/researched type
+KEEP	/anime-dictionary/shojo	hub/researched type
+KEEP	/anime-dictionary/mangaka	hub/researched type
+KEEP	/anime-dictionary/moe	hub/researched type
+KEEP	/anime-dictionary/chibi	hub/researched type
+KEEP	/anime-dictionary/weeb	hub/researched type
+KEEP	/guess-the-anime-character	hub/researched type
+KEEP	/guess-the-anime-character/naruto	hub/researched type
+KEEP	/guess-the-anime-character/one-piece	hub/researched type
+KEEP	/guess-the-anime-character/demon-slayer	hub/researched type
+KEEP	/guess-the-anime-character/jujutsu-kaisen	hub/researched type
+KEEP	/quiz/which-naruto-character-are-you	hub/researched type
+KEEP	/quiz/which-one-piece-character-are-you	hub/researched type
+KEEP	/quiz/which-attack-on-titan-character-are-you	hub/researched type
+KEEP	/quiz/which-jujutsu-kaisen-character-are-you	hub/researched type
+KEEP	/quiz/which-demon-slayer-character-are-you	hub/researched type
+KEEP	/anime-quiz	hub/researched type
+KEEP	/anime-quiz/guess-the-anime	hub/researched type
+KEEP	/anime-quiz/naruto	hub/researched type
+KEEP	/anime-quiz/one-piece	hub/researched type
+KEEP	/anime-quiz/demon-slayer	hub/researched type
+KEEP	/anime-quiz/jujutsu-kaisen	hub/researched type
+KEEP	/anime-quiz/attack-on-titan	hub/researched type
+KEEP	/anime-quiz/dragon-ball	hub/researched type
+KEEP	/anime-quiz/pokemon	hub/researched type
+KEEP	/anime-quiz/death-note	hub/researched type
+KEEP	/anime-quiz/haikyuu	hub/researched type
+KEEP	/anime-quiz/my-hero-academia	hub/researched type
+KEEP	/random-anime-generator	hub/researched type
+KEEP	/what-anime-should-i-watch	hub/researched type
+KEEP	/anime-birthday-twin	visits 3, hub/researched type
+KEEP	/hype	hub/researched type
+KEEP	/advertise	hub/researched type
+KEEP	/contact	hub/researched type
+KEEP	/privacy	hub/researched type
+KEEP	/tonight	visits 4, hub/researched type
+KEEP	/about	google, hub/researched type
+KEEP	/how-we-check	hub/researched type
+KEEP	/author/harsh-lariya	hub/researched type
+KEEP	/voice-actors	hub/researched type
+KEEP	/hindi-voice-artists	hub/researched type
+KEEP	/hindi-voice-artist/vidit-kumar	hub/researched type
+KEEP	/hindi-voice-artist/ayushi	hub/researched type
+KEEP	/hindi-voice-artist/adnan-shakeel	hub/researched type
+KEEP	/hindi-voice-artist/akanksha-sharma	hub/researched type
+KEEP	/hindi-voice-artist/ankur-javeri	hub/researched type
+KEEP	/hindi-voice-artist/gaurav-marwaha	hub/researched type
+KEEP	/hindi-voice-artist/meghana-erande	hub/researched type
+KEEP	/hindi-voice-artist/merlyn-james	hub/researched type
+KEEP	/hindi-voice-artist/rajesh-shukla	hub/researched type
+KEEP	/hindi-voice-artist/rushikesh-phunse	hub/researched type
+KEEP	/hindi-voice-artist/sahil-kulkarni	hub/researched type
+KEEP	/hindi-voice-artist/abhishek-sharma	hub/researched type
+KEEP	/hindi-voice-artist/anshul-saxena	hub/researched type
+KEEP	/hindi-voice-artist/archit-maurya	hub/researched type
+KEEP	/hindi-voice-artist/himanshu-rana	hub/researched type
+KEEP	/hindi-voice-artist/hitanshi-jha	hub/researched type
+KEEP	/hindi-voice-artist/ish-thakkar	hub/researched type
+KEEP	/hindi-voice-artist/lohit-sharma	visits 3, hub/researched type
+KEEP	/hindi-voice-artist/mani-puhan	hub/researched type
+KEEP	/hindi-voice-artist/manikant-sarabhoy	hub/researched type
+KEEP	/hindi-voice-artist/mayur-vyas	hub/researched type
+KEEP	/hindi-voice-artist/natasha-john	hub/researched type
+KEEP	/hindi-voice-artist/neshma-chemburkar	hub/researched type
+KEEP	/hindi-voice-artist/parul-bhatnagar	hub/researched type
+KEEP	/hindi-voice-artist/prasad-barve	hub/researched type
+KEEP	/hindi-voice-artist/priyanka-bhandari	hub/researched type
+KEEP	/hindi-voice-artist/rahul-arya	hub/researched type
+KEEP	/hindi-voice-artist/shailendra-pandey	hub/researched type
+KEEP	/hindi-voice-artist/shilpie-pandey	hub/researched type
+KEEP	/hindi-voice-artist/sonal-kaushal	hub/researched type
+KEEP	/hindi-voice-artist/suvela-sharma	hub/researched type
+KEEP	/hindi-voice-artist/vaibhav-thakkar	hub/researched type
+KEEP	/hindi-voice-artist/warren-dsouza	hub/researched type
+KEEP	/hindi-voice-artist/akshita-mishra	hub/researched type
+KEEP	/hindi-voice-artist/ali-fazal	hub/researched type
+KEEP	/hindi-voice-artist/anubhav-rawat	hub/researched type
+KEEP	/hindi-voice-artist/heena-malik	hub/researched type
+KEEP	/hindi-voice-artist/kaith-handa	hub/researched type
+KEEP	/hindi-voice-artist/mohak-ninad	hub/researched type
+KEEP	/hindi-voice-artist/nikita-salaskar	hub/researched type
+KEEP	/hindi-voice-artist/pooja-punjabi	hub/researched type
+KEEP	/hindi-voice-artist/pragti-kothari	hub/researched type
+KEEP	/hindi-voice-artist/rajesh-kava	hub/researched type
+KEEP	/hindi-voice-artist/ranjit-r-tiwari	hub/researched type
+KEEP	/hindi-voice-artist/sanket-mhatre	hub/researched type
+KEEP	/hindi-voice-artist/saudamini-anjaria	hub/researched type
+KEEP	/hindi-voice-artist/urvi-ashar	hub/researched type
+KEEP	/voice-actor/95591-kenjirou-tsuda	google
+NOINDEX	/voice-actor/95118-hiroshi-kamiya	
+NOINDEX	/voice-actor/95869-saori-hayami	
+NOINDEX	/voice-actor/95185-kana-hanazawa	
+NOINDEX	/voice-actor/95065-mamoru-miyano	
+KEEP	/voice-actor/119331-rie-takahashi	google
+NOINDEX	/voice-actor/95672-yuuki-kaji	
+NOINDEX	/voice-actor/101686-aoi-yuuki	
+NOINDEX	/voice-actor/95270-nobuhiko-okamoto	
+NOINDEX	/voice-actor/95160-takehito-koyasu	
+NOINDEX	/voice-actor/95513-yuuichi-nakamura	
+NOINDEX	/voice-actor/95212-daisuke-ono	
+NOINDEX	/voice-actor/95099-miyuki-sawashiro	
+KEEP	/voice-actor/106817-yoshitsugu-matsuoka	google
+NOINDEX	/voice-actor/95002-tomokazu-sugita	
+NOINDEX	/voice-actor/95095-junichi-suwabe	
+NOINDEX	/voice-actor/111635-natsuki-hanae	
+NOINDEX	/voice-actor/116517-sora-amamiya	
+KEEP	/voice-actor/106297-inori-minase	google
+NOINDEX	/voice-actor/96764-kouki-uchiyama	
+NOINDEX	/voice-actor/95079-takahiro-sakurai	
+NOINDEX	/voice-actor/105765-ai-kayano	
+NOINDEX	/voice-actor/106622-ayane-sakura	
+NOINDEX	/voice-actor/95090-maaya-sakamoto	
+NOINDEX	/voice-actor/95008-rie-kugimiya	
+NOINDEX	/voice-actor/100142-yui-ishikawa	
+NOINDEX	/voice-actor/95086-jun-fukuyama	
+KEEP	/voice-actor/106184-nao-touyama	google
+NOINDEX	/voice-actor/119722-akari-kitou	
+NOINDEX	/voice-actor/108639-maaya-uchida	
+NOINDEX	/voice-actor/119617-yuuma-uchida	
+NOINDEX	/voice-actor/115156-kaito-ishikawa	
+NOINDEX	/voice-actor/123268-aoi-koga	
+NOINDEX	/voice-actor/106787-asami-seto	
+NOINDEX	/voice-actor/95890-haruka-tomatsu	
+NOINDEX	/voice-actor/118602-reina-ueda	
+NOINDEX	/voice-actor/112215-atsumi-tanezaki	
+NOINDEX	/voice-actor/133625-fairouz-ai	
+NOINDEX	/voice-actor/101996-ayana-taketatsu	
+NOINDEX	/voice-actor/95287-megumi-ogata	
+KEEP	/voice-actor/95082-romi-park	google, visits 5
+NOINDEX	/voice-actor/102263-youko-hikasa	
+NOINDEX	/voice-actor/95655-mariya-ise	
+NOINDEX	/voice-actor/95017-akira-ishida	
+NOINDEX	/voice-actor/105989-nobunaga-shimazaki	
+NOINDEX	/voice-actor/95123-kazuya-nakai	
+NOINDEX	/voice-actor/95087-daisuke-namikawa	
+NOINDEX	/voice-actor/95356-hiro-shimono	
+NOINDEX	/voice-actor/118407-yuusuke-kobayashi	
+NOINDEX	/voice-actor/121961-konomi-kohara	
+NOINDEX	/voice-actor/102695-takuya-eguchi	
+NOINDEX	/voice-actor/109441-sumire-uesaka	
+NOINDEX	/voice-actor/95819-kenshou-ono	
+NOINDEX	/voice-actor/95028-yui-horie	
+NOINDEX	/voice-actor/100626-yoshimasa-hosoya	
+KEEP	/voice-actor/110919-ayumu-murase	google
+NOINDEX	/voice-actor/95146-akio-ootsuka	
+NOINDEX	/voice-actor/95022-shinichirou-miki	
+NOINDEX	/voice-actor/95061-chiwa-saitou	
+NOINDEX	/voice-actor/95158-marina-inoue	
+NOINDEX	/voice-actor/95075-mayumi-tanaka	
+NOINDEX	/voice-actor/106661-tomoyo-kurosawa	
+NOINDEX	/voice-actor/95599-aki-toyosaki	
+NOINDEX	/voice-actor/95732-bryce-papenbrook	
+NOINDEX	/voice-actor/118581-miku-itou	
+NOINDEX	/voice-actor/118908-yuuichirou-umehara	
+NOINDEX	/voice-actor/95091-jouji-nakata	
+NOINDEX	/voice-actor/95010-johnny-yong-bosch	
+NOINDEX	/voice-actor/95081-nana-mizuki	
+NOINDEX	/voice-actor/112635-makoto-furukawa	
+NOINDEX	/voice-actor/119319-junya-enoki	
+NOINDEX	/voice-actor/124923-tomori-kusunoki	
+NOINDEX	/voice-actor/116543-yumiri-hanamori	
+NOINDEX	/voice-actor/95004-aya-hirano	
+NOINDEX	/voice-actor/147792-aleks-le	
+NOINDEX	/voice-actor/106030-chika-anzai	
+KEEP	/voice-actor/95014-megumi-hayashibara	google
+NOINDEX	/voice-actor/95001-tomokazu-seki	
+NOINDEX	/voice-actor/116971-daiki-yamashita	
+NOINDEX	/voice-actor/133507-chiaki-kobayashi	
+KEEP	/voice-actor/119416-kaede-hondo	google
+NOINDEX	/voice-actor/95027-yukari-tamura	

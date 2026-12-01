@@ -20,6 +20,7 @@ import notes from "@/data/character-notes.json";
 import vaNotes from "@/data/va-notes.json";
 import { dubBySlug, dubSlugs, hindiDubPath, topHindiDub } from "./hindidub";
 import { allStreams, streamsBySlug } from "./streams";
+import { pruned } from "./prune";
 
 /** Aired episodes of an airing show that stay indexed, counting back from the latest: just the newest. Older
  * episode pages are the shared synopsis plus a date, which every database has. */
@@ -91,6 +92,7 @@ let demanded: Set<string> | null = null;
  */
 export function characterIndexed(slug: string): boolean {
   demanded ??= new Set(searchedCharacters());
+  if (pruned(`/character/${slug}`)) return false;
   return demanded.has(slug) || searchShown(`/character/${slug}`);
 }
 
@@ -99,7 +101,7 @@ export const INDEXED_VOICE_ACTORS = 20;
 /** Voice actors with verified notes (data/va-notes.json): debut, awards, agency, signature roles. */
 const vaNoted = new Set(Object.keys((vaNotes as { people: Record<string, unknown> }).people));
 export const voiceActorIndexed = (path: string, rank: number | null) =>
-  (rank !== null && rank < INDEXED_VOICE_ACTORS) || searchShown(path) || vaNoted.has(path.match(/\/voice-actor\/(\d+)/)?.[1] ?? "");
+  !pruned(path) && ((rank !== null && rank < INDEXED_VOICE_ACTORS) || searchShown(path) || vaNoted.has(path.match(/\/voice-actor\/(\d+)/)?.[1] ?? ""));
 
 /** Genre lists: the main genres, plus any other search already shows. Pagination and sorts are never indexed. */
 export const genreIndexed = (slug: string, main: boolean) => main || searchShown(`/genre/${slug}`);
@@ -130,6 +132,7 @@ export const franchiseParts = (slug: string) => (parts ??= new Map((franchiseDat
  */
 const WATCH_ORDERS_SEARCHED = new Set(["pokemon"]);
 export function watchOrderIndexed(slug: string, liveParts: number, liveCore?: number): boolean {
+  if (pruned(`/watch-order/${slug}`)) return false;
   if (slug in WATCH_ORDER_OVERRIDES || WATCH_ORDERS_SEARCHED.has(slug) || searchShown(`/watch-order/${slug}`)) return true;
   // Without an editor guide the list is Kitsu's links: worth a search result only when there's a real order to
   // explain (three or more core seasons and films). "Watch season 1, then season 2" is thin.
@@ -147,7 +150,7 @@ export function watchOrderIndexed(slug: string, liveParts: number, liveCore?: nu
 const SIMILAR_SEARCHED = ["solo-leveling", "death-note", "kimetsu-no-yaiba", "black-clover-tv", "naruto", "naruto-shippuden", "attack-on-titan", "kimi-no-na-wa", "spy-x-family", "one-piece", "jujutsu-kaisen", "haikyuu", "tokyo-ghoul"];
 export const similarSlugs = () => [...new Set([...SIMILAR_SEARCHED, ...editorPickSlugs(), ...searchShownPaths("/similar/").map((p) => p.slice("/similar/".length))])];
 /** Also every hand-picked list (lib/similarpicks.ts): written reasons, not just shared tags. */
-export const similarIndexed = (slug: string) => SIMILAR_SEARCHED.includes(slug) || Boolean(editorPicks(slug)) || searchShown(`/similar/${slug}`);
+export const similarIndexed = (slug: string) => !pruned(`/similar/${slug}`) && SIMILAR_SEARCHED.includes(slug) || Boolean(editorPicks(slug)) || searchShown(`/similar/${slug}`);
 /** A per-anime Hindi dub page: the most-watched dubs (lib/hindidub.ts), plus any Google already shows. */
 export const hindiDubIndexed = (slug: string) => topHindiDub(slug) || searchShown(hindiDubPath(slug));
 
@@ -179,7 +182,7 @@ export const SEARCHED_CHARACTER_TABLES: Record<string, { name: string; searches:
 
 /** Character tables repeat what the character pages say: indexed where people search the show's characters or
  *  search already shows them. */
-export const characterTableIndexed = (slug: string) => slug in SEARCHED_CHARACTER_TABLES || searchShown(`/anime/${slug}/characters`);
+export const characterTableIndexed = (slug: string) => !pruned(`/anime/${slug}/characters`) && slug in SEARCHED_CHARACTER_TABLES || searchShown(`/anime/${slug}/characters`);
 
 /** "Next season" pages: indexed only with an answer (a sequel announced, dated, airing or out, or official news);
  *  "not announced" pages were thin and Google left them unindexed (15 Nov audit). */
@@ -192,7 +195,7 @@ export const nextSeasonIndexed = (hasNews: boolean) => hasNews;
 /** Page 1 of a curated (filler-marked) list, or one Bing or Google already shows (data/bing-shown.json: Bing flagged
  *  three noindexed episode lists it was showing as "important pages", 28 Nov 2026). */
 export const episodeListIndexed = (o: { airing: boolean; curated: boolean; page: number; slug?: string }) =>
-  o.page === 1 && (o.curated || (o.slug ? searchShown(`/anime/${o.slug}/episodes`) : false));
+  o.page === 1 && (o.slug ? searchShown(`/anime/${o.slug}/episodes`) && !pruned(`/anime/${o.slug}/episodes`) : false);
 
 /**
  * 15 Nov audit: cast pages (the character pages' voice credits again) and "how long to watch" (Google answers it
@@ -227,7 +230,7 @@ export const UPCOMING_MIN_MEMBERS = 20;
  * Goblin Slayer season 2 1.3K (US). Listed in the sitemap too. */
 export const SEARCHED_ANIME = ["dragon-ball-kai", "itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu", "nande-koko-ni-sensei-ga", "pokemon-advanced-generation-pokemon-ranger-to-umi-no-ouji-manaphy", "pokemon-sun-moon", "dandadan-2", "goblin-slayer-2nd-season"];
 export const animeIndexed = (a: { slug: string; userCount: number; status: string }, ownContent: boolean) =>
-  a.userCount >= ANIME_MIN_MEMBERS || (a.status === "current" && a.userCount >= AIRING_MIN_MEMBERS) || (a.status === "upcoming" && a.userCount >= UPCOMING_MIN_MEMBERS) || ownContent || SEARCHED_ANIME.includes(a.slug) || searchShown(`/anime/${a.slug}`);
+  !pruned(`/anime/${a.slug}`) && (a.userCount >= ANIME_MIN_MEMBERS || (a.status === "current" && a.userCount >= AIRING_MIN_MEMBERS) || (a.status === "upcoming" && a.userCount >= UPCOMING_MIN_MEMBERS) || ownContent || SEARCHED_ANIME.includes(a.slug) || searchShown(`/anime/${a.slug}`));
 
 /** Our own research on this exact title (where-to-watch, Hindi dub, hand-checked watch order). Not inherited from the
  *  franchise: that made ~1,600 entries indexable (every OVA of a researched series), more than the sitemap can list. */
@@ -246,5 +249,5 @@ export const INDEXED_STUDIOS = [
   "silver-link", "kinema-citrus", "science-saru", "studio-deen", "tms-entertainment", "olm", "p-a-works", "comix-wave-films", "8bit",
   "brains-base", "lidenfilms", "studio-bind", "cygames-pictures", "sunrise-beyond",
 ];
-export const studioIndexed = (slug: string) => INDEXED_STUDIOS.includes(slug);
+export const studioIndexed = (slug: string) => INDEXED_STUDIOS.includes(slug) && !pruned(`/studio/${slug}`);
 

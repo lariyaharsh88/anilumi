@@ -22,6 +22,7 @@ import { triviaShows, triviaPath } from "@/lib/trivia";
 import { officialRatings } from "@/lib/ageratings";
 import { hasSnapshotThemes } from "@/lib/themes";
 import { HINDI_SLUGS, hindiPath, hindiIndexed } from "@/lib/hindi";
+import { pruned } from "@/lib/prune";
 import { LANG, dubbedIn, regionalPath, regionalPlatformPath, regionalPlatforms, topRegional } from "@/lib/regionaldub";
 import { dubEvents } from "@/lib/dubupdates";
 import { allStreams, streamsPath } from "@/lib/streams";
@@ -260,6 +261,7 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
   // current release changed (lib/release.ts) carry its date, so the IndexNow job sends them after the deploy.
   const seen = new Set<string>();
   const releaseDay = latest(now, RELEASE_DATE);
-  return out.filter((e) => !seen.has(e.url) && Boolean(seen.add(e.url)))
+  // Pages with no search or visitor signal stay out (lib/prune.ts); their robots tag says noindex too.
+  return out.filter((e) => !pruned(new URL(e.url).pathname)).filter((e) => !seen.has(e.url) && Boolean(seen.add(e.url)))
     .map((e) => (inRelease(new URL(e.url).pathname) && (!e.lastModified || new Date(e.lastModified) < releaseDay) ? { ...e, lastModified: releaseDay } : e));
 }

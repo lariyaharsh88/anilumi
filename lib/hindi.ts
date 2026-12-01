@@ -2,6 +2,7 @@
  * Hindi guide pages (/hi): one per franchise with an editorial watch order, built only from data the English
  * pages already use (no Hindi dub claims: no free source records them). Pure helpers.
  */
+import { pruned } from "./prune";
 import { WATCH_ORDER_OVERRIDES } from "@/data/watch-orders";
 import { hasHindiDub } from "./hindidub";
 import { searchShown } from "./indexing";
@@ -15,7 +16,7 @@ export const hasHindi = (slug: string) => HINDI_SLUGS.includes(slug);
  * A Hindi guide is offered to search engines when the franchise has an official Hindi dub (what Hindi searchers
  * need, and what the English pages don't answer in Hindi) or search already shows it. The others stay for visitors.
  */
-export const hindiIndexed = (slug: string) => hasHindi(slug) && (hasHindiDub(slug) || searchShown(hindiPath(slug)));
+export const hindiIndexed = (slug: string) => hasHindi(slug) && !pruned(hindiPath(slug)) && (hasHindiDub(slug) || searchShown(hindiPath(slug)));
 
 export const KIND_HI: Record<WatchEntry["kind"], string> = {
   main: "मुख्य सीरीज़",

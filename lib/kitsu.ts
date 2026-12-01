@@ -478,6 +478,13 @@ export function seasonOf(d = new Date()): { season: Season; year: number } {
   return { season, year: d.getUTCFullYear() };
 }
 
+/** Season previews the sitemap lists and that may index: this season and the next two (lib/sitemap-entries.ts).
+ *  Older previews are superseded by the season chart; later ones have too few confirmed shows. Pure. */
+export function previewInWindow(year: number, season: Season, now = new Date()): boolean {
+  const s = seasonOf(now);
+  return [0, 1, 2].some((d) => { const x = shiftSeason(s.season, s.year, d); return x.year === year && x.season === season; });
+}
+
 export function shiftSeason(season: Season, year: number, delta: number): { season: Season; year: number } {
   let i = SEASONS.indexOf(season) + delta;
   let y = year;

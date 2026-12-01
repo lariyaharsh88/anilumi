@@ -81,8 +81,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // description leads with the researched answer too.
     description: fitDescription(news?.headline ? `${label}: ${news.what}.${chain.length > 1 ? " Plus the season timeline so far, with the wait before each one." : ""}` : `${first ? `Is there ${/^[aeiou]/i.test(name) ? "an" : "a"} ${name} season 2?` : `Will ${name} get another season?`} ${override ? `${news!.what}${news!.announced ? ` (announced ${fmtDate(news!.announced, { month: "long", day: "numeric", year: "numeric" })})` : ""}.` : `${verdict.headline} ${verdict.detail}`}${chain.length > 1 ? " Plus the season timeline so far, with the wait before each one." : ""}`.slice(0, 300)),
     alternates: { canonical: `${animePath(a)}/next-season` },
-    // Films and OVAs never; a series only with an answer: a sequel exists, or researched news (even "story complete").
-    ...(a.subtype === "TV" || a.subtype === "ONA" ? { robots: robotsFor(nextSeasonIndexed(Boolean(news) || override || (verdict.kind !== "none" && verdict.kind !== "still-airing"))) } : { robots: { index: false } }),
+    // Films and OVAs never; a series only with researched news (data/sequel-news.json), the same pages the sitemap
+    // lists. Database-only answers ("a sequel exists") stay noindexed: thin, and Bing flagged them as missing from it.
+    ...(a.subtype === "TV" || a.subtype === "ONA" ? { robots: robotsFor(nextSeasonIndexed(Boolean(news))) } : { robots: { index: false } }),
   };
 }
 

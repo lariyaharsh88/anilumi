@@ -1,11 +1,10 @@
 {
   "note": "Pages a release changes in their template or wording (data dates don't move for those): set \"date\" to the deploy day right before pushing; the sitemap then dates these pages to it, and the after-deploy IndexNow job (scripts/submit-sitemap.mts, 72-hour lookback) sends them. Replace the list each release.",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "paths": [
-    "/anime/dawang-raoming",
-    "/anime/kimetsu-no-yaiba-katanakaji-no-satohen",
-    "/anime/tate-no-yuusha-no-nariagari-2",
-    "/anime/sousou-no-frieren-season-2",
-    "/watch-order/kimi-no-na-wa"
+    "/season/2026/fall",
+    "/season/2027/winter",
+    "/season/2027/winter/preview",
+    "/season/2027/spring/preview"
   ]
 }

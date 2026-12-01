@@ -130,3 +130,22 @@ test("studio pages: the major studios are indexed and in the sitemap; duplicates
   assert.equal(studioIndexed("studio-ghibli"), false); // has its own page, /studio-ghibli
   assert.equal(new Set(INDEXED_STUDIOS).size, INDEXED_STUDIOS.length);
 });
+
+import { pruned } from "../lib/prune";
+import pruneList from "../data/index-prune.json";
+import { watchOrderIndexed, SEARCHED_ANIME, INDEXED_STUDIOS, searchedCharacters } from "../lib/indexing";
+
+test("index prune (Dec 2026): pruned pages are noindexed, never a page on a search-demand list", () => {
+  const paths = (pruneList as { paths: string[] }).paths;
+  assert.ok(paths.length > 100 && paths.length < 1000, String(paths.length));
+  for (const s of SEARCHED_ANIME) assert.equal(pruned(`/anime/${s}`), false, s);
+  for (const s of INDEXED_STUDIOS) assert.equal(pruned(`/studio/${s}`), false, s);
+  for (const s of searchedCharacters()) assert.equal(pruned(`/character/${s}`), false, s);
+  const anime = paths.find((p) => /^\/anime\/[^/]+$/.test(p));
+  if (anime) assert.equal(animeIndexed({ slug: anime.split("/")[2], userCount: 10_000_000, status: "finished" }, true), false);
+  const ch = paths.find((p) => p.startsWith("/character/"));
+  if (ch) assert.equal(characterIndexed(ch.split("/")[2]), false);
+  const wo = paths.find((p) => p.startsWith("/watch-order/"));
+  if (wo) assert.equal(watchOrderIndexed(wo.split("/")[2], 20, 10), false);
+  assert.equal(pruned("/hindi-dub"), false);
+});
