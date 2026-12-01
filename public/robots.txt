@@ -6,6 +6,7 @@ Disallow: /unsubscribe
 Disallow: /subscribed
 Disallow: /admin
 Disallow: /api/
+Disallow: /__render
 Disallow: /embed/
 Disallow: /search
 Disallow: /quiz/results

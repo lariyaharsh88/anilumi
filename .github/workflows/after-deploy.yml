@@ -2,8 +2,8 @@ name: After deploy
 # Cloudflare Workers Builds deploys the app Worker "anilumi" on every push to the release branch (build command
 # `npx opennextjs-cloudflare build`, deploy command `npx opennextjs-cloudflare deploy`, set in the dashboard);
 # release.yml moves release to main every second day and starts this run on the release ref.
-# This waits until anilumi.in reports that commit, then starts the cache warm-up so the new build's
-# pages are rendered before visitors or Google ask for them, and resubmits the sitemap (sitemap.yml).
+# This waits until anilumi.in reports that commit, then saves fresh static copies of the indexed pages from the new
+# build (static.yml, which also renders them: the warm-up) and resubmits the sitemap (sitemap.yml).
 on:
   workflow_dispatch:
 concurrency:
@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: true # only the newest push needs warming
 permissions:
   contents: read
-  actions: write # gh workflow run warm-cache.yml
+  actions: write # gh workflow run static.yml
 jobs:
   warm:
     if: ${{ !contains(github.event.head_commit.message, '[skip render]') && !contains(github.event.head_commit.message, '[skip deploy]') }}
@@ -26,9 +26,9 @@ jobs:
             sleep 30
           done
           echo "::warning::anilumi.in still reports ${live:-nothing} after 45 minutes; check Workers Builds"; exit 1
-      - name: Start the warm-up and tell search engines about the new sitemap
+      - name: Save the new build's static pages and tell search engines about the new sitemap
         run: |
-          gh workflow run warm-cache.yml --repo "$GITHUB_REPOSITORY" -f full=true
+          gh workflow run static.yml --repo "$GITHUB_REPOSITORY"
           gh workflow run sitemap.yml --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}

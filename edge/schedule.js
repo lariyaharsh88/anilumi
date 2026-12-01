@@ -10,7 +10,8 @@ export const REPO = "lariyaharsh88/anilumi";
  *   alerts      every tick: new episodes, today's birthdays, the weekly digest (scripts/send-alerts.mts "auto")
  *   anilist-sync  hourly: AniList data the pages asked for (pages can't reach AniList from Cloudflare)
  *   airing      every 3 hours: next air times for airing shows
- *   warm-cache  every 6 hours, after that hour's airing snapshot
+ *   static      daily at 20:35 UTC (02:05 IST): fresh static copies of the indexed pages (scripts/static-snapshot.mjs);
+ *               replaced the 6-hourly warm-cache pass, whose renders were part of Nov 2026's bill
  *   health      daily at 05:35 UTC (11:05 IST)
  *   sitemap     daily at 06:05 UTC: resubmit the sitemap to Google, changed URLs to IndexNow
  *   release     every 6 hours (:05); the workflow itself only releases once the last release is 48 hours old
@@ -24,7 +25,7 @@ export function dueWorkflows(date) {
   const out = ["alerts.yml"];
   if (first) out.push("anilist-sync.yml");
   if (first && h % 3 === 0) out.push("airing.yml");
-  if (!first && h % 6 === 0) out.push("warm-cache.yml");
+  if (!first && h === 20) out.push("static.yml");
   if (!first && h === 5) out.push("health.yml");
   if (first && h === 6) out.push("sitemap.yml");
   if (first && h % 6 === 0) out.push("release.yml");

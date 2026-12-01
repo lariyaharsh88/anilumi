@@ -6,19 +6,26 @@ main = "worker.js"
 compatibility_date = "2026-10-19"
 workers_dev = false
 services = [{ binding = "APP", service = "anilumi" }]
+# www.anilumi.in is redirected by its own Worker (edge/www/): with static assets here, Cloudflare would serve a
+# static copy on www without running this Worker's redirect.
 routes = [
   { pattern = "anilumi.in/*", zone_name = "anilumi.in" },
-  { pattern = "www.anilumi.in/*", zone_name = "anilumi.in" },
 ]
 # Starts the GitHub workflows on time (edge/schedule.js), since GitHub's own schedules run hours late. Needs the
 # secret GH_DISPATCH_TOKEN: npx wrangler secret put GH_DISPATCH_TOKEN --config edge/wrangler.toml
 [triggers]
 crons = ["5,35 * * * *"]
 
-# Global page cache (see worker.js): shares the app's bucket under edge/. Old builds' copies are never read again;
-# a lifecycle rule clears them: npx wrangler r2 bucket lifecycle add anilumi-next-cache edge-expiry edge/ --expire-days 30
-# Search engines' shared last copies live under last/ (one per page, overwritten in place; deleted when the page
-# 404s): no lifecycle rule, they're bounded by the number of real pages.
-[[r2_buckets]]
-binding = "PAGES"
-bucket_name = "anilumi-next-cache"
+# Static copies of the indexed pages (scripts/static-snapshot.mjs, deployed by .github/workflows/static.yml).
+# Cloudflare serves a matching file without running this Worker: no CPU, no Worker request, no R2. Anything without
+# a file (the long tail, APIs, sitemaps, images, query-string pages) runs the Worker as before.
+# The folder must exist to deploy: `node scripts/static-snapshot.mjs` makes it (or `mkdir -p static-out` for a
+# code-only deploy, which would remove every static copy until the next snapshot).
+[assets]
+directory = "../static-out"
+html_handling = "drop-trailing-slash"
+not_found_handling = "none"
+
+# No R2 page cache any more: it was most of Nov 2026's bill (11.2M R2 writes, 50.8M reads, 336 GB stored). Pages
+# are kept in each data centre's Cache API (free), and the indexed ones are static files. The code still reads
+# env.PAGES and skips R2 when it isn't bound.

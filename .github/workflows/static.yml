@@ -1,0 +1,47 @@
+name: Static pages
+# Saves a fresh static copy of every indexed page (scripts/static-snapshot.mjs) and deploys it with the edge
+# Worker (edge/wrangler.toml [assets]): Cloudflare serves those files without running a Worker, so they cost no
+# CPU, Worker requests or R2 operations. Daily (the edge Worker's cron starts it at 20:35 UTC, edge/schedule.js;
+# the GitHub schedule below is the backup) and after each release (after-deploy.yml).
+# Always the release branch: the edge Worker's code ships from what is live, never from unreleased main.
+# Needs repository secrets CLOUDFLARE_API_TOKEN (Workers Scripts: Edit, on the account) and CLOUDFLARE_ACCOUNT_ID;
+# without them it saves the pages and skips the deploy; then deploy by hand from the run's static-out artifact:
+#   gh run download <run id> -n static-out -D static-out && npx wrangler deploy --config edge/wrangler.toml
+on:
+  schedule:
+    - cron: "50 21 * * *"
+  workflow_dispatch:
+concurrency:
+  group: static-pages
+  cancel-in-progress: true # a newer run (a newer release) supersedes an older one
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Save the pages
+        env:
+          WARM_KEY: ${{ secrets.WARM_KEY }}
+        run: CONC=4 node scripts/static-snapshot.mjs https://anilumi.in
+      - name: Keep the pages for a manual deploy
+        uses: actions/upload-artifact@v4
+        with:
+          name: static-out
+          path: static-out
+          include-hidden-files: true
+          retention-days: 3
+      - name: Deploy the edge Worker with the pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::warning::CLOUDFLARE_API_TOKEN is not set; pages saved but not deployed"; exit 0; fi
+          npx --yes wrangler@4.152.0 deploy --config edge/wrangler.toml

@@ -1,0 +1,6 @@
+# Redirects www.anilumi.in to anilumi.in (see worker.js).
+name = "anilumi-www"
+main = "worker.js"
+compatibility_date = "2026-10-19"
+workers_dev = false
+routes = [{ pattern = "www.anilumi.in/*", zone_name = "anilumi.in" }]

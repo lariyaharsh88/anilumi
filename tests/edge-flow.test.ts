@@ -131,3 +131,30 @@ test("/api/geo is answered at the edge; /api/search is cached per normalised que
   assert.equal(searches, 1);
   assert.equal(searchKey(new URL("https://anilumi.in/api/search?q=%20One%20%20Piece&limit=6")), "https://anilumi.in/__edge/search?limit=6&q=one+piece");
 });
+
+test("/__render/<path> is the app's fresh page for <path>, noindexed and cached nowhere (the static snapshot)", async () => {
+  const s = setup();
+  const res = await worker.fetch(new Request("https://anilumi.in/__render/hindi-dub"), s.env, s.ctx);
+  await s.flush();
+  assert.equal(res.status, 200);
+  assert.equal(await res.text(), "fresh /hindi-dub");
+  assert.equal(res.headers.get("x-robots-tag"), "noindex");
+  assert.equal(res.headers.get("cache-control"), "no-store");
+  assert.equal(s.cache.m.size, 0);
+  assert.equal(s.r2.m.size, 0);
+  const home = await worker.fetch(new Request("https://anilumi.in/__render/"), s.env, s.ctx);
+  assert.equal(await home.text(), "fresh /");
+  assert.equal((await worker.fetch(new Request("https://anilumi.in/__render/x", { method: "POST" }), s.env, s.ctx)).status, 405);
+});
+
+test("No R2 binding: pages are still cached in the data centre and never touch R2", async () => {
+  const s = setup();
+  const env = { APP: s.env.APP, NO_COPY_BUDGET_MS: "100" };
+  const first = await worker.fetch(new Request("https://anilumi.in/anime/some-show"), env, s.ctx);
+  assert.equal(await first.text(), "fresh /anime/some-show");
+  await s.flush();
+  const again = await worker.fetch(new Request("https://anilumi.in/anime/some-show"), env, s.ctx);
+  assert.equal(await again.text(), "fresh /anime/some-show");
+  assert.equal(s.renders(), 1);
+  assert.equal(s.r2.m.size, 0);
+});

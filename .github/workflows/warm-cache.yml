@@ -5,9 +5,9 @@ name: Warm cache
 # Every 6 hours as well, but only for the top pages (Search Console's ~800, home, birthdays): the long tail renders
 # when someone actually asks for it.
 # The edge Worker's Cloudflare cron also starts this on time (edge/schedule.js); the schedule below is the backup.
+# Since Dec 2026 the indexed pages are static copies (static.yml), which render every page once a day: this runs
+# only by hand now.
 on:
-  schedule:
-    - cron: "41 */6 * * *"
   workflow_dispatch:
     inputs:
       full:

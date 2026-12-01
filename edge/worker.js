@@ -198,6 +198,10 @@ async function handle(request, env, ctx) {
     url.hostname = SITE;
     return Response.redirect(url.toString(), 301);
   }
+  // The static snapshot (scripts/static-snapshot.mjs) asks for /__render/<path>: a fresh render of the page, straight
+  // from the app, cached nowhere. Pages with a static copy never reach this Worker (Cloudflare serves the copy), so
+  // this is how the snapshot reaches the app. Same page as the public one; noindexed and never linked.
+  if (url.pathname === "/__render" || url.pathname.startsWith("/__render/")) return renderForSnapshot(request, url);
   // Two API calls answered here, without waking the app (each wake-up costs a cold start; 27 Nov sample: /api/search
   // ~780 ms of CPU, /api/geo ~80 ms, on every search and every new visitor).
   if (request.method === "GET" && url.pathname === "/api/geo") return geoAnswer(request);
@@ -443,6 +447,20 @@ async function cachedSearch(request, url, ctx) {
 export function copyAge(res, now = Date.now()) {
   const at = Number(res.headers.get("x-stored-at"));
   return at > 0 ? (now - at) / 1000 : Infinity;
+}
+
+/** /__render/<path> for the static snapshot: the app's page for <path>, uncached, marked noindex. */
+async function renderForSnapshot(request, url) {
+  if (request.method !== "GET" && request.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
+  const target = new URL(url);
+  target.pathname = url.pathname.slice("/__render".length) || "/";
+  const res = await toOrigin(new Request(target, { method: request.method, headers: request.headers }), target, 60_000).catch(() => null);
+  if (!res) return new Response("AniLumi is busy, please retry in a minute.", { status: 503, headers: { "retry-after": "60", "cache-control": "no-store" } });
+  const out = new Response(res.body, res);
+  out.headers.set("x-robots-tag", "noindex");
+  out.headers.set("cache-control", "no-store");
+  out.headers.set("x-edge-cache", "RENDER");
+  return out;
 }
 
 function lastKeyFor(url, genq) {
