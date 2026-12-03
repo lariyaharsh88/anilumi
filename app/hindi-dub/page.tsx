@@ -356,6 +356,7 @@ export default async function HindiDubHub() {
       </section>
 
       <p className="mt-8 text-sm"><Link href="/hindi-voice-artists" className="font-medium text-violet hover:underline">🎙️ Who voices anime in Hindi? Meet the voice artists →</Link></p>
+      <p className="mt-6 text-sm text-muted">🧩 Run an anime blog or fan site? <Link href="/hindi-dub/widget" className="text-violet hover:underline">Add a free &ldquo;Is it in Hindi?&rdquo; box</Link> that stays up to date with this list.</p>
       <div id="faq" data-section className="pt-2"><Faq title="Hindi dub FAQ" items={faq} /></div>
     </div>
   );

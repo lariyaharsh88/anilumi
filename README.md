@@ -8,7 +8,9 @@ AniLumi tracks anime release dates, watch orders and where each show streams leg
 
 - **Official Indian dubs:** every anime with an official Hindi, Tamil or Telugu dub, the platform that carries it, and the page that confirms it, re-checked weekly. Browse it at [anilumi.in/hindi-dub](https://anilumi.in/hindi-dub); the raw data is in [`data/hindi-dubs.json`](data/hindi-dubs.json) and [`data/regional-dubs.json`](data/regional-dubs.json).
 - **How entries are checked:** [anilumi.in/how-we-check](https://anilumi.in/how-we-check). Fan lists and unofficial uploads never count.
+- **Download it:** CSV and JSON, rebuilt every Monday, at [lariyaharsh88/indian-anime-dubs](https://github.com/lariyaharsh88/indian-anime-dubs) (CC BY 4.0).
 - **Reusing the data:** you're welcome to use it with credit to "AniLumi (anilumi.in)" and a link to [anilumi.in/hindi-dub](https://anilumi.in/hindi-dub).
+- **Embed it:** a free "Is it in Hindi?" box for any show, at [anilumi.in/hindi-dub/widget](https://anilumi.in/hindi-dub/widget).
 
 SEO-first anime site built on the free, keyless [Kitsu API](https://kitsu.io/api/edge). Next.js 15 App Router, Tailwind 4, ISR caching. No database, no API key, no sign-up.
 
