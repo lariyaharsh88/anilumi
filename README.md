@@ -1,5 +1,15 @@
 # AniLumi (anilumi.in) — anime schedule, watch orders, episode countdowns
 
+**Live site: [anilumi.in](https://anilumi.in)** · [Official Hindi dubbed anime list](https://anilumi.in/hindi-dub) · [What anime is this? (screenshot search)](https://anilumi.in/what-anime-is-this) · [New Hindi dubs this week](https://anilumi.in/new-dubs)
+
+AniLumi tracks anime release dates, watch orders and where each show streams legally, with a source-checked list of official Hindi, Tamil and Telugu dubs in India.
+
+## Data
+
+- **Official Indian dubs:** every anime with an official Hindi, Tamil or Telugu dub, the platform that carries it, and the page that confirms it, re-checked weekly. Browse it at [anilumi.in/hindi-dub](https://anilumi.in/hindi-dub); the raw data is in [`data/hindi-dubs.json`](data/hindi-dubs.json) and [`data/regional-dubs.json`](data/regional-dubs.json).
+- **How entries are checked:** [anilumi.in/how-we-check](https://anilumi.in/how-we-check). Fan lists and unofficial uploads never count.
+- **Reusing the data:** you're welcome to use it with credit to "AniLumi (anilumi.in)" and a link to [anilumi.in/hindi-dub](https://anilumi.in/hindi-dub).
+
 SEO-first anime site built on the free, keyless [Kitsu API](https://kitsu.io/api/edge). Next.js 15 App Router, Tailwind 4, ISR caching. No database, no API key, no sign-up.
 
 ## Why this gets traffic
