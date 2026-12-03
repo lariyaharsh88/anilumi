@@ -8,8 +8,8 @@ const BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAA
  * client components.
  */
 // `alt`: decorative art sits under aria-hidden, so screen readers skip it either way; a short description stops
-// Bing's "img without ALT" report counting alt="" as missing.
-export default function Backdrop({ src, className = "", position = "center", alt = "" }: { src: string; className?: string; position?: string; alt?: string }) {
+// Bing's "img without ALT" report counting alt="" as missing. Never empty, even when a caller passes none.
+export default function Backdrop({ src, className = "", position = "center", alt = "Background artwork" }: { src: string; className?: string; position?: string; alt?: string }) {
   const { props } = getImageProps({ src, alt, fill: true, sizes: "1400px", quality: 50 });
   return (
     <picture>

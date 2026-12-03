@@ -37,7 +37,7 @@ export default function PageHero({ crumbs, eyebrow, title, subtitle, facts, post
       {crumbs && <Breadcrumbs items={crumbs} />}
       <header className="grain relative isolate overflow-hidden rounded-3xl border border-white/10 bg-bg-2 shadow-[0_30px_80px_-45px_rgba(0,0,0,.9)]" style={tint}>
         <div className="absolute inset-0 -z-10" aria-hidden>
-          {backdrop && <Backdrop src={backdrop} className="opacity-[.30] blur-[1px]" position="center 30%" />}
+          {backdrop && <Backdrop src={backdrop} alt={`${crumbs?.[crumbs.length - 1]?.label ?? "Page"} background art`} className="opacity-[.30] blur-[1px]" position="center 30%" />}
           <div className="absolute -left-16 -top-24 h-72 w-96 rounded-full blur-3xl" style={{ background: "radial-gradient(closest-side, hsl(var(--hue) 85% 60% / .5), transparent)" }} />
           <div className="absolute -bottom-28 right-0 h-72 w-[28rem] rounded-full blur-3xl" style={{ background: "radial-gradient(closest-side, hsl(calc(var(--hue) + 70) 80% 62% / .3), transparent)" }} />
           <div className="stars opacity-60" />

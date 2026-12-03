@@ -103,7 +103,7 @@ export default function HeroSpotlight({ items, children }: { items: Spot[]; chil
         <AnimatePresence initial={false}>
           {art && (
             <m.div key={cur.id} className="absolute inset-0" initial={{ opacity: 0, scale: 1.06 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 1.1, ease: [0.2, 0.7, 0.2, 1] }}>
-              <Backdrop src={art} className="opacity-[.38] blur-[1px]" />
+              <Backdrop src={art} alt={`${cur.title} key art`} className="opacity-[.38] blur-[1px]" />
             </m.div>
           )}
         </AnimatePresence>
