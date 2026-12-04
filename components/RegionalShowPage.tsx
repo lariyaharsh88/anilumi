@@ -32,7 +32,7 @@ export function regionalShowMetadata(slug: string, lang: RegionalLang): Metadata
   const free = d.platforms.some((p) => platformKind(p.name) === "free");
   return {
     title: fitTitle([`${d.t} in ${L}: Where to Watch the ${L} Dub (${y})`, `${d.t} in ${L}: Where to Watch (${y})`, `${d.t} ${L} Dub: Where to Watch`]),
-    description: fitDescription(`${d.t} has an official ${L} dub on ${join(names(d).slice(0, 3))}${free ? ", including a free, legal option" : ""}. Which seasons are in ${L}, free or paid, and the Hindi and ${LANG[LANG[lang].other].name} dubs. Checked ${regionalDate()}.`),
+    description: fitDescription(`${d.t} has an official ${L} dub on ${join(names(d).slice(0, 3))}${free ? ", including a free, legal option" : ""}. Which seasons are in ${L}, free or paid, and the Hindi and ${LANG[LANG[lang].other].name} dubs. Checked ${regionalDate(d.checked)}.`),
     alternates: { canonical: regionalPath(d.s, lang) },
     robots: robotsFor(topRegional(d.s, lang)),
   };
@@ -79,7 +79,7 @@ export default async function RegionalShowPage({ slug, lang }: { slug: string; l
         </p>
       </PageHero>
 
-      <AnswerLead checked={regionalDate()}>
+      <AnswerLead checked={regionalDate(d.checked)}>
         Yes. {d.t} has an official {L.name} dub on {join(rows.map((r) => `${r.name}${r.scope ? ` (${r.scope})` : ""}`))}.{free.length ? ` ${join(free.map((r) => r.name))} ${free.length === 1 ? "is" : "are"} free and legal.` : ""}
       </AnswerLead>
 
@@ -97,10 +97,10 @@ export default async function RegionalShowPage({ slug, lang }: { slug: string; l
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-xs text-muted">Checked against the platform&apos;s own page or the licensor&apos;s announcement on {regionalDate()}. Fan lists never count.</p>
+        <p className="mt-3 text-xs text-muted">Checked against the platform&apos;s own page or the licensor&apos;s announcement on {regionalDate(d.checked)}. Fan lists never count.</p>
       </section>
 
-      <JoinChannels source={`${lang}-show`} className="mt-8" />
+      <JoinChannels source={`${lang}-show`} lang={L.name} className="mt-8" />
       <Faq title={`${d.t} in ${L.name}: FAQ`} items={faq} />
     </div>
   );

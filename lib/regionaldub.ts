@@ -57,8 +57,8 @@ export function platformsFor(dubs: RegionalDub[]): { name: string; kind: Platfor
   return [...m].map(([name, titles]) => ({ name, kind: platformKind(name), titles })).sort((a, b) => b.titles.length - a.titles.length || a.name.localeCompare(b.name));
 }
 
-/** "15 November 2026": when the list was last checked. */
-export const regionalDate = () => new Date(`${D.checked}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+/** "15 November 2026": when the list (or, given its `checked`, one entry) was last checked. */
+export const regionalDate = (iso: string = D.checked) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 /**
  * Single-show Tamil and Telugu pages (/anime/<slug>/tamil-dub, /telugu-dub): every anime with its own confirmed dub in
