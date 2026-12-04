@@ -219,7 +219,8 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
       const released = a.status !== "upcoming" && a.status !== "tba" && a.status !== "unreleased";
       const series = a.subtype === "TV" || a.subtype === "ONA";
       const poster = posterUrl(a, "large");
-      out.push({ url: abs(animePath(a)), lastModified: a.status === "current" ? now : at(D.anilist, D.arcs, D.manga, summaryFor(a.slug) ? D.summaries : null), changeFrequency: a.status === "current" ? "daily" : "weekly", priority: a.status === "current" ? 0.8 : 0.7, ...(poster ? { images: [poster] } : {}) });
+      const summary = await summaryFor(a.slug);
+      out.push({ url: abs(animePath(a)), lastModified: a.status === "current" ? now : at(D.anilist, D.arcs, D.manga, summary ? D.summaries : null), changeFrequency: a.status === "current" ? "daily" : "weekly", priority: a.status === "current" ? 0.8 : 0.7, ...(poster ? { images: [poster] } : {}) });
       if (n > 100) continue;
       // Researched sequel news (data/sequel-news.json): the page always indexes these (lib/indexing.ts nextSeasonIndexed).
       if (series && released && sequelNews(a.slug)) out.push({ url: abs(`${animePath(a)}/next-season`), lastModified: weekly, changeFrequency: "weekly", priority: 0.7 });
