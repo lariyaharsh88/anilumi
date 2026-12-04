@@ -45,7 +45,7 @@ import describeAnime from "@/data/describe-anime.json";
 import opBounties from "@/data/one-piece-bounties.json";
 import { searchShown, searchShownPaths, animeIndexed, ownContentSlugs, watchOrderIndexed, characterTableIndexed, indexedCharacterSlugs, genreIndexed, bestYearIndexed, trendIndexed, voiceActorIndexed, hindiDubIndexed, SEARCHED_COMPARES, SEARCHED_CHARACTER_TABLES, SEARCHED_ANIME, INDEXED_STUDIOS } from "@/lib/indexing";
 import franchiseData from "@/data/franchises.json";
-import { DATA_DATES as D, STATIC_UPDATED, BIRTHDAY_PAGES_UPDATED, HINDI_HUB_UPDATED, SCENE_PAGE_UPDATED, DUB_GUIDES_ADDED, REGIONAL_PAGES_ADDED, HINDI_DUB_PAGE_UPDATED, latest, weekStart, monthStart } from "@/lib/lastmod";
+import { dataDates, STATIC_UPDATED, BIRTHDAY_PAGES_UPDATED, HINDI_HUB_UPDATED, SCENE_PAGE_UPDATED, DUB_GUIDES_ADDED, REGIONAL_PAGES_ADDED, HINDI_DUB_PAGE_UPDATED, latest, weekStart, monthStart } from "@/lib/lastmod";
 import { FILLER } from "@/data/filler";
 
 const FUNIMATION_CHECKED = (funimation as { checked: string }).checked;
@@ -60,6 +60,7 @@ const BOUNTY_RANK_CHECKED = (opBounties as { checked: string }).checked;
  * with one child sitemap per page type (/sitemaps/<type>.xml), so Search Console reports indexing per type.
  */
 export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
+  const D = await dataDates();
   const now = new Date();
   // lastmod (lib/lastmod.ts): today only where content changes daily; otherwise when the data last changed.
   const weekly = latest(now, weekStart(now));
