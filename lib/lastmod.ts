@@ -4,45 +4,30 @@
  * shows, upcoming episodes, current season, top lists) use today; the rest use when their data last changed:
  * the monthly snapshots' generated dates, guides' checked dates, or the start of the week for weekly pages, never
  * older than SITE_UPDATED. Server-only (imports the data files).
- * These 22 files are otherwise bundled (and most already parsed elsewhere) just for its own module, but this
- * file alone used to statically import all of them just to read one `.generated`/`.checked` string out of
- * each — the single biggest contributor to every isolate's baseline memory, since the sitemap is only one route.
- * Dynamically imported and cached per isolate, on first actual use (building the sitemap). The in-flight
- * promise itself is cached (not just its resolved value), so concurrent callers on the same isolate share one
- * parse instead of each redundantly re-parsing (that duplication, compounding under load, is what caused a
- * CPU-time-limit incident the first time this was tried — 5 Dec 2026). A rejected load clears the cache so a
- * later request can retry instead of being stuck forever.
  */
-type DateFile = { generated?: string; checked?: string | null };
-const g = (d: unknown) => (d as DateFile) ?? {};
-
-let pending: Promise<DataDates> | null = null;
-
-/** The `.generated`/`.checked` date out of each snapshot/guide data file, loaded (and parsed) only on first use. */
-export function dataDates(): Promise<DataDates> {
-  if (!pending) {
-    pending = (async () => {
-      const [aliases, animeAl, arcs, birthdays, casts, characters, franchises, dubs, dubSchedule, streams, manga, seriesChars, themes, vas, woSnap, summaries, charNotes, vaNotes, charLines, sequelNews, seasonDubs, regionalDubs, hindiVoices] = await Promise.all([
-        import("@/data/aliases.json"), import("@/data/anime-al.json"), import("@/data/arcs.json"), import("@/data/birthdays.json"),
-        import("@/data/casts.json"), import("@/data/characters.json"), import("@/data/franchises.json"), import("@/data/hindi-dubs.json"),
-        import("@/data/dub-schedule.json"), import("@/data/where-to-watch.json"), import("@/data/manga-seasons.json"), import("@/data/series-characters.json"),
-        import("@/data/themes.json"), import("@/data/voice-actors.json"), import("@/data/watch-order-snap.json"), import("@/data/summaries.json"),
-        import("@/data/character-notes.json"), import("@/data/va-notes.json"), import("@/data/character-lines.json"), import("@/data/sequel-news.json"),
-        import("@/data/season-dubs.json"), import("@/data/regional-dubs.json"), import("@/data/hindi-voice-artists.json"),
-      ]);
-      return {
-        aliases: g(aliases.default).generated, anilist: g(animeAl.default).generated, arcs: g(arcs.default).checked, birthdays: g(birthdays.default).generated,
-        casts: g(casts.default).generated, characters: g(characters.default).generated, franchises: g(franchises.default).generated, dubs: g(dubs.default).checked,
-        manga: g(manga.default).checked, seriesCharacters: g(seriesChars.default).generated, themes: g(themes.default).generated, voiceActors: g(vas.default).generated,
-        watchOrders: g(woSnap.default).generated, streams: g(streams.default).checked, dubSchedule: g(dubSchedule.default).checked,
-        summaries: g(summaries.default).checked, charNotes: g(charNotes.default).checked, vaNotes: g(vaNotes.default).checked, charLines: g(charLines.default).checked,
-        sequelNews: g(sequelNews.default).checked, seasonDubs: g(seasonDubs.default).checked, hindiVoices: g(hindiVoices.default).checked, regionalDubs: g(regionalDubs.default).checked,
-      };
-    })().catch((e) => { pending = null; throw e; });
-  }
-  return pending;
-}
-type DataDates = Record<"aliases" | "anilist" | "arcs" | "birthdays" | "casts" | "characters" | "franchises" | "dubs" | "manga" | "seriesCharacters" | "themes" | "voiceActors" | "watchOrders" | "streams" | "dubSchedule" | "summaries" | "charNotes" | "vaNotes" | "charLines" | "sequelNews" | "seasonDubs" | "hindiVoices" | "regionalDubs", string | null | undefined>;
+import aliases from "@/data/aliases.json";
+import animeAl from "@/data/anime-al.json";
+import arcs from "@/data/arcs.json";
+import birthdays from "@/data/birthdays.json";
+import casts from "@/data/casts.json";
+import characters from "@/data/characters.json";
+import franchises from "@/data/franchises.json";
+import dubs from "@/data/hindi-dubs.json";
+import dubSchedule from "@/data/dub-schedule.json";
+import streams from "@/data/where-to-watch.json";
+import manga from "@/data/manga-seasons.json";
+import seriesChars from "@/data/series-characters.json";
+import themes from "@/data/themes.json";
+import vas from "@/data/voice-actors.json";
+import woSnap from "@/data/watch-order-snap.json";
+import summaries from "@/data/summaries.json";
+import charNotes from "@/data/character-notes.json";
+import vaNotes from "@/data/va-notes.json";
+import charLines from "@/data/character-lines.json";
+import sequelNews from "@/data/sequel-news.json";
+import seasonDubs from "@/data/season-dubs.json";
+import regionalDubs from "@/data/regional-dubs.json";
+import hindiVoices from "@/data/hindi-voice-artists.json";
 
 /**
  * The last release that changed most pages' content (templates, new sections). Bump it with such a release;
@@ -71,6 +56,16 @@ export const HINDI_DUB_PAGE_UPDATED = "2026-11-28";
 export const STATIC_UPDATED: Record<string, string> = {
   "/about": "2026-11-10", "/how-we-check": "2026-11-04", "/author/harsh-lariya": "2026-11-10",
   "/privacy": "2026-11-04", "/contact": "2026-11-03", "/advertise": "2026-10-28",
+};
+
+const g = (d: unknown) => (d as { generated?: string; checked?: string | null }) ?? {};
+export const DATA_DATES = {
+  aliases: g(aliases).generated, anilist: g(animeAl).generated, arcs: g(arcs).checked, birthdays: g(birthdays).generated,
+  casts: g(casts).generated, characters: g(characters).generated, franchises: g(franchises).generated, dubs: g(dubs).checked,
+  manga: g(manga).checked, seriesCharacters: g(seriesChars).generated, themes: g(themes).generated, voiceActors: g(vas).generated,
+  watchOrders: g(woSnap).generated, streams: g(streams).checked, dubSchedule: g(dubSchedule).checked,
+  summaries: g(summaries).checked, charNotes: g(charNotes).checked, vaNotes: g(vaNotes).checked, charLines: g(charLines).checked,
+  sequelNews: g(sequelNews).checked, seasonDubs: g(seasonDubs).checked, hindiVoices: g(hindiVoices).checked, regionalDubs: g(regionalDubs).checked,
 };
 
 const toTime = (d: string | Date | null | undefined) => (d ? (d instanceof Date ? d.getTime() : Date.parse(d.length === 10 ? `${d}T00:00:00Z` : d)) : NaN);

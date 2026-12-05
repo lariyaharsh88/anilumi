@@ -73,7 +73,7 @@ import Refreshed from "@/components/Refreshed";
 import { airing } from "@/lib/airing";
 import { adaptationFor, adaptedRange, continueAt, ADAPT_CHECKED, ADAPT_REVIEWED } from "@/lib/mangaseasons";
 import { volumeFor, volumeLine } from "@/lib/mangavolumes";
-import { summaryFor, summariesReviewed } from "@/lib/summaries";
+import { summaryFor, SUMMARIES_REVIEWED } from "@/lib/summaries";
 import ArcList from "@/components/ArcList";
 import { arcsFor, arcSources, arcSummary, ARCS_CHECKED, ARCS_REVIEWED } from "@/lib/arcs";
 import ClampText from "@/components/fx/ClampText";
@@ -126,7 +126,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? [`${a.title}${year ? ` (${year})` : ""} – Episodes, Release Date & Where to Watch`, `${a.title} – Release Date, Episodes & Where to Watch`, `${a.title} – Next Episode & Where to Watch`, `${a.title} – Release Date`, a.title]
     : [`${a.title}${year ? ` (${year})` : ""} – Episodes & Where to Watch`, `${a.title} – Episodes & Where to Watch`, `${a.title} – Where to Watch`, a.title]);
   // Our own summary where there is one, not Kitsu's synopsis (lib/summaries.ts).
-  const blurb = (await summaryFor(a.slug))?.summary ?? a.synopsis;
+  const blurb = summaryFor(a.slug)?.summary ?? a.synopsis;
   const description = fitDescription(`${en ? `${en} (${a.title})` : a.title}: ${a.episodeCount ? `${a.episodeCount} episodes` : subtypeLabel(a.subtype)}, ${statusLabel(a.status).toLowerCase()}${a.rating ? `, rated ${(a.rating / 10).toFixed(1)}/10` : ""}. ${blurb.slice(0, 120).replace(/\s+\S*$/, "")}…`);
   return {
     title,
@@ -169,8 +169,6 @@ export default async function AnimePage({ params }: Props) {
   const raw = await getAnimeBySlug(decodeURIComponent(slug));
   if (!raw) notFound();
   const a = readable(withEnglish(raw));
-  const summary = await summaryFor(a.slug);
-  const reviewed = summary ? await summariesReviewed() : null;
 
   const mainGenre = publicGenres(a.categories)[0];
   // Started now, awaited where used: they need only the record above, and each is a network call (the ratings
@@ -339,7 +337,7 @@ export default async function AnimePage({ params }: Props) {
     url: abs(animePath(a)),
     mainEntityOfPage: abs(animePath(a)),
     image: posterUrl(a, "large") || undefined,
-    description: excerpt(summary?.summary ?? a.synopsis, 300) || undefined,
+    description: excerpt(summaryFor(a.slug)?.summary ?? a.synopsis, 300) || undefined,
     genre: publicGenres(a.categories).map((c) => c.title),
     inLanguage: "ja",
     countryOfOrigin: { "@type": "Country", name: "Japan" },
@@ -570,11 +568,11 @@ export default async function AnimePage({ params }: Props) {
               </div>
             )}
             {note && <EditorNote title={a.title} note={note} />}
-            <h2 id="h-overview" className="h-section mb-3">{summary ? "What it's about" : "Synopsis"}</h2>
-            {summary ? (
+            <h2 id="h-overview" className="h-section mb-3">{summaryFor(a.slug) ? "What it's about" : "Synopsis"}</h2>
+            {summaryFor(a.slug) ? (
               <>
-                <p className="prose-anime">{summary.summary}</p>
-                <p className="mt-2 text-xs text-muted">Spoiler-free summary by AniLumi, {reviewed ? "checked" : "draft"}; facts checked against {summary.sources.length} sources. <Link href="/how-we-check" className="underline">How we check</Link></p>
+                <p className="prose-anime">{summaryFor(a.slug)!.summary}</p>
+                <p className="mt-2 text-xs text-muted">Spoiler-free summary by AniLumi, {SUMMARIES_REVIEWED ? "checked" : "draft"}; facts checked against {summaryFor(a.slug)!.sources.length} sources. <Link href="/how-we-check" className="underline">How we check</Link></p>
               </>
             ) : a.synopsis ? (
               <>
