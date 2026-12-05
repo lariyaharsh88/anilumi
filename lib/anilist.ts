@@ -196,7 +196,7 @@ export async function getCast(kitsuId: string, perPage = 25, strict = false): Pr
   const id = await getAniListId(kitsuId);
   if (!id) return null;
   // Popular shows come from the monthly snapshot: no live AniList call (30 requests a minute).
-  const snap = await castFromSnapshot(id, perPage);
+  const snap = castFromSnapshot(id, perPage);
   if (snap) return snap;
   return memoized(`cast:${id}:${perPage}`, 6 * 3600_000, async () => {
     // voiceActorRoles (not aliased voiceActors(language:…)): AniList ignores per-alias arguments.
@@ -303,7 +303,7 @@ export function toVoiceActor(s: AlStaff, more: AlStaff | null = null): VoiceActo
 
 /** Snapshot first (data/voice-actors.json), so the most-followed voice actors never depend on AniList being up. */
 export async function getVoiceActor(staffId: number): Promise<VoiceActor | null> {
-  const snap = await voiceActorFromSnapshot(staffId);
+  const snap = voiceActorFromSnapshot(staffId);
   if (snap) return snap;
   return memoized(`va:${staffId}`, 6 * 3600_000, async () => {
     const [p1, p2] = await Promise.all([1, 2].map((p) => anilist<{ Staff: AlStaff | null }>(STAFF_Q, { id: staffId, p }, 86400, { strict: p === 1 })));
@@ -323,7 +323,7 @@ export const toPopular = (staff: AlPopular[]): PopularVa[] =>
 
 /** Voice actors most favourited on AniList (hub page and sitemap): the snapshot, or live if there isn't one. */
 export async function popularVoiceActors(): Promise<PopularVa[]> {
-  const snap = await popularFromSnapshot();
+  const snap = popularFromSnapshot();
   if (snap.length) return snap;
   const pages = await Promise.all([1, 2].map((p) => anilist<{ Page: { staff: AlPopular[] } }>(POPULAR_VA_Q, { p }, 86400)));
   return toPopular(pages.flatMap((d) => d?.Page.staff || []));
