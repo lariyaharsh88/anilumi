@@ -15,8 +15,11 @@
     "binding": "ASSETS"
   },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "anilumi" }],
-  // ISR page + fetch cache.
-  "r2_buckets": [{ "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "anilumi-next-cache" }],
+  // ISR page + fetch cache. TEMPORARILY REMOVED (5 Dec 2026): the account's R2 subscription was pulled after a
+  // billing/payment-method issue, and wrangler refuses to deploy at all while a configured R2 bucket isn't
+  // enabled, even though lib/shared-fetch-cache.ts already handles a missing binding gracefully (env.NEXT_INC_CACHE_R2_BUCKET
+  // undefined -> no shared fetch cache, not a crash). Restore this line once R2 is re-enabled on the account.
+  // "r2_buckets": [{ "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "anilumi-next-cache" }],
   // Background revalidation queue for time-based ISR.
   "durable_objects": {
     "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }]
