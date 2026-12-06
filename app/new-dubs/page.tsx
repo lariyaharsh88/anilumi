@@ -12,7 +12,7 @@ import { hindiComing } from "@/lib/hindistats";
 import { DUB_SCANNED } from "@/lib/hindidub";
 import { REGIONAL_SCANNED } from "@/lib/regionaldub";
 import { premiereAt } from "@/lib/dubschedule";
-import { dubEvents, dubWeeks, type DubEvent } from "@/lib/dubupdates";
+import { dubEvents, dubWeeks, weekOf, type DubEvent } from "@/lib/dubupdates";
 
 export const revalidate = 86400;
 
@@ -30,8 +30,12 @@ export function generateMetadata(): Metadata {
   const latest = weeks[0];
   const names = latest ? latest.events.slice(0, 3).map((e) => e.t) : [];
   const coming = hindiComing();
+  // "Week of …" only while the newest change is from the week of the latest scan; after a quiet week the title says
+  // when the lists were last checked instead of naming an old week.
+  const scanned = [DUB_SCANNED, REGIONAL_SCANNED].sort().at(-1)!;
+  const when = latest && weekOf(scanned) === latest.start ? weekLabel(latest.start) : `Updated ${fmt(scanned, { day: "numeric", month: "long", year: "numeric" })}`;
   return {
-    title: fitTitle([`New & Upcoming Hindi Dubbed Anime: ${latest ? weekLabel(latest.start) : "This Week"}`, "New & Upcoming Hindi Dubbed Anime (Tamil & Telugu Too)", "New & Upcoming Hindi Dubbed Anime", "New Hindi Dubbed Anime This Week"]),
+    title: fitTitle([`New & Upcoming Hindi Dubbed Anime: ${when}`, "New & Upcoming Hindi Dubbed Anime (Tamil & Telugu Too)", "New & Upcoming Hindi Dubbed Anime", "New Hindi Dubbed Anime This Week"]),
     description: fitDescription(`New Hindi dubbed anime, week by week${names.length ? `, including ${names.join(", ")}` : ""}${coming.length ? `, and ${coming.length} Hindi dub${coming.length === 1 ? "" : "s"} coming soon with release dates` : ""}. Tamil and Telugu dubs too. Official platforms only.`),
     alternates: { canonical: "/new-dubs" },
   };

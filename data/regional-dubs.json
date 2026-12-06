@@ -1246,8 +1246,8 @@
      },
      {
       "name": "Ani-One India (YouTube)",
-      "scope": "Free, from episode 1 on 23 Nov 2026 (12:00 p.m. IST), about one episode a day (episode 4 on 26 Nov)",
-      "url": "https://www.youtube.com/watch?v=DGHLozD4e6U"
+      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 12:00 p.m. IST (episode 14 on 6 Dec)",
+      "url": "https://www.youtube.com/watch?v=L_BYJNbGAMw"
      }
     ],
     "added": "2026-11-15"
@@ -1263,8 +1263,8 @@
      },
      {
       "name": "Ani-One India (YouTube)",
-      "scope": "Free, from episode 1 on 23 Nov 2026 (8:00 p.m. IST), about one episode a day (episode 4 on 25 Nov)",
-      "url": "https://www.youtube.com/watch?v=bP6-XpCJrCA"
+      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 8:00 p.m. IST (episode 14 on 6 Dec)",
+      "url": "https://www.youtube.com/watch?v=XEBYI_7FcCc"
      }
     ],
     "added": "2026-11-15"
@@ -1274,10 +1274,14 @@
     "https://animenewsindia.com/2024/08/17/crunchyroll-announces-regional-dubs-with-popular-anime-titles-to-premiere-in-hindi-tamil-and-telugu-dubbed-in-this-august-and-september/",
     "https://animenewsindia.com/2024/10/03/crunchyroll-revealed-fall-2024-anime-season-lineup-dragon-ball-daima-dandadan-more-coming-to-this-october-in-india/",
     "https://www.youtube.com/watch?v=DGHLozD4e6U",
-    "https://www.youtube.com/watch?v=bP6-XpCJrCA"
+    "https://www.youtube.com/watch?v=bP6-XpCJrCA",
+    "https://www.youtube.com/watch?v=L_BYJNbGAMw",
+    "https://www.animenewsnetwork.com/news/2026-11-27/ani-one-india-streams-tamil-telugu-dubs-of-blue-lock-anime/.244251",
+    "https://animemirchi.com/ani-one-india-adds-blue-lock-tamil-telugu/",
+    "https://www.youtube.com/watch?v=XEBYI_7FcCc"
    ],
-   "checked": "2026-11-26",
-   "note": "Ani-One India's YouTube channel began a Telugu dub upload of Blue Lock on 23 Nov 2026. Only source is the official channel; the season is not named in the titles (most likely Season 1)."
+   "checked": "2026-12-06",
+   "note": "Progress only. ANN (27 Nov) now reports the Ani-One India Tamil/Telugu dubs; Anime Mirchi says Seasons 1 and 2. Episode titles still do not name the season."
   },
   {
    "s": "mashle",
@@ -4224,9 +4228,11 @@
     "https://www.animenewsnetwork.com/news/2026-11-22/hindi-tamil-telugu-dubs-of-easygoing-territory-defense-by-the-optimistic-lord-anime-streams-on-muse-/.244082",
     "https://www.animenewsnetwork.com/news/2026-03-13/tamil-telugu-dubs-of-easygoing-territory-defense-by-the-optimistic-lord-anime-streams-on-crunchyroll/.235252",
     "https://www.youtube.com/watch?v=f5Z-U4qbshY",
-    "https://www.youtube.com/watch?v=OvE-DbQKZbM"
+    "https://www.youtube.com/watch?v=OvE-DbQKZbM",
+    "https://www.youtube.com/watch?v=vIxKS1N4Ay8",
+    "https://www.youtube.com/watch?v=tUutuzjk-kY"
    ],
-   "note": "Not yet in our data. Muse India began uploading the Telugu dub daily on 19 Nov 2026 (ANN 22 Nov; upload dates read from the Muse India channel). Crunchyroll has had the Telugu dub since March 2026 (ANN). Slug taken from our season-dubs.json entry.",
+   "note": "Muse India's Telugu run finished: episode 12 was posted 30 Nov 2026 (16:30 UTC).",
    "ta": {
     "status": "available",
     "confidence": "high",
@@ -4238,13 +4244,13 @@
      },
      {
       "name": "Muse India (YouTube)",
-      "scope": "Season 1, free, one episode a day at 9:30 p.m. IST from Thursday 19 Nov 2026 (episode 7 on 25 Nov)",
-      "url": "https://www.youtube.com/watch?v=f5Z-U4qbshY"
+      "scope": "Season 1 (all 12 episodes), free, posted one a day at 9:30 p.m. IST from 19 Nov to 30 Nov 2026",
+      "url": "https://www.youtube.com/watch?v=vIxKS1N4Ay8"
      }
     ],
     "added": "2026-11-26"
    },
-   "checked": "2026-11-26",
+   "checked": "2026-12-06",
    "te": {
     "status": "available",
     "confidence": "high",
@@ -4256,13 +4262,60 @@
      },
      {
       "name": "Muse India (YouTube)",
-      "scope": "Season 1, free, one episode a day at 10:00 p.m. IST from Thursday 19 Nov 2026 (episode 7 on 25 Nov)",
-      "url": "https://www.youtube.com/watch?v=OvE-DbQKZbM"
+      "scope": "Season 1 (all 12 episodes), free, posted one a day at 10:00 p.m. IST from 19 Nov to 30 Nov 2026",
+      "url": "https://www.youtube.com/watch?v=tUutuzjk-kY"
      }
     ],
     "added": "2026-11-26"
    }
+  },
+  {
+   "s": "level-1-dakedo-unique-skill-de-saikyou-desu",
+   "t": "My Unique Skill Makes Me OP Even at Level 1",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2025-07-25/my-unique-skill-makes-me-op-even-at-level-1-anime-tamil-telugu-dubs-stream-on-crunchyroll/.227009",
+    "https://www.youtube.com/watch?v=3UxkKBlm3ao",
+    "https://www.youtube.com/watch?v=Uet8zOD6Qo0",
+    "https://www.youtube.com/watch?v=e83FeR-Z9z8",
+    "https://www.youtube.com/watch?v=3YN9PT3-1GM"
+   ],
+   "note": "Muse India's Telugu upload started 1 Dec 2026 (16:30 UTC). The Crunchyroll Telugu dub dates from Jul 2025 (ANN).",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Crunchyroll",
+      "scope": "Season 1 (Tamil from 24 Jul 2025)",
+      "url": "https://www.animenewsnetwork.com/news/2025-07-25/my-unique-skill-makes-me-op-even-at-level-1-anime-tamil-telugu-dubs-stream-on-crunchyroll/.227009"
+     },
+     {
+      "name": "Muse India (YouTube)",
+      "scope": "Season 1, free, one episode a day at 9:30 p.m. IST from 1 Dec 2026 (episode 5 on 5 Dec; episode 6 set for 6 Dec)",
+      "url": "https://www.youtube.com/watch?v=3UxkKBlm3ao"
+     }
+    ],
+    "added": "2026-12-06"
+   },
+   "checked": "2026-12-06",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Crunchyroll",
+      "scope": "Season 1 (Telugu from 24 Jul 2025)",
+      "url": "https://www.animenewsnetwork.com/news/2025-07-25/my-unique-skill-makes-me-op-even-at-level-1-anime-tamil-telugu-dubs-stream-on-crunchyroll/.227009"
+     },
+     {
+      "name": "Muse India (YouTube)",
+      "scope": "Season 1, free, one episode a day at 10:00 p.m. IST from 1 Dec 2026 (episode 5 on 5 Dec)",
+      "url": "https://www.youtube.com/watch?v=e83FeR-Z9z8"
+     }
+    ],
+    "added": "2026-12-06"
+   }
   }
  ],
- "lastScan": "2026-12-04"
+ "lastScan": "2026-12-06"
 }
