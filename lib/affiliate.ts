@@ -43,3 +43,10 @@ export const amazonTagged = () => Boolean(TAGS.us || TAGS.in);
 export const storeForZone = (tz: string | undefined): Store => (tz === "Asia/Kolkata" || tz === "Asia/Calcutta" ? "in" : "us");
 
 export const affiliateRel = "noopener nofollow sponsored";
+
+/**
+ * Anime Art Academy (Teachable affiliate, 40% of each sale, monthly plans recurring, 365-day attribution; approved
+ * 6 Dec 2026). Paste the personal link from the school's Admin Dashboard → Links & Resources ("Generate a Link" for
+ * the free taster course page). Empty: the promo (components/DrawPromo.tsx) renders nothing.
+ */
+export const ANIME_ART_ACADEMY_URL = process.env.NEXT_PUBLIC_ANIME_ART_ACADEMY_URL || "";

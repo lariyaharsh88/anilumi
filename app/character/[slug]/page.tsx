@@ -38,6 +38,7 @@ import StatTiles from "@/components/viz/StatTiles";
 import BarChart from "@/components/viz/BarChart";
 import StackedBar from "@/components/viz/StackedBar";
 import AdSlot from "@/components/AdSlot";
+import DrawPromo from "@/components/DrawPromo";
 import MerchBlock from "@/components/MerchBlock";
 import CharacterNotes from "@/components/CharacterNotes";
 import { birthdayFor, bdLabel, bdPath } from "@/lib/birthdays";
@@ -385,6 +386,7 @@ export default async function CharacterPage({ params }: Props) {
 
       {/* Fans looking a character up are the likeliest to want their figure. */}
       <MerchBlock name={shown} show={home?.title} source="character" className="reveal mt-10" />
+      <DrawPromo name={shown} source="character" className="reveal mt-6" />
       <AdSlot slot="character-mid" />
       {apps.length > 0 && (
         <section id="appearances" data-section className="mt-10">
