@@ -20,6 +20,9 @@
   // enabled, even though lib/shared-fetch-cache.ts already handles a missing binding gracefully (env.NEXT_INC_CACHE_R2_BUCKET
   // undefined -> no shared fetch cache, not a crash). Restore this line once R2 is re-enabled on the account.
   // "r2_buckets": [{ "binding": "NEXT_INC_CACHE_R2_BUCKET", "bucket_name": "anilumi-next-cache" }],
+  // Shared fetch cache (lib/shared-fetch-cache.ts) in Workers KV since 7 Dec 2026, while R2 can't be enabled (the
+  // card on file fails Cloudflare's $0 R2 check). KV is part of Workers Paid: 10M reads + 1M writes a month included.
+  "kv_namespaces": [{ "binding": "NEXT_FETCH_CACHE_KV", "id": "9cca32aff66a4267b7bffc4bb0f5c6eb" }],
   // Background revalidation queue for time-based ISR.
   "durable_objects": {
     "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }]
