@@ -46,7 +46,11 @@ export const affiliateRel = "noopener nofollow sponsored";
 
 /**
  * Anime Art Academy (Teachable affiliate, 40% of each sale, monthly plans recurring, 365-day attribution; approved
- * 6 Dec 2026). Paste the personal link from the school's Admin Dashboard → Links & Resources ("Generate a Link" for
- * the free taster course page). Empty: the promo (components/DrawPromo.tsx) renders nothing.
+ * 6 Dec 2026). The personal link is in the school's Admin Dashboard → Links & Resources. Empty: the promo
+ * (components/DrawPromo.tsx) renders nothing.
  */
-export const ANIME_ART_ACADEMY_URL = process.env.NEXT_PUBLIC_ANIME_ART_ACADEMY_URL || "";
+// Referral code 4RS6HV (public, like the Amazon tags): the code works on any page of the school, so it rides on the
+// free taster course, the page that converts best.
+export const ANIME_ART_ACADEMY_URL = process.env.NEXT_PUBLIC_ANIME_ART_ACADEMY_URL || "https://animeartacademy.com/p/anime-art-academy-free-taster-course?referral_code=4RS6HV";
+/** The free taster course (two lessons with feedback): the feature page's fallback while no referral link is set. */
+export const ANIME_ART_ACADEMY_TASTER = "https://animeartacademy.com/p/anime-art-academy-free-taster-course";
