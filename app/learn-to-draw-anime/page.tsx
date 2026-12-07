@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   description: fitDescription("Anime Art Academy is an online drawing school whose video lessons are made by working Japanese animators, illustrators and manga artists, with personal feedback in English. How it works, what it costs and the free taster course."),
   alternates: { canonical: "/learn-to-draw-anime" },
   robots: { index: false, follow: true },
+  // The top of the school's manga as the link preview (WhatsApp, Telegram, X): 1200x630 JPEG, well under 300 KB.
+  openGraph: { images: [{ url: "/partners/anime-art-academy-og.jpg", width: 1200, height: 630, alt: "Become the main character of your own anime art adventure: a manga about Anime Art Academy" }] },
+  twitter: { card: "summary_large_image", images: ["/partners/anime-art-academy-og.jpg"] },
 };
 
 const FEATURES: [string, string, string][] = [
