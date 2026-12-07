@@ -2,10 +2,19 @@ name: After deploy
 # Cloudflare Workers Builds deploys the app Worker "anilumi" on every push to the release branch (build command
 # `npx opennextjs-cloudflare build`, deploy command `npx opennextjs-cloudflare deploy`, set in the dashboard);
 # release.yml moves release to main every second day and starts this run on the release ref.
-# This waits until anilumi.in reports that commit, then saves fresh static copies of the indexed pages from the new
+# This waits until anilumi.in reports that commit, then refreshes the static copies of the indexed pages from the new
 # build (static.yml, which also renders them: the warm-up) and resubmits the sitemap (sitemap.yml).
+# Only the pages due today are re-rendered (the daily hubs, the most-visited pages, a seventh of the rest); the others
+# keep their static copy, which carries its own build files, and pick up the new build on their weekly turn. A full
+# re-render of ~2,000 pages costs ~3M ms of Workers CPU (1.4 s per anime page), and 3 releases on 7 Dec 2026 alone
+# used most of the plan's monthly 30M. For a change every page must show at once: run this with full=true.
 on:
   workflow_dispatch:
+    inputs:
+      full:
+        description: "Re-render every static page now (a change every page must show at once)"
+        type: boolean
+        default: false
 concurrency:
   group: after-deploy
   cancel-in-progress: true # only the newest push needs warming
@@ -28,7 +37,7 @@ jobs:
           echo "::warning::anilumi.in still reports ${live:-nothing} after 45 minutes; check Workers Builds"; exit 1
       - name: Save the new build's static pages and tell search engines about the new sitemap
         run: |
-          gh workflow run static.yml --repo "$GITHUB_REPOSITORY" -f full=true
+          gh workflow run static.yml --repo "$GITHUB_REPOSITORY" -f full=${{ inputs.full && 'true' || 'false' }}
           gh workflow run sitemap.yml --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}
