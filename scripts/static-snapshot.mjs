@@ -7,7 +7,7 @@
 // caching it; noindexed, never linked), saved as static-out/<path>/index.html, and every build file the page
 // names (/_next/static/…, CSS fonts included) is saved beside it, so a saved page never depends on the app's
 // current build. Pages that read the query string (pagination, filters, search) are left to the app: a static
-// asset ignores the query string. Anything not saved here (the long tail, APIs, images, sitemaps) still goes to the
+// asset ignores the query string. Anything not saved here (the long tail, APIs, images) still goes to the
 // edge Worker and the app as before.
 //
 // Runs from .github/workflows/static.yml (daily, and after each release), then `wrangler deploy` uploads only the
@@ -61,6 +61,22 @@ async function get(url, tries = 3) {
   }
 }
 
+/** Whether a response body is a complete sitemap or sitemap index. Pure. Exported for tests. */
+export const isSitemap = (body) => /^\s*<\?xml[\s\S]*<(urlset|sitemapindex)[\s>][\s\S]*<\/(urlset|sitemapindex)>\s*$/.test(body);
+
+/** The sitemap index and every sitemap it lists, rendered fresh: [{ path, body }], index first. */
+async function fetchSitemaps() {
+  const one = async (path) => {
+    const res = await get(`${base}/__render${path}`);
+    const body = await res.text();
+    if (res.status !== 200 || !isSitemap(body)) throw new Error(`sitemap ${path}: ${res.status}, not a complete sitemap`);
+    return { path, body };
+  };
+  const index = await one("/sitemap.xml");
+  const children = [...index.body.matchAll(/<sitemap><loc>([^<]+)<\/loc>/g)].map(([, loc]) => new URL(loc).pathname);
+  return [index, ...(await Promise.all(children.map(one)))];
+}
+
 function fileFor(path) {
   const clean = decodeURIComponent(path).replace(/\/+$/, "");
   return join(OUT, clean, "index.html");
@@ -72,10 +88,10 @@ function write(file, body) {
 }
 
 async function main() {
-  // The sitemap index lists one sitemap per page type.
-  const index = await (await get(`${base}/sitemap.xml`)).text();
-  const children = [...index.matchAll(/<sitemap><loc>([^<]+)<\/loc>/g)].map(([, loc]) => base + new URL(loc).pathname);
-  const xml = (await Promise.all(children.map((u) => get(u).then((r) => r.text())))).join("\n");
+  // The sitemap index lists one sitemap per page type. Read fresh from the app (/__render), not the public URLs:
+  // those are this script's own static copies from the last run. Each is saved as a static file too (below).
+  const sitemaps = await fetchSitemaps();
+  const xml = sitemaps.slice(1).map((s) => s.body).join("\n");
   const paths = [...new Set(["/", ...[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => new URL(loc).pathname)])].filter(snapshotted).slice(0, LIMIT);
   console.log(`${paths.length} pages to save (of ${(xml.match(/<loc>/g) || []).length} in the sitemap)`);
 
@@ -151,6 +167,11 @@ async function main() {
     }));
   }
   console.log(`${files} build files saved, ${missing} missing`);
+
+  // The sitemaps as static files: served by Cloudflare in well under a second from anywhere, where a render took
+  // 3-12 s (Dec 2026) and Bing reported timeouts. Refreshed with the pages, daily and after each release.
+  for (const s of sitemaps) write(join(OUT, s.path), s.body);
+  console.log(`${sitemaps.length} sitemaps saved`);
 
   // The app's public files (icons, fonts, robots.txt, llms.txt…), minus files the app writes per build.
   copyDir("public", OUT, new Set(["version.json", "_headers"]));

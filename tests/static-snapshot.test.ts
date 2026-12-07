@@ -24,3 +24,13 @@ test("static snapshot: hubs daily, every other page once a week on a fixed day, 
   const today = tail.filter((x) => dueToday(x, 3, false)).length;
   assert.ok(today > 60 && today < 140, String(today));
 });
+
+import { isSitemap } from "../scripts/static-snapshot.mjs";
+
+test("static snapshot: only complete sitemaps are saved", () => {
+  assert.equal(isSitemap('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="x"><url><loc>https://anilumi.in/</loc></url></urlset>\n'), true);
+  assert.equal(isSitemap('<?xml version="1.0"?><sitemapindex xmlns="x"><sitemap><loc>a</loc></sitemap></sitemapindex>'), true);
+  assert.equal(isSitemap('<?xml version="1.0"?><urlset xmlns="x"><url><loc>a</loc>'), false); // cut short
+  assert.equal(isSitemap("<!DOCTYPE html><html>Just a moment…</html>"), false); // a challenge page
+  assert.equal(isSitemap(""), false);
+});
