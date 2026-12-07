@@ -8,6 +8,10 @@
   "workers_dev": false,
   "preview_urls": false,
   "main": ".open-next/worker.js",
+  // After `opennextjs-cloudflare build`, before wrangler bundles (deploy, preview and dev): moves the ~17 MB of inlined
+  // data/*.json snapshots out of the JavaScript into Text modules, so cold starts don't scan them as code
+  // (scripts/externalize-data.mjs). Idempotent; a no-op when there is no build.
+  "build": { "command": "node scripts/externalize-data.mjs" },
   "compatibility_date": "2026-10-19",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
