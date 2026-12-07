@@ -7,7 +7,7 @@ import JoinChannels from "@/components/JoinChannels";
 import { webPage } from "@/lib/ld";
 import { fitTitle, fitDescription } from "@/lib/titles";
 import { animePath } from "@/lib/kitsu";
-import { dubShows, dubsDate, dueWithin, type DubShow } from "@/lib/dubschedule";
+import { dubShows, hindiDubsDate, dueWithin, type DubShow } from "@/lib/dubschedule";
 import { hindiComing } from "@/lib/hindistats";
 import { HINDI_PLATFORMS, platformKind } from "@/lib/hindidub";
 
@@ -137,7 +137,7 @@ export default function HindiDubThisWeek() {
         <Link href="/dub-schedule" className="chip">English dub schedule</Link>
         <Link href="/anime-streaming-sites" className="chip">Streaming sites in India</Link>
       </p>
-      <p className="mt-4 text-xs text-muted">Schedule checked {dubsDate()} against the platforms&rsquo; announcements; episode dates after that follow each show&rsquo;s weekly slot. Platforms sometimes delay an episode, so check the app if one is missing. <Link href="/how-we-check" className="underline">How we check</Link></p>
+      <p className="mt-4 text-xs text-muted">Schedule checked {hindiDubsDate()} against the platforms&rsquo; announcements; episode dates after that follow each show&rsquo;s weekly slot. Platforms sometimes delay an episode, so check the app if one is missing. <Link href="/how-we-check" className="underline">How we check</Link></p>
 
       <Faq title="Hindi dub schedule: FAQ" items={faq} />
     </div>

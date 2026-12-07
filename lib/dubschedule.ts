@@ -13,10 +13,14 @@ export type DubShow = {
   delay: string | null; note: string; url: string; confidence: "high" | "medium"; sources: string[];
   /** Episode number of the first dub in this run, for long-runners dubbed from mid-series (One Piece from 1156). */
   firstEpisode?: number;
+  /** Release weeks with no episode since the premiere (a broadcast break), so the weekly count doesn't run ahead. */
+  skipped?: number;
 };
 
-const D = data as { checked: string; reviewed: string | null; season: string; entries: DubShow[] };
+const D = data as { checked: string; hindiChecked?: string; reviewed: string | null; season: string; entries: DubShow[] };
 export const DUBS_CHECKED = D.checked;
+/** The Hindi entries are re-checked on their own (the English list keeps its date): the newer of the two. */
+export const HINDI_CHECKED = [D.checked, D.hindiChecked ?? D.checked].sort().at(-1)!;
 export const DUBS_SEASON = D.season;
 export const dubShows = (): DubShow[] => D.entries.filter((e) => e.t && e.service);
 
@@ -37,7 +41,7 @@ export function releasedBy(e: DubShow, now: number): number | null {
   if (e.status === "complete") return e.episodes ?? e.released;
   if (isNaN(start) || start > now) return e.released ?? (isNaN(start) ? null : 0);
   if (dayIndex(e.weekday) < 0) return e.released;
-  const weekly = Math.floor((now - start) / (7 * DAY)) + 1;
+  const weekly = Math.floor((now - start) / (7 * DAY)) + 1 - (e.skipped ?? 0);
   const n = Math.max(weekly, e.released ?? 0);
   return e.episodes ? Math.min(n, e.episodes) : n;
 }
@@ -74,4 +78,6 @@ export function dubWhen(at: number, timed: boolean, timeZone = "UTC"): string {
   return timed ? `${day}, ${d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone })} ${timeZone === "UTC" ? "UTC" : ""}`.trim() : day;
 }
 
-export const dubsDate = () => new Date(`${DUBS_CHECKED}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const longDate = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+export const dubsDate = () => longDate(DUBS_CHECKED);
+export const hindiDubsDate = () => longDate(HINDI_CHECKED);
