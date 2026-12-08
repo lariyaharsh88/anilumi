@@ -42,6 +42,14 @@ export const amazonTagged = () => Boolean(TAGS.us || TAGS.in);
 /** Amazon store for a visitor's time zone: India gets amazon.in, everyone else amazon.com. Pure. */
 export const storeForZone = (tz: string | undefined): Store => (tz === "Asia/Kolkata" || tz === "Asia/Calcutta" ? "in" : "us");
 
+/**
+ * Amazon store for a visitor: amazon.in for an Indian time zone, or (time zone set elsewhere, e.g. a phone left on UTC)
+ * a browser language set for India (en-IN, hi, ta, te, ...). Everyone else gets amazon.com. Pure.
+ */
+const INDIAN_LANGS = /^(hi|ta|te|bn|mr|gu|kn|ml|pa|or|as|ur)(-|$)|-IN$/i;
+export const storeFor = (tz: string | undefined, langs: readonly string[] = []): Store =>
+  storeForZone(tz) === "in" || langs.some((l) => INDIAN_LANGS.test(l)) ? "in" : "us";
+
 export const affiliateRel = "noopener nofollow sponsored";
 
 /**

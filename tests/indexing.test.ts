@@ -74,7 +74,11 @@ test("similar pages and character tables: only the ones search already shows", a
   const { similarIndexed, similarSlugs, characterTableIndexed, nextSeasonIndexed } = await import("../lib/indexing");
   const shown = similarSlugs();
   assert.ok(shown.length < 50);
-  for (const s of shown) assert.equal(similarIndexed(s), true);
+  // Every listed page is indexed unless the Dec 2026 prune dropped it; a pruned page says noindex even with editor
+  // picks (the sitemap drops it too, lib/sitemap-entries.ts).
+  const { pruned } = await import("../lib/prune");
+  for (const s of shown) assert.equal(similarIndexed(s), !pruned(`/similar/${s}`), s);
+  assert.equal(similarIndexed("blue-lock"), false);
   assert.equal(similarIndexed("zzz-not-a-real-anime"), false);
   assert.equal(characterTableIndexed("zzz-not-a-real-anime"), false);
   // Next season: news, or a title popular enough that people ask anyway.

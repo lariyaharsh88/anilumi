@@ -5,8 +5,7 @@ import SearchSelect from "@/components/SearchSelect";
 import { send } from "@/lib/community-client";
 import { track } from "@/lib/track";
 
-const TYPES = ["Sponsorship / ads", "Affiliate partnership", "Merch or product placement", "Streaming / app promotion", "Other"];
-const BUDGETS = ["Under $500", "$500–2,000", "$2,000–10,000", "$10,000+", "Not sure yet"];
+import { PARTNER_BUDGETS as BUDGETS, PARTNER_TYPES as TYPES } from "@/lib/partner";
 
 /** Business enquiry form on /advertise. */
 export default function PartnerForm() {

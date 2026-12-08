@@ -5,6 +5,7 @@ import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
 import Faq, { type FaqItem } from "@/components/Faq";
 import JoinChannels from "@/components/JoinChannels";
+import MerchBlock from "@/components/MerchBlock";
 import AnswerLead from "@/components/AnswerLead";
 import MadeBy from "@/components/MadeBy";
 import { getAnimeBySlug, animeBySlugs, animePath, posterUrl } from "@/lib/kitsu";
@@ -126,6 +127,7 @@ export default async function HindiDubStatus({ st }: { st: HindiStatus }) {
       </section>
 
       <JoinChannels className="mt-8" source="hindi-status" />
+      <MerchBlock name={st.t} source="hindi-status" store="in" className="mt-5" />
 
       {now.length > 0 && (
         <section className="reveal mt-10" aria-labelledby="hindi-now-h">

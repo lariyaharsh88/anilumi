@@ -1,8 +1,9 @@
 import { guard, reply } from "@/lib/guard";
 import { normalizeEmail, cleanText } from "@/lib/community";
+import { PARTNER_BUDGETS, PARTNER_TYPES } from "@/lib/partner";
 
-const BUDGETS = ["", "Under $500", "$500–2,000", "$2,000–10,000", "$10,000+", "Not sure yet"];
-const TYPES = ["", "Sponsorship / ads", "Affiliate partnership", "Merch or product placement", "Streaming / app promotion", "Other"];
+const BUDGETS = ["", ...PARTNER_BUDGETS];
+const TYPES = ["", ...PARTNER_TYPES];
 
 /** Partner / advertising enquiry from /advertise. */
 export async function POST(req: Request) {

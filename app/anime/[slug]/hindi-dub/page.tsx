@@ -6,6 +6,7 @@ import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
 import Faq, { type FaqItem } from "@/components/Faq";
 import JoinChannels from "@/components/JoinChannels";
+import MerchBlock from "@/components/MerchBlock";
 import AnswerLead from "@/components/AnswerLead";
 import HindiDubStatus, { statusMetadata } from "@/components/HindiDubStatus";
 import { getAnimeBySlug, animeBySlugs, animePath, posterUrl, buildWatchOrder } from "@/lib/kitsu";
@@ -175,6 +176,7 @@ export default async function HindiDubPage({ params }: Props) {
         {d.note && <p className="mt-4 max-w-3xl text-sm text-ink/85">{d.note}</p>}
         <p className="mt-3 text-xs text-muted">Checked {checkedOn(d)} against the platforms&rsquo; own pages and Indian anime news. Catalogues change, so check the service before you subscribe. <Link href="/how-we-check" className="underline">How we check</Link></p>
         <JoinChannels source="hindi-dub-page" className="mt-5" />
+        <MerchBlock name={d.t} source="hindi-dub-page" store="in" className="mt-5" />
       </section>
 
       {cast.length > 0 && (

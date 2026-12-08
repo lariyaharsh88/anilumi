@@ -1,0 +1,18 @@
+{
+  "_comment": "Numbers on /advertise. Only verified figures: leave a field null until you have it (null fields are not shown). indiaDubShare: share of November 2026 page visits (GA4) that went to Hindi, Tamil and Telugu dub pages, from docs/index-keep-list-2026-12.tsv (5,520 of 9,275). Update monthly from GA4.",
+  "period": "November 2026",
+  "source": "Google Analytics 4",
+  "indiaDubShare": 60,
+  "monthlyPageviews": null,
+  "indiaShare": null,
+  "mobileShare": null,
+  "whatsappFollowers": null,
+  "telegramMembers": null,
+  "digestSubscribers": null,
+  "packages": [
+    { "name": "India dub hub sponsor", "price": "from ₹5,000 a month", "what": "One brand a month across the Hindi, Tamil and Telugu dub hubs and the dub schedule: a labelled banner and a short line in each page's intro." },
+    { "name": "New Hindi dub launch", "price": "from ₹3,000 a week", "what": "Your show or platform at the top of the dub schedule and the Hindi dub list for the week a new Hindi dub starts, plus one channel post." },
+    { "name": "WhatsApp + Telegram posts", "price": "from ₹2,000 for 4 posts", "what": "Four posts on the AniLumi: Anime in Hindi WhatsApp channel and the Telegram channel, each marked as a paid partnership." },
+    { "name": "Affiliate or commission only", "price": "commission", "what": "Merch, manga, courses and streaming offers that fit the pages, paid per sale or sign-up. Placement stays labelled." }
+  ]
+}

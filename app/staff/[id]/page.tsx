@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { getVoiceActor, vaIdFromParam, vaPath, staffPath } from "@/lib/anilist";
 import PersonProfile, { mainRoles } from "@/components/PersonProfile";
+import { robotsFor, searchShown } from "@/lib/indexing";
 
 export const revalidate = 604800;
 export async function generateStaticParams() { return []; }
@@ -25,6 +26,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${p.name}${p.native ? ` (${p.native})` : ""} – ${jobs[0] || "Anime Staff"}: Anime Credits & Works`,
     description: fitDescription(`${p.name}${jobs.length ? `, ${jobs.join(" and ").toLowerCase()},` : ""} worked on ${p.work.slice(0, 4).map((w) => w.media.title).join(", ")}. Every anime credit by year.`),
     alternates: { canonical: staffPath(p) },
+    // One page per AniList staff id, built only from AniList data: indexed only once search already shows it.
+    robots: robotsFor(searchShown(staffPath(p))),
     openGraph: { ...OG_BASE, ...(p.imageLarge ? { images: [{ url: p.imageLarge }] } : {}) },
   };
 }

@@ -5,12 +5,16 @@ import PageHero from "@/components/PageHero";
 import NewsList from "@/components/NewsList";
 import LeadForm from "@/components/LeadForm";
 import { dbEnabled } from "@/lib/db";
+import { robotsFor } from "@/lib/indexing";
 
 export const revalidate = 1800;
 export const metadata: Metadata = {
   title: fitTitle(["Anime News Today – Latest Announcements, Trailers & Casting"]),
   description: fitDescription("The latest anime news, updated hourly: new season announcements, trailers, casting and release dates, with links to each show's AniLumi page."),
   alternates: { canonical: "/news" },
+  // Headlines and summaries from Anime News Network and MyAnimeList, linked to the original: useful to visitors, but
+  // none of the text is ours, so it stays out of search (8 Dec audit).
+  robots: robotsFor(false),
 };
 
 export default async function NewsPage() {

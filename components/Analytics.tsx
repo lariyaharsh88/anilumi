@@ -5,6 +5,7 @@ import Link from "@/components/Link";
 import { isAutomated, mustAsk, OPEN_EVENT, readChoice, saveChoice, withdraw, type Choice } from "@/lib/consent";
 import { aiSource } from "@/lib/aireferral";
 import { track } from "@/lib/track";
+import { outboundService } from "@/lib/outbound";
 
 /**
  * Plausible (NEXT_PUBLIC_PLAUSIBLE_DOMAIN, cookieless, always on), GA4 (NEXT_PUBLIC_GA_ID) and Microsoft Clarity
@@ -35,6 +36,20 @@ export default function Analytics() {
   // and, once GA is allowed and loaded, a GA4 ai_referral event. Each waits up to ~10 s for its script.
   useEffect(() => sendAiReferral("plausible"), []);
   useEffect(() => (allowed ? sendAiReferral("ga") : undefined), [allowed]);
+
+  // Clicks that leave the site (streaming services, partners): a GA4 outbound_click event with the service and the page,
+  // so we can show a service how many readers we send it. Amazon links send their own affiliate_click.
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a) return;
+      const service = outboundService(a.href, location.hostname);
+      if (!service || service === "amazon") return;
+      track("outbound_click", { service, host: new URL(a.href).hostname, source: location.pathname });
+    };
+    document.addEventListener("click", onClick, { capture: true });
+    return () => document.removeEventListener("click", onClick, { capture: true });
+  }, []);
 
   // The digest bar waits while the banner is up, so the two never stack.
   useEffect(() => { (window as unknown as { __alConsentAsk?: boolean }).__alConsentAsk = ask; }, [ask]);

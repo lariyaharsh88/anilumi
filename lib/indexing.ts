@@ -150,7 +150,7 @@ export function watchOrderIndexed(slug: string, liveParts: number, liveCore?: nu
 const SIMILAR_SEARCHED = ["solo-leveling", "death-note", "kimetsu-no-yaiba", "black-clover-tv", "naruto", "naruto-shippuden", "attack-on-titan", "kimi-no-na-wa", "spy-x-family", "one-piece", "jujutsu-kaisen", "haikyuu", "tokyo-ghoul"];
 export const similarSlugs = () => [...new Set([...SIMILAR_SEARCHED, ...editorPickSlugs(), ...searchShownPaths("/similar/").map((p) => p.slice("/similar/".length))])];
 /** Also every hand-picked list (lib/similarpicks.ts): written reasons, not just shared tags. */
-export const similarIndexed = (slug: string) => !pruned(`/similar/${slug}`) && SIMILAR_SEARCHED.includes(slug) || Boolean(editorPicks(slug)) || searchShown(`/similar/${slug}`);
+export const similarIndexed = (slug: string) => !pruned(`/similar/${slug}`) && (SIMILAR_SEARCHED.includes(slug) || Boolean(editorPicks(slug)) || searchShown(`/similar/${slug}`));
 /** A per-anime Hindi dub page: the most-watched dubs (lib/hindidub.ts), plus any Google already shows. */
 export const hindiDubIndexed = (slug: string) => topHindiDub(slug) || searchShown(hindiDubPath(slug));
 
@@ -182,7 +182,7 @@ export const SEARCHED_CHARACTER_TABLES: Record<string, { name: string; searches:
 
 /** Character tables repeat what the character pages say: indexed where people search the show's characters or
  *  search already shows them. */
-export const characterTableIndexed = (slug: string) => !pruned(`/anime/${slug}/characters`) && slug in SEARCHED_CHARACTER_TABLES || searchShown(`/anime/${slug}/characters`);
+export const characterTableIndexed = (slug: string) => !pruned(`/anime/${slug}/characters`) && (slug in SEARCHED_CHARACTER_TABLES || searchShown(`/anime/${slug}/characters`));
 
 /** "Next season" pages: indexed only with an answer (a sequel announced, dated, airing or out, or official news);
  *  "not announced" pages were thin and Google left them unindexed (15 Nov audit). */

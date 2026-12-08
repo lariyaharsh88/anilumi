@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { amazonSearch, storeForZone } from "../lib/affiliate";
+import { amazonSearch, storeForZone, storeFor } from "../lib/affiliate";
 
 test("amazon: India's time zone gets amazon.in, everyone else amazon.com", () => {
   assert.equal(storeForZone("Asia/Kolkata"), "in");
@@ -27,4 +27,13 @@ test("amazon: figures search each store's toys department; posters search everyt
   assert.equal(new URL(amazonSearch("Saitama figure", "us", "toys")).searchParams.get("i"), "toys-and-games");
   assert.equal(new URL(amazonSearch("Saitama figure", "in", "toys")).searchParams.get("i"), "toys");
   assert.equal(new URL(amazonSearch("One Piece poster", "in", "all")).searchParams.has("i"), false);
+});
+
+test("storeFor: India by time zone or by an Indian browser language", () => {
+  assert.equal(storeFor("Asia/Kolkata"), "in");
+  assert.equal(storeFor("UTC", ["en-IN", "en"]), "in");
+  assert.equal(storeFor("Europe/London", ["hi"]), "in");
+  assert.equal(storeFor("America/New_York", ["ta-IN"]), "in");
+  assert.equal(storeFor("America/New_York", ["en-US", "en"]), "us");
+  assert.equal(storeFor(undefined, ["his"]), "us");
 });
