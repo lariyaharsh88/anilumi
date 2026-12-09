@@ -1,0 +1,19 @@
+{
+  "checked": "2026-12-09",
+  "words": 6,
+  "sources": [
+    "Kitsu",
+    "AniList"
+  ],
+  "namesIgnored": true,
+  "summaries": {
+    "compared": 2527,
+    "withSource": 2526,
+    "flagged": []
+  },
+  "characters": {
+    "compared": 388,
+    "withSource": 387,
+    "flagged": []
+  }
+}

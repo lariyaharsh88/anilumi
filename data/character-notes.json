@@ -819,7 +819,7 @@
         "https://myanimelist.net/character/149205"
       ],
       "notes": "Episode 1 of The Final Season is episode 60 overall. Chapter 91 (\"The Other Side of the Ocean\") rests on the Attack on Titan Wiki only.",
-      "abilities": "A fiercely determined Warrior candidate in Marley's army, and the leading candidate to inherit the Armored Titan; she is athletic, quick-thinking and fearless.",
+      "abilities": "A fiercely determined Warrior candidate in Marley's army, and the front-runner to take over the Armored Titan; she is athletic, quick-thinking and fearless.",
       "fate": {
         "status": "alive",
         "detail": "Gabi survives the war and is among the survivors in the final chapter (139) and the anime's Final Chapters Special 2.",
@@ -2172,7 +2172,7 @@
       "abilities": "A gentle former nun whose Sacred Gear, Twilight Healing, can heal any wound, including those of devils.",
       "fate": {
         "status": "revived",
-        "detail": "Asia dies when Raynare rips out her Sacred Gear (light novel volume 1, adapted in the first anime season), and Rias revives her as a Devil and her Bishop; she is alive afterwards.",
+        "detail": "Asia dies when Raynare rips out her Sacred Gear (light novel volume 1, adapted in the first anime season), and Rias brings her back to life as a Devil, making her a Bishop in her peerage; she is alive afterwards.",
         "basis": "anime so far"
       },
       "about": "Asia Argento is a gentle young nun who arrives in Kuoh Town lost and searching for the local church. Issei Hyoudou, newly reborn as a devil, helps her find her way, and she shows him her Sacred Gear, Twilight Healing, by mending a child's scraped knee with soft green light. Asia grew up as an orphan and was revered by the Church for her gift, until she was cast out for healing a wounded devil. Naive about everyday life but sincere to the core, she longs most of all to have a real friend. Her innocent warmth and steady faith stand out sharply against the show's cast of devils."
@@ -2276,7 +2276,7 @@
         "https://myanimelist.net/character/46488"
       ],
       "notes": "Episode 2 (a brief appearance) rests on the Attack on Titan Wiki episode page; Wikipedia episode summaries first name him in episode 3. Manga chapter left blank because the listed debut chapter would spoil a plot reveal. Relatives left out to avoid spoilers.",
-      "abilities": "A quiet, highly ranked cadet of the 104th Training Corps with strong all-round skills, though he lacks initiative and tends to follow Reiner.",
+      "abilities": "A quiet trainee who graduated near the top of the 104th Training Corps with strong all-round skills, though he lacks initiative and tends to follow Reiner.",
       "fate": {
         "status": "dies",
         "detail": "Armin, turned into a mindless Titan, eats him to inherit the Colossal Titan during the Battle of Shiganshina (manga chapter 84; anime season 3 episode 18, 'Midnight Sun').",
@@ -4092,7 +4092,7 @@
     },
     "minori-kushieda": {
       "name": "Minori Kushieda",
-      "role": "Taiga Aisaka's best friend and Ryuuji Takasu's crush; captain of the girls' softball club",
+      "role": "Taiga Aisaka's best friend and Ryuuji Takasu's crush; leads the girls' softball team",
       "debut": {
         "anime": "Toradora!",
         "episode": 1,
@@ -4875,7 +4875,7 @@
     },
     "shizuka-marikawa": {
       "name": "Shizuka Marikawa",
-      "role": "School nurse at Fujimi High School who escapes with the student survivors",
+      "role": "Fujimi High School's nurse, who flees with the surviving students",
       "debut": {
         "anime": "Highschool of the Dead",
         "episode": 1,
@@ -5260,7 +5260,7 @@
     },
     "tamaki-suoh": {
       "name": "Tamaki Suou",
-      "role": "Co-founder and president of the Ouran Academy Host Club",
+      "role": "Co-founder of the Ouran Academy Host Club and its president, its self-styled 'King'",
       "debut": {
         "anime": "Ouran High School Host Club",
         "episode": 1,
@@ -5330,7 +5330,7 @@
         "https://myanimelist.net/character/122103"
       ],
       "notes": "Episode 8 and chapter 11 rest on the My Hero Academia Wiki; the Wikipedia summary of episode 8 mentions unnamed villains, and Wikipedia cites chapter 13 for him leading the attack on the U.S.J. Relatives left out to avoid spoilers.",
-      "abilities": "Leader of the League of Villains, whose Quirk, Decay, disintegrates anything he touches with all five fingers.",
+      "abilities": "Leader of the League of Villains, whose Quirk, Decay, crumbles anything to dust once all five of his fingers are on it.",
       "fate": {
         "status": "dies",
         "detail": "In the final battle Deku destroys All For One within him and his body disintegrates into ash (manga, 2024; anime final season, 2025).",
@@ -5569,7 +5569,7 @@
     },
     "yui-hirasawa": {
       "name": "Yui Hirasawa",
-      "role": "Lead guitarist and vocalist of the Sakuragaoka High School Light Music Club",
+      "role": "Plays lead guitar and sings in the Sakuragaoka High School Light Music Club",
       "debut": {
         "anime": "K-On!",
         "episode": 1,
@@ -5649,7 +5649,7 @@
         "detail": "Yuno is alive in the anime and in the ongoing manga (as of November 2026).",
         "basis": "anime so far"
       },
-      "about": "Yuno was abandoned as a baby at the church in Hage, a poor village on the edge of the Clover Kingdom, together with Asta. The two grew up like brothers and became rivals, each vowing to become the Wizard King, the kingdom's greatest mage. Where Asta has no magic at all, Yuno is a prodigy with Wind Magic: calm, quiet and seemingly aloof, though he cares deeply about his home village and about Asta. At fifteen he receives a rare four-leaf clover grimoire, an event of legendary significance, and soon draws the attention of the wind spirit Sylph. He then earns a place in the Golden Dawn, the kingdom's most elite squad of Magic Knights.",
+      "about": "Yuno was abandoned as a baby at the church in Hage, a poor village on the edge of the Clover Kingdom, together with Asta. The two grew up like brothers and became rivals, each set on one day being named Wizard King, the kingdom's greatest mage. Where Asta has no magic at all, Yuno is a prodigy with Wind Magic: calm, quiet and seemingly aloof, though he cares deeply about his home village and about Asta. At fifteen he receives a rare four-leaf clover grimoire, an event of legendary significance, and soon draws the attention of the wind spirit Sylph. He then earns a place in the Golden Dawn, the kingdom's most elite squad of Magic Knights.",
       "hindiVoice": {
         "name": "Rushikesh Phunse",
         "dub": "Netflix Hindi",
@@ -5777,7 +5777,7 @@
     },
     "luffy-monkey-d": {
       "name": "Monkey D. Luffy",
-      "role": "Protagonist; captain of the Straw Hat Pirates who wants to become King of the Pirates",
+      "role": "Protagonist; leads the Straw Hat Pirates and dreams of becoming King of the Pirates",
       "debut": {
         "anime": "One Piece",
         "episode": 1,
@@ -10220,7 +10220,7 @@
         "detail": "Rengoku is mortally wounded by the Upper Rank demon Akaza after the battle on the Mugen Train and dies at dawn after leaving messages for Tanjiro (manga chapter 66, 2017; the 2020 film Mugen Train and Mugen Train Arc episode 7, \"Set Your Heart Ablaze\").",
         "basis": "series ending"
       },
-      "about": "Kyojuro Rengoku is the Flame Hashira, one of the elite swordsmen who lead the Demon Slayer Corps, who succeeded his father Shinjuro in the role. Loud, upbeat and unshakably confident, he speaks in booming declarations and can seem thoroughly eccentric. Beneath the eccentric manner he is honourable and deeply principled: his mother taught him that those born strong have a duty to protect the weak, and he lives by that rule. Sent to investigate a train on which passengers keep disappearing, he is joined by Tanjiro Kamado and his friends, and he quickly becomes a mentor to them."
+      "about": "Kyojuro Rengoku is the Flame Hashira, one of the elite swordsmen who lead the Demon Slayer Corps, who succeeded his father Shinjuro in the role. Loud, upbeat and unshakably confident, he speaks in booming declarations and can seem thoroughly eccentric. Beneath the eccentric manner he is honourable and deeply principled: his mother taught him that strength you are born with exists to shield the weak, and he lives by that rule. Sent to investigate a train on which passengers keep disappearing, he is joined by Tanjiro Kamado and his friends, and he quickly becomes a mentor to them."
     },
     "hinata-hyuuga": {
       "name": "Hinata Hyuga",
@@ -10382,11 +10382,11 @@
         "detail": "Kirishima survives the final war and is alive at the series' end (manga, 2024; anime final season, 2025).",
         "basis": "series ending"
       },
-      "about": "Eijiro Kirishima is a student in Class 1-A at U.A. High School, a training academy for professional heroes, and later takes the hero name Red Riot. He is loud, friendly and obsessed with being 'manly', which to him means standing your ground, protecting others and never abandoning a friend. His Quirk, Hardening, turns his body as tough as stone, making him a natural shield in a fight. Easygoing and loyal, he gets along with almost everyone, including his notoriously abrasive classmate Katsuki Bakugo. He is also hard on himself, haunted by a moment in middle school when fear stopped him from helping someone."
+      "about": "Eijiro Kirishima is in Class 1-A at U.A. High School, which trains future professional heroes, and later takes the hero name Red Riot. He is loud, friendly and obsessed with being 'manly', which to him means standing your ground, protecting others and never abandoning a friend. His Quirk, Hardening, turns his body as tough as stone, making him a natural shield in a fight. Easygoing and loyal, he gets along with almost everyone, including his notoriously abrasive classmate Katsuki Bakugo. He is also hard on himself, haunted by a moment in middle school when fear stopped him from helping someone."
     },
     "shanks": {
       "name": "Shanks",
-      "role": "Captain of the Red Hair Pirates and one of the Four Emperors; Luffy's childhood hero",
+      "role": "Leads the Red Hair Pirates and counts among the Four Emperors; Luffy's childhood hero",
       "debut": {
         "anime": "One Piece",
         "episode": 4,
@@ -12834,7 +12834,7 @@
         "https://anilist.co/character/145344"
       ],
       "notes": "Debut left null on purpose. Wikipedia's episode list first names him in season 1 episode 17 'No Way', where he approaches Takemichi; a fan site copying the series wiki gives an earlier anime cameo in episode 5 and a manga debut at chapter 41. I could not confirm either with two sources. Arc names follow common arc guides (the series wiki page itself could not be fetched); the anime calls the Three Titans arc 'War of the Three Titans' and some guides call it 'Three Deities'. No official Hindi dub credit found.",
-      "about": "Chifuyu Matsuno is the vice-captain of the Tokyo Manji Gang's First Division, serving under its captain, Keisuke Baji, whom he admires above everyone. With his blond undercut and quick temper he looks like a typical delinquent, but he is fiercely loyal and more thoughtful than he first lets on. When Baji suddenly appears to turn against Toman and join the rival gang Valhalla, Chifuyu refuses to believe his captain has truly betrayed them. He seeks out Takemichi, the time-travelling hero, and asks him to help bring Baji back. Their partnership quickly becomes one of the strongest friendships in the series, with Chifuyu acting as Takemichi's partner, sounding board and backup in his efforts to change the future.",
+      "about": "Chifuyu Matsuno is second-in-command of the Tokyo Manji Gang's First Division, serving under its captain, Keisuke Baji, whom he admires above everyone. With his blond undercut and quick temper he looks like a typical delinquent, but he is fiercely loyal and more thoughtful than he first lets on. When Baji suddenly appears to turn against Toman and join the rival gang Valhalla, Chifuyu refuses to believe his captain has truly betrayed them. He seeks out Takemichi, the time-travelling hero, and asks him to help bring Baji back. Their partnership quickly becomes one of the strongest friendships in the series, with Chifuyu acting as Takemichi's partner, sounding board and backup in his efforts to change the future.",
       "abilities": "A capable street fighter, but his real strength is his loyalty and level head, which make him Takemichi's most dependable partner.",
       "fate": {
         "status": "alive",
@@ -13387,8 +13387,8 @@
         "https://www.itechpost.com/articles/93059/20170323/one-piece-chapter-860-spoilers-commander-katakuri-finally-introduced-wedding-starts-with-arrival-of-badass-guests.htm",
         "https://anilist.co/character/124077"
       ],
-      "notes": "Anime debut is a brief appearance at the end of episode 825 (anime-original placement, earlier than the manga); his manga debut is chapter 860 '10:00 Start' (volume 86), though he is mentioned by name from chapter 843. His many siblings (including triplet brothers Daifuku and Oven and sister Brûlée) are left out because I could only single-source them in this pass. No Hindi dub of the Whole Cake Island arc found.",
-      "about": "Charlotte Katakuri is the second son of the pirate empress Big Mom and one of the Three Sweet Commanders who guard her island nation, Totto Land. Towering, calm and nearly silent, he is treated almost like a legend by his huge family, who believe he has never once been knocked down. His face is always hidden behind a thick scarf. Katakuri is cool-headed, disciplined and fiercely protective of his siblings, and he takes his duty to his mother deadly seriously. When Luffy and the Straw Hats infiltrate Big Mom's lavish wedding tea party to rescue Sanji, Katakuri emerges as the most dangerous obstacle in their way, an opponent who seems to be one step ahead of everything they try.",
+      "notes": "Anime debut is a brief appearance at the end of episode 825 (anime-original placement, earlier than the manga); his manga debut is chapter 860 '10:00 Start' (volume 86), though he is mentioned by name from chapter 843. His many siblings (including triplet brothers Daifuku and Oven and sister Brûlée) are left out because I could only single-source them in this pass. We found no Hindi dub covering the Whole Cake Island arc.",
+      "about": "Charlotte Katakuri, Big Mom's second son, is among the Three Sweet Commanders, the elite guards of her island nation, Totto Land. Towering, calm and nearly silent, he is treated almost like a legend by his huge family, who believe he has never once been knocked down. His face is always hidden behind a thick scarf. Katakuri is cool-headed, disciplined and fiercely protective of his siblings, and he takes his duty to his mother deadly seriously. When Luffy and the Straw Hats infiltrate Big Mom's lavish wedding tea party to rescue Sanji, Katakuri emerges as the most dangerous obstacle in their way, an opponent who seems to be one step ahead of everything they try.",
       "abilities": "Eats the Mochi-Mochi Fruit, letting him create, control and turn into sticky mochi, and his Observation Haki is so advanced he can glimpse a few seconds into the future.",
       "fate": {
         "status": "alive",
@@ -14395,7 +14395,7 @@
         "https://myanimelist.net/character/16342"
       ],
       "notes": "Manga debut is chapter 516 ('Pirate Empress Boa Hancock', volume 53), confirmed by Wikipedia's chapter list and fan chapter guides. Anime debut: the One Piece Wiki episode page (seen via search excerpt) and fan episode guides say she first appears at the end of episode 409; Wikipedia's summary of 409 refers only to 'the Snake Princess' and first names her in episode 410 ('Everyone Falls in Love! Pirate Empress Hancock'), hence medium confidence. Episode title is Wikipedia's (Funimation) title. One Piece has Hindi dubs (Cartoon Network India's Wano and East Blue dubs, Crunchyroll's Egghead regional dubs), but no official or first-hand Hindi credit for Hancock was found, so hindiVoice is null.",
-      "about": "Boa Hancock is the Pirate Empress of Amazon Lily, a hidden island in the Calm Belt where only women live, and the captain of the Kuja Pirates. She is also one of the Seven Warlords of the Sea, pirates allowed to sail freely as long as they cooperate with the World Government. Hancock is famed as the most beautiful woman in the world, and she knows it: she is vain, haughty and quick to punish anyone who displeases her, yet her people adore her. Luffy lands on her island by accident after his crew is scattered, which is very bad news for him, since men are forbidden there. Hancock and her two sisters also guard a painful secret, and Luffy stumbles right into it.",
+      "about": "Boa Hancock is the Pirate Empress of Amazon Lily, a hidden island in the Calm Belt where only women live, and leads the Kuja Pirates. She also holds a seat among the Seven Warlords of the Sea, pirates allowed to sail freely as long as they cooperate with the World Government. Hancock is famed as the most beautiful woman in the world, and she knows it: she is vain, haughty and quick to punish anyone who displeases her, yet her people adore her. Luffy lands on her island by accident after his crew is scattered, which is very bad news for him, since men are forbidden there. Hancock and her two sisters also guard a painful secret, and Luffy stumbles right into it.",
       "abilities": "She ate the Love-Love Fruit, which turns anyone who feels attraction toward her into stone, and she is also a formidable fighter known for devastating kicks.",
       "fate": {
         "status": "alive",
@@ -14791,18 +14791,18 @@
         "https://myanimelist.net/character/53901"
       ],
       "notes": "Numbering is Naruto Shippuden's own (episode 130 of Shippuden). TV Tropes and Sportskeeda give chapter 370 ('Unease') and Shippuden episode 130; Wikipedia says only that he first appears in Part II, and its episode 130 summary has Jiraiya reveal that the Nine-Tails attack was the work of Madara Uchiha. This first 'appearance' is a reference in Jiraiya's deductions rather than a scene with the real Madara; his resurrected body first fights on screen around episode 322, hence medium confidence. Volume 41 (chapters 370-379) is derived from Wikipedia's per-volume chapter counts. Shippuden arc names follow the site's existing style. Beware the masked Tobi, who uses Madara's name for much of Part II; this entry is about the real Madara. Sony YAY! has aired Naruto Shippuden in Hindi since March 2024, but no official or first-hand Hindi credit for Madara was found (only fan cast pages), so hindiVoice is null. Fate: death scene with Hashirama is chapter 691 ('Congratulations', volume 72) per fan chapter guide and Wikipedia's character article. Debut episode left blank: Shippuden 130 only names him (Jiraiya works out who was behind the Nine-Tails attack); the real Madara first appears in battle around episode 322.",
-      "about": "Madara Uchiha is a legendary shinobi from the age before the Hidden Leaf Village existed, a leader of the proud Uchiha clan who founded the village together with his great rival Hashirama Senju, the First Hokage, before turning against it. Stories describe him as one of the most powerful ninja who ever lived, a master of the Sharingan who could bend even the Nine-Tailed Fox to his will. As far as the world knows, he died long ago after a titanic battle with Hashirama at the place now called the Valley of the End. Yet in the present day his name keeps resurfacing, linked to the Nine-Tails' attack on the village and to the Akatsuki, and whether Madara is truly gone becomes one of the story's great mysteries.",
+      "about": "Madara Uchiha is a legendary shinobi from the age before the Hidden Leaf Village existed, a leader of the proud Uchiha clan who founded the village together with his great rival Hashirama Senju, the First Hokage, before turning against it. Stories describe him as one of the most powerful ninja who ever lived, a master of the Sharingan who could bend even the Nine-Tailed Fox to his will. As far as the world knows, he died long ago after a titanic battle with Hashirama at the spot that became known as the Valley of the End. Yet in the present day his name keeps resurfacing, linked to the Nine-Tails' attack on the village and to the Akatsuki, and whether Madara is truly gone becomes one of the story's great mysteries.",
       "abilities": "He wields the Mangekyo Sharingan of the Uchiha clan, which let him control the Nine-Tailed Fox, and he was considered the only shinobi who could match the First Hokage.",
       "fate": {
         "status": "dies",
-        "detail": "Madara secretly survived his battle with Hashirama, died of old age before the main story after setting a long plan in motion, and is brought back as a reanimated corpse by Kabuto during the Fourth Shinobi World War. He is then fully restored to life and becomes the Ten-Tails' jinchuriki, but Black Zetsu betrays him and uses his body to revive Kaguya Otsutsuki. After Naruto and Sasuke seal Kaguya, Madara, drained of the tailed beasts, dies on the battlefield, making peace with Hashirama in his last moments (manga chapter 691).",
+        "detail": "Madara secretly survived his battle with Hashirama, died of old age before the main story after setting a long plan in motion, and is brought back as a reanimated corpse by Kabuto in the Fourth Shinobi World War. He is then fully restored to life and becomes the Ten-Tails' jinchuriki, but Black Zetsu betrays him and uses his body to revive Kaguya Otsutsuki. After Naruto and Sasuke seal Kaguya, Madara, drained of the tailed beasts, dies on the battlefield, making peace with Hashirama in his last moments (manga chapter 691).",
         "basis": "manga and anime"
       },
       "hindiVoice": null
     },
     "cha-hae-in": {
       "name": "Cha Hae-In",
-      "role": "An S-Rank Hunter and vice-guild master of the Hunters Guild, one of the strongest Hunters in Korea",
+      "role": "An S-Rank Hunter and second-in-command of the Hunters Guild, one of the strongest Hunters in Korea",
       "debut": {
         "anime": "Solo Leveling",
         "episode": 1,
@@ -14835,7 +14835,7 @@
         "https://www.sportskeeda.com/anime/who-female-lead-solo-leveling-cha-hae-in-s-character-explained"
       ],
       "notes": "Anime debut is episode 1 ('I'm Used to It'): an anime-original scene where she stops two purse snatchers and slips away from the crowd. The Solo Leveling wiki lists her debut there (character infobox and Episode 1 appearances), and Sportskeeda places the scene in episode 1. Wikipedia's short summary of episode 1 does not mention her. The anime also adds short cameos in episodes 6, 8, 9, 11-13, 15 and 16 before she meets Jin-Woo in the Hunters Guild Gate Arc (season 2). Debut chapter 81 is the web novel, per the wiki (webtoon chapter 65); no volume found, so null. Arcs follow the wiki's history headings, without the Epilogue and Ragnarok; the anime cameos in earlier arcs are not listed because the wiki's history starts at the Hunters Guild Gate Arc. Relatives left empty: her husband and son (wiki infobox) are ending spoilers. Affiliations limited to the Hunters Guild; her later change of guild is left out as a spoiler. 'Vice-guild master' and S-Rank are given on the wiki and AniList and are part of how she is introduced. Episode titles checked against Wikipedia and ANN. Voices: Reina Ueda (Japanese), Michelle Rojas (English), per ANN.",
-      "about": "Cha Hae-In is one of the few S-Rank Hunters in South Korea and the vice-guild master of the Hunters Guild, one of the country's top guilds. She fights with a sword, and moves so lightly and quickly in battle that her guildmates gave her a dancing nickname, which she finds embarrassing. Unlike many high-ranked Hunters, she treats lower-ranked Hunters and support crews with courtesy, and she checks dungeons carefully to keep the workers inside safe. Off the battlefield she is reserved, a little awkward, and uncomfortable when people recognise her in public. She also has an unusually sharp sense that lets her pick up the mana of other Hunters as a smell, and most of them, to her, smell awful.",
+      "about": "Cha Hae-In is one of the few S-Rank Hunters in South Korea and second-in-command of the Hunters Guild, one of the country's top guilds. She fights with a sword, and moves so lightly and quickly in battle that her guildmates gave her a dancing nickname, which she finds embarrassing. Unlike many high-ranked Hunters, she treats lower-ranked Hunters and support crews with courtesy, and she checks dungeons carefully to keep the workers inside safe. Off the battlefield she is reserved, a little awkward, and uncomfortable when people recognise her in public. She also has an unusually sharp sense that lets her pick up the mana of other Hunters as a smell, and most of them, to her, smell awful.",
       "abilities": "An S-Rank swordswoman with great speed and agility and a graceful, dance-like fighting style. She also has a rare ability to sense other Hunters' mana as a smell."
     },
     "igris": {
@@ -14995,7 +14995,7 @@
         "https://www.sportskeeda.com/anime/blue-lock-chapter-298-nagi-fails-score-manshine-city-final-rankings-revealed"
       ],
       "notes": "Debut: the Blue Lock wiki's episode 11 page describes his first scene (at the start of the Second Selection he shows off a two-ball trick and goes through the door first, and the others realise he is Sae Itoshi's brother); Wikipedia's episode 11 summary does not name him but its episode 12 summary does, and the wiki's chapter 40 page maps his manga debut to episode 11. Arc names follow the Blue Lock wiki; he first appears at the start of the Second Selection. His First Selection team is not given reliably (the wiki infobox lists an unlinked 'Team V', which clashes with Nagi and Reo's Team V), so affiliations is just Blue Lock; later teams (Top 6, Blue Lock Eleven, Paris X Gen, Japan U-20) left out as spoilers, and his school is unnamed. Sae Itoshi is listed as a relative because the link is revealed in his debut episode and is confirmed by Wikipedia and AniList; the details of their falling-out are later spoilers and left out. Parents are unnamed. Fate: the chapter 298 rankings show Rin and Isagi level on 240M, with Rin listed first. Only fan-site Hindi credits found, so hindiVoice is null.",
-      "about": "Rin Itoshi is the number-one ranked striker in Blue Lock, first seen when the program's survivors gather for the Second Selection. He is the younger brother of Sae Itoshi, a Japanese prodigy already famous in European football, and that name follows Rin wherever he goes. Quiet, cold and fiercely serious, he has little time for small talk and none for players he thinks are wasting his time. His one goal is to become the best striker in the world, and on the pitch he backs up his ranking with a level of precision that leaves even Blue Lock's best feeling out of their depth.",
+      "about": "Rin Itoshi is the number-one ranked striker in Blue Lock, first seen when the program's survivors gather for the Second Selection. Sae Itoshi is his older brother, a Japanese prodigy already famous in European football, and that name follows Rin wherever he goes. Quiet, cold and fiercely serious, he has little time for small talk and none for players he thinks are wasting his time. His one goal is to become the best striker in the world, and on the pitch he backs up his ranking with a level of precision that leaves even Blue Lock's best feeling out of their depth.",
       "abilities": "An all-round striker with pinpoint kicking accuracy, including bending, curling shots from almost anywhere, plus sharp spatial awareness and positioning that let him read both teammates and opponents.",
       "fate": {
         "status": "alive",
@@ -15217,7 +15217,7 @@
         "https://anilist.co/character/150424"
       ],
       "notes": "Debut per the wiki (Chapter 8, Episode 6), matched by Wikipedia's episode 6 summary and its volume list (Mission 8 is in volume 2). Arc names follow the wiki's synopsis headings. I could only read them through search excerpts because fandom pages were blocked to the fetcher, so later arcs he may appear in could be missing. Relatives: his father Donovan and older brother Demetrius (an Imperial Scholar, mentioned from episode 1) are kept. His mother is left out because she is introduced much later. His growing crush on Anya is only hinted at in the about text, as the anime shows from episode 7. His followers Emile and Ewen are friends, not relatives. Hindi voice from Crunchyroll's official Hindi dub announcement (season 1, Nov 2023), published as a press release on Anime News Network. AniList page 150424 could not be fetched (HTTP 403) and is not cited. AniList id 150424 confirmed via the AniList API on 25 Nov 2026.",
-      "about": "Damian Desmond is the second son of Donovan Desmond, the reclusive politician Loid is trying to get close to, and a first-year student in Eden Academy's Cecile Hall. Proud, bossy and always flanked by his friends Emile and Ewen, he gets off to a terrible start with Anya, who ends up punching him on their first day. That is a big problem for Loid, because the back-up plan for his mission depends on Anya becoming Damian's friend. Under the attitude, Damian is a hard-working boy who badly wants a word of praise from his distant father, and Anya flusters him more than he would ever admit. Their prickly, often funny rivalry drives much of the school story.",
+      "about": "Damian Desmond is the younger of Donovan Desmond's two sons; his father is the reclusive politician Loid is trying to get close to. Damian is a first-year student in Eden Academy's Cecile Hall. Proud, bossy and always flanked by his friends Emile and Ewen, he gets off to a terrible start with Anya, who ends up punching him on their first day. That is a big problem for Loid, because the back-up plan for his mission depends on Anya becoming Damian's friend. Under the attitude, Damian is a hard-working boy who badly wants a word of praise from his distant father, and Anya flusters him more than he would ever admit. Their prickly, often funny rivalry drives much of the school story.",
       "abilities": "No special powers: a hard-working, competitive student who does especially well in history, driven by the hope of impressing his father.",
       "fate": {
         "status": "alive",
@@ -15305,7 +15305,7 @@
     },
     "frieren-himmel": {
       "name": "Himmel",
-      "role": "The hero who led the party that defeated the Demon King, and whose passing sets Frieren on her new journey",
+      "role": "The hero whose party brought down the Demon King, and whose passing sets Frieren on her new journey",
       "debut": {
         "anime": "Frieren: Beyond Journey's End",
         "episode": 1,
@@ -15592,7 +15592,7 @@
         "basis": "manga ending"
       },
       "hindiVoice": null,
-      "about": "The Angel Devil is a devil who works as a devil hunter for Public Safety in Tokyo Special Division 4, rare among devils for having no hostility toward humans. He looks like a beautiful, androgynous youth with shoulder-length red hair, a halo and a pair of white wings, and wears the standard Public Safety suit. Anyone who touches his bare skin has their lifespan drained away, so he keeps his distance from people and keeps mostly to himself. Listless and unenthusiastic about the job, he is paired with Aki Hayakawa, and their slowly growing partnership is one of the quieter threads of the Reze arc."
+      "about": "The Angel Devil hunts devils for Public Safety in Tokyo Special Division 4, rare among devils for having no hostility toward humans. He looks like a beautiful, androgynous youth with shoulder-length red hair, a halo and a pair of white wings, and wears the standard Public Safety suit. Anyone who touches his bare skin has their lifespan drained away, so he keeps his distance from people and keeps mostly to himself. Listless and unenthusiastic about the job, he is paired with Aki Hayakawa, and their slowly growing partnership is one of the quieter threads of the Reze arc."
     },
     "chainsaw-man-beam": {
       "name": "Beam",
@@ -15677,7 +15677,7 @@
         "https://anilist.co/character/2473"
       ],
       "notes": "AniList id 2473 confirmed via the AniList API (listed as Satoshi, alternative name Ash Ketchum). Ash is an anime original (loosely based on the games' player character Red), so source is null. Episode title as on Apple TV and the Wikipedia Indigo League list; Bulbapedia writes it \"Pokémon - I Choose You!\". He is the lead of all nine series up to Journeys; the 2023 farewell episodes (Japanese 'Aim to Be a Pokémon Master', English 'Pokémon: To Be a Pokémon Master') are counted under Journeys, as Bulbapedia numbers them JN137-JN147. His unnamed father is only mentioned, so left out. League results are kept to fate. Hindi voice left null: Bulbapedia credits Prasad Barve (Cartoon Network dub) and Nachiket Dighe (Hungama dub), but I found no official or first-hand source. Bulbapedia read through a 2025 Wayback Machine snapshot (the live site blocks fetches).",
-      "about": "Ash Ketchum is a ten-year-old boy from Pallet Town in the Kanto region whose one dream is to become a Pokémon Master. He oversleeps on the day new Trainers collect their first Pokémon from Professor Oak, and is left with a stubborn Pikachu that refuses to get into its Poké Ball. When Ash puts himself in danger to protect Pikachu from a flock of angry Spearow, the two form a bond that carries the whole series. Hot-headed and reckless at first, Ash is also kind-hearted, fair and fiercely loyal, and he will go out of his way to help any Pokémon in trouble. Over the years he travels region after region with a changing group of friends, collecting Gym Badges and entering Pokémon League tournaments.",
+      "about": "Ash Ketchum is a ten-year-old boy from Pallet Town in the Kanto region who dreams of one day being the world's greatest Pokémon Master. He oversleeps on the day new Trainers collect their first Pokémon from Professor Oak, and is left with a stubborn Pikachu that refuses to get into its Poké Ball. When Ash puts himself in danger to protect Pikachu from a flock of angry Spearow, the two form a bond that carries the whole series. Hot-headed and reckless at first, Ash is also kind-hearted, fair and fiercely loyal, and he will go out of his way to help any Pokémon in trouble. Over the years he travels region after region with a changing group of friends, collecting Gym Badges and entering Pokémon League tournaments.",
       "abilities": "A Pokémon Trainer known for close bonds with his Pokémon and improvised, unconventional battle tactics; he is also unusually tough, with plenty of stamina, quick reflexes and a never-give-up attitude.",
       "fate": {
         "status": "alive",

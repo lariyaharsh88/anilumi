@@ -1,4 +1,5 @@
 import { fitDescription } from "@/lib/titles";
+import overlap from "@/data/overlap-check.json";
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import PageHero from "@/components/PageHero";
@@ -21,6 +22,20 @@ export const metadata: Metadata = {
 const fmt = (d: string | null) => (d ? new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "");
 
 /** Methodology: the "How" behind every guide (Google's who / how / why), with live counts from the guide data. */
+/**
+ * What the copy check (scripts/check-copy-overlap.mts, data/overlap-check.json) found: our summaries and character
+ * notes against Kitsu's and AniList's own text, runs of six or more words, names and titles aside.
+ */
+const copy = (() => {
+  const o = overlap as { checked: string; summaries: { compared: number; flagged: { slug: string }[] }; characters: { flagged: { slug: string }[] } };
+  const when = new Date(`${o.checked}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  const s = new Set(o.summaries.flagged.map((f) => f.slug)).size, c = new Set(o.characters.flagged.map((f) => f.slug)).size;
+  return {
+    line: `On ${when} a script compared the summaries with Kitsu's and AniList's synopses (AniList's mostly carry MyAnimeList's own text): ${s ? `${s} still share${s === 1 ? "s" : ""} a run of six or more words, not counting names and titles, and ${s === 1 ? "is" : "are"} being reworded` : "none shares a run of six or more words, not counting names and titles"}. Wikipedia and Anime News Network are not compared by script.`,
+    chars: c ? ` (${when}: ${c} still being reworded)` : ` (${when}: no run of six words in common, names aside; Wikipedia and the fan wikis are not compared by script)`,
+  };
+})();
+
 export default function HowWeCheck() {
   const guides = checkedGuides();
   const d = draftCounts();
@@ -51,8 +66,8 @@ export default function HowWeCheck() {
           {d.volumes > 0 && <li>Which printed volume to buy to read on after <strong>{d.volumes}</strong> of those seasons, from Wikipedia&apos;s chapter-by-volume lists cross-checked against the series wikis{d.volumesChecked ? ` on ${fmt(d.volumesChecked)}` : ""}.</li>}
           {d.dubs > 0 && <li><strong>{d.dubs}</strong> entries in the <Link href="/hindi-dub">Hindi dub list</Link>, from Crunchyroll&apos;s audio listings, Netflix India and Indian news reports, each with a confidence level{d.dubsChecked ? ` (checked ${fmt(d.dubsChecked)})` : ""}.</li>}
           <li>Filler lists for most shows come from the filler flags on MyAnimeList&apos;s episode lists; hand-made lists are cross-checked against AnimeFillerList.</li>
-          <li>Spoiler-free summaries for <strong>{summaryCount.toLocaleString("en-US")}</strong> anime, each fact confirmed in two of MyAnimeList, AniList, Wikipedia and Anime News Network, and checked by script so no run of six words matches those sites&apos; own synopses.</li>
-          <li>Character pages for <strong>{noted.length}</strong> characters: who they are, first appearance, arcs, abilities and whether they survive{deep ? <>, plus qualities, relationships, best fights, key episodes, backstory and journey for the <strong>{deep}</strong> most-searched</> : null}. Every fact is confirmed in two sources (Wikipedia, the series wiki, AniList or MyAnimeList), the wording is checked against those sources the same way, and anything past a character&apos;s first season sits behind a spoiler toggle. Each page lists its sources at the end.</li>
+          <li>Spoiler-free summaries for <strong>{summaryCount.toLocaleString("en-US")}</strong> anime, each fact confirmed in two of MyAnimeList, AniList, Wikipedia and Anime News Network and written in our own words. {copy.line}</li>
+          <li>Character pages for <strong>{noted.length}</strong> characters: who they are, first appearance, arcs, abilities and whether they survive{deep ? <>, plus qualities, relationships, best fights, key episodes, backstory and journey for the <strong>{deep}</strong> most-searched</> : null}. Every fact is confirmed in two sources (Wikipedia, the series wiki, AniList or MyAnimeList), the wording is compared by script with Kitsu&apos;s and AniList&apos;s character descriptions{copy.chars}, and anything past a character&apos;s first season sits behind a spoiler toggle. Each page lists its sources at the end.</li>
           {artists.length > 0 && <li><strong>{artists.length}</strong> <Link href="/hindi-voice-artists">Hindi voice artists</Link>: a role is listed only with an official credit, the studio&apos;s or the artist&apos;s own post, or two independent reports, never from a fan wiki alone.</li>}
         </ul>
 
