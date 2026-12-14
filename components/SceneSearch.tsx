@@ -3,11 +3,15 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "@/components/Link";
 import LeadForm from "@/components/LeadForm";
 import JoinChannels from "@/components/JoinChannels";
-import { toMatches, traceError, timecode, CONFIDENT, type Match, type TraceHit } from "@/lib/scene";
+import { toMatches, traceError, timecode, shareHash, parseShareHash, CONFIDENT, type Match, type TraceHit } from "@/lib/scene";
 import { track } from "@/lib/track";
 
 const API = "https://api.trace.moe";
-type Mapped = Record<string, { id?: string; status?: string; slug: string; title: string; poster: string | null; episodes: number | null; watchOrder?: boolean; hindi?: string | null }>;
+type Page = { id?: string; status?: string; slug: string; title: string; poster: string | null; episodes: number | null; watchOrder?: boolean; hindi?: string | null };
+type Mapped = Record<string, Page>;
+/** A result someone shared: `#found=<anilistId>.<episode, 0 for a film>.<seconds>`. A fragment, not a query, so the
+ *  page stays one cached HTML and WhatsApp still shows its preview card (a query string gets a bare link). */
+type Shared = { anilistId: number; episode: number | null; at: number; page: Page | null };
 type State =
   | { kind: "idle" }
   | { kind: "busy" }
@@ -54,6 +58,7 @@ export default function SceneSearch() {
   const [quota, setQuota] = useState<{ used: number; total: number } | null>(null);
   const [drag, setDrag] = useState(false);
   const [clip, setClip] = useState<Clip | null>(null);
+  const [shared, setShared] = useState<Shared | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const cameraRef = useRef<HTMLInputElement>(null);
   const videoFileRef = useRef<HTMLInputElement>(null);
@@ -66,6 +71,7 @@ export default function SceneSearch() {
 
   const run = useCallback(async (req: () => Promise<Response>, source: Source) => {
     setState({ kind: "busy" });
+    setShared(null);
     try {
       const res = await req();
       const body = (await res.json().catch(() => ({}))) as { error?: string; result?: TraceHit[] };
@@ -133,6 +139,18 @@ export default function SceneSearch() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // #found=… (a result a friend shared): show what they found above the finder, then invite a search of their own.
+  useEffect(() => {
+    const s = parseShareHash(window.location.hash);
+    if (!s) return;
+    fetch(`/api/anilist-map?ids=${s.anilistId}`).then((r) => r.json()).catch(() => ({ map: {} }))
+      .then((d: { map?: Mapped }) => {
+        const page = d.map?.[String(s.anilistId)] || null;
+        setShared({ ...s, page });
+        track("scene_shared_open", { found: Boolean(page) });
+      });
+  }, []);
+
   // Ctrl/Cmd+V anywhere on the page pastes a screenshot.
   useEffect(() => {
     const onPaste = (e: ClipboardEvent) => {
@@ -145,6 +163,8 @@ export default function SceneSearch() {
 
   const busy = state.kind === "busy";
   return (
+    <>
+    {shared && <SharedResult s={shared} />}
     <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,420px)_1fr] lg:items-start">
       <div className="space-y-4">
         <div
@@ -253,20 +273,8 @@ export default function SceneSearch() {
                         <p className="mt-2 truncate text-lg font-bold text-ink">{page?.title || m.title}</p>
                         {m.native && <p className="truncate text-sm text-ink/60">{m.native}</p>}
                         <p className="mt-1 text-sm text-ink/85">{m.episode ? `Episode ${m.episode}` : "Movie / special"} · at <strong>{timecode(m.at)}</strong></p>
-                        <p className="mt-3 flex flex-wrap gap-2 text-sm">
-                          {page ? (
-                            <>
-                              {/* What people ask once they know the title: where to watch it, in what order, in Hindi. */}
-                              <Link href={`/anime/${page.slug}#watch`} className="chip chip-active" onClick={() => track("scene_result_click", { to: "watch" })}>▶ Where to watch</Link>
-                              {page.hindi && <Link href={page.hindi} className="chip" onClick={() => track("scene_result_click", { to: "hindi" })}>🇮🇳 Hindi dub</Link>}
-                              {page.watchOrder && <Link href={`/watch-order/${page.slug}`} className="chip" onClick={() => track("scene_result_click", { to: "watch-order" })}>Watch order</Link>}
-                              {m.episode && <Link href={`/anime/${page.slug}/episode/${m.episode}`} className="chip" onClick={() => track("scene_result_click", { to: "episode" })}>Episode {m.episode} page</Link>}
-                              <Link href={`/anime/${page.slug}/next-season`} className="chip" onClick={() => track("scene_result_click", { to: "next-season" })}>Next season?</Link>
-                            </>
-                          ) : (
-                            <a href={`https://anilist.co/anime/${m.anilistId}`} target="_blank" rel="noopener nofollow" className="chip">View on AniList</a>
-                          )}
-                        </p>
+                        <ResultLinks page={page} anilistId={m.anilistId} episode={m.episode} />
+                        {i === 0 && sure && page && <ShareResult m={m} title={page.title} />}
                       </div>
                     </div>
                   </li>
@@ -322,6 +330,74 @@ export default function SceneSearch() {
         )}
       </div>
     </div>
+    </>
+  );
+}
+
+/** What people ask once they know the title: where to watch it, in what order, in Hindi. `from` tells GA4 whether the
+ *  click came from a search of their own or a shared result. */
+function ResultLinks({ page, anilistId, episode, from = "search" }: { page?: Page | null; anilistId: number; episode: number | null; from?: string }) {
+  const click = (to: string) => () => track("scene_result_click", { to, from });
+  return (
+    <p className="mt-3 flex flex-wrap gap-2 text-sm">
+      {page ? (
+        <>
+          <Link href={`/anime/${page.slug}#watch`} className="chip chip-active" onClick={click("watch")}>▶ Where to watch</Link>
+          {page.hindi && <Link href={page.hindi} className="chip" onClick={click("hindi")}>🇮🇳 Hindi dub</Link>}
+          {page.watchOrder && <Link href={`/watch-order/${page.slug}`} className="chip" onClick={click("watch-order")}>Watch order</Link>}
+          {episode && <Link href={`/anime/${page.slug}/episode/${episode}`} className="chip" onClick={click("episode")}>Episode {episode} page</Link>}
+          <Link href={`/anime/${page.slug}/next-season`} className="chip" onClick={click("next-season")}>Next season?</Link>
+        </>
+      ) : (
+        <a href={`https://anilist.co/anime/${anilistId}`} target="_blank" rel="noopener nofollow" className="chip">View on AniList</a>
+      )}
+    </p>
+  );
+}
+
+/** Send the answer to whoever asked "what anime is this?" (usually a WhatsApp group): the link opens this page with
+ *  the result on top and the finder under it, so one search can bring a second visitor. Reported as `scene_share`. */
+function ShareResult({ m, title }: { m: Match; title: string }) {
+  const [copied, setCopied] = useState(false);
+  const [native, setNative] = useState(false);
+  useEffect(() => setNative(typeof navigator !== "undefined" && typeof navigator.share === "function"), []);
+  const url = `${window.location.origin}/what-anime-is-this${shareHash(m)}`;
+  const text = `It's ${title}${m.episode ? `, episode ${m.episode}` : ""} at ${timecode(m.at)}. Found with AniLumi's free scene finder:`;
+  const copy = async () => {
+    track("scene_share", { method: "copy" });
+    try { await navigator.clipboard.writeText(`${text} ${url}`); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard blocked: the link is still in the address bar */ }
+  };
+  const share = () => {
+    track("scene_share", { method: "native" });
+    navigator.share({ title: `${title}: found with AniLumi`, text, url }).catch(() => {});
+  };
+  return (
+    <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-line pt-3 text-sm">
+      <span className="text-muted">Someone asked? Send them the answer:</span>
+      <a href={`https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`} target="_blank" rel="noopener nofollow" onClick={() => track("scene_share", { method: "whatsapp" })} className="rounded-lg bg-emerald-700 px-3 py-1 font-semibold text-snow hover:bg-emerald-800">💬 WhatsApp</a>
+      <button type="button" onClick={copy} className="rounded-lg border border-line px-3 py-1 font-semibold text-ink hover:border-violet">{copied ? "✓ Copied" : "🔗 Copy link"}</button>
+      {native && <button type="button" onClick={share} className="rounded-lg border border-line px-3 py-1 font-semibold text-ink hover:border-violet">↗ Share</button>}
+    </div>
+  );
+}
+
+/** What a friend found, shown to whoever opens their link, above the finder. */
+function SharedResult({ s }: { s: Shared }) {
+  const title = s.page?.title || "this anime";
+  return (
+    <section aria-labelledby="shared-h" className="card mt-8 flex gap-4 border-accent/50 p-4">
+      {s.page?.poster && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={s.page.poster} alt={`${title} poster`} className="h-32 w-[86px] shrink-0 rounded-lg border border-line object-cover" />
+      )}
+      <div className="min-w-0">
+        <p className="text-xs font-semibold uppercase tracking-wide text-accent-2">🔗 A friend found this scene</p>
+        <h2 id="shared-h" className="mt-1 text-lg font-bold text-ink">{s.page ? `It's ${title}` : "The anime from the shared scene"}</h2>
+        <p className="mt-0.5 text-sm text-ink/85">{s.episode ? `Episode ${s.episode}` : "Movie / special"} · at <strong>{timecode(s.at)}</strong></p>
+        <ResultLinks page={s.page} anilistId={s.anilistId} episode={s.episode} from="shared" />
+        <p className="mt-3 text-sm text-muted">Got a screenshot of your own? Drop it in the finder below, it&apos;s free.</p>
+      </div>
+    </section>
   );
 }
 

@@ -44,3 +44,14 @@ export function traceError(status: number, detail?: string): string {
   if (status >= 500 || status === 503) return "The search service is busy right now. Try again in a minute.";
   return detail ? `Couldn't search that image: ${detail}` : "Couldn't search that image. Try a different screenshot.";
 }
+
+/** A shared result: `#found=<anilistId>.<episode, 0 for a film>.<seconds>` on /what-anime-is-this (components/SceneSearch.tsx). */
+const SHARE_PREFIX = "#found=";
+export function shareHash(m: { anilistId: number; episode: number | null; at: number }) {
+  return `${SHARE_PREFIX}${m.anilistId}.${m.episode ?? 0}.${Math.max(0, Math.round(m.at))}`;
+}
+export function parseShareHash(hash: string): { anilistId: number; episode: number | null; at: number } | null {
+  const m = hash.startsWith(SHARE_PREFIX) ? /^(\d{1,7})\.(\d{1,5})\.(\d{1,6})$/.exec(hash.slice(SHARE_PREFIX.length)) : null;
+  if (!m || Number(m[1]) <= 0) return null;
+  return { anilistId: Number(m[1]), episode: Number(m[2]) || null, at: Number(m[3]) };
+}
