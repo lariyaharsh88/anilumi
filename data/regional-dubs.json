@@ -1246,8 +1246,8 @@
      },
      {
       "name": "Ani-One India (YouTube)",
-      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 12:00 p.m. IST (episode 14 on 6 Dec)",
-      "url": "https://www.youtube.com/watch?v=L_BYJNbGAMw"
+      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 12:00 p.m. IST (episode 22 on 14 Dec)",
+      "url": "https://www.youtube.com/watch?v=Amt6f89YisU"
      }
     ],
     "added": "2026-11-15"
@@ -1263,8 +1263,8 @@
      },
      {
       "name": "Ani-One India (YouTube)",
-      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 8:00 p.m. IST (episode 14 on 6 Dec)",
-      "url": "https://www.youtube.com/watch?v=XEBYI_7FcCc"
+      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 8:00 p.m. IST (episode 21 on 13 Dec)",
+      "url": "https://www.youtube.com/watch?v=N6_JYmm0Vdg"
      }
     ],
     "added": "2026-11-15"
@@ -1278,10 +1278,12 @@
     "https://www.youtube.com/watch?v=L_BYJNbGAMw",
     "https://www.animenewsnetwork.com/news/2026-11-27/ani-one-india-streams-tamil-telugu-dubs-of-blue-lock-anime/.244251",
     "https://animemirchi.com/ani-one-india-adds-blue-lock-tamil-telugu/",
-    "https://www.youtube.com/watch?v=XEBYI_7FcCc"
+    "https://www.youtube.com/watch?v=XEBYI_7FcCc",
+    "https://www.youtube.com/watch?v=Amt6f89YisU",
+    "https://www.youtube.com/watch?v=N6_JYmm0Vdg"
    ],
-   "checked": "2026-12-06",
-   "note": "Progress only. ANN (27 Nov) now reports the Ani-One India Tamil/Telugu dubs; Anime Mirchi says Seasons 1 and 2. Episode titles still do not name the season."
+   "checked": "2026-12-14",
+   "note": "Progress: Ani-One India's daily Tamil and Telugu runs reached episodes 22 (Tamil, 14 Dec) and 21 (Telugu, 13 Dec); Season 1 has 24 episodes."
   },
   {
    "s": "mashle",
@@ -4277,9 +4279,11 @@
     "https://www.youtube.com/watch?v=3UxkKBlm3ao",
     "https://www.youtube.com/watch?v=Uet8zOD6Qo0",
     "https://www.youtube.com/watch?v=e83FeR-Z9z8",
-    "https://www.youtube.com/watch?v=3YN9PT3-1GM"
+    "https://www.youtube.com/watch?v=3YN9PT3-1GM",
+    "https://www.youtube.com/watch?v=DEFQvro_OdM",
+    "https://www.youtube.com/watch?v=MoIS5zVk5Vw"
    ],
-   "note": "Muse India's Telugu upload started 1 Dec 2026 (16:30 UTC). The Crunchyroll Telugu dub dates from Jul 2025 (ANN).",
+   "note": "Muse India's Hindi, Tamil and Telugu runs finished: episode 12 was posted in all three on 12 Dec 2026.",
    "ta": {
     "status": "available",
     "confidence": "high",
@@ -4291,13 +4295,13 @@
      },
      {
       "name": "Muse India (YouTube)",
-      "scope": "Season 1, free, one episode a day at 9:30 p.m. IST from 1 Dec 2026 (episode 5 on 5 Dec; episode 6 set for 6 Dec)",
-      "url": "https://www.youtube.com/watch?v=3UxkKBlm3ao"
+      "scope": "Season 1 (all 12 episodes), free, posted one a day at 9:30 p.m. IST from 1 Dec to 12 Dec 2026",
+      "url": "https://www.youtube.com/watch?v=DEFQvro_OdM"
      }
     ],
     "added": "2026-12-06"
    },
-   "checked": "2026-12-06",
+   "checked": "2026-12-14",
    "te": {
     "status": "available",
     "confidence": "high",
@@ -4309,13 +4313,50 @@
      },
      {
       "name": "Muse India (YouTube)",
-      "scope": "Season 1, free, one episode a day at 10:00 p.m. IST from 1 Dec 2026 (episode 5 on 5 Dec)",
-      "url": "https://www.youtube.com/watch?v=e83FeR-Z9z8"
+      "scope": "Season 1 (all 12 episodes), free, posted one a day at 10:00 p.m. IST from 1 Dec to 12 Dec 2026",
+      "url": "https://www.youtube.com/watch?v=MoIS5zVk5Vw"
      }
     ],
     "added": "2026-12-06"
    }
+  },
+  {
+   "s": "hunter-x-hunter-2011",
+   "t": "Hunter x Hunter",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-14/muse-india-streams-that-time-i-got-reincarnated-as-a-slime-tears-of-the-azure-sea-film-with-hindi-/.244753",
+    "https://www.youtube.com/watch?v=Qqm3V9kUFew",
+    "https://www.youtube.com/playlist?list=PLaj6ZAjRTLBo",
+    "https://www.youtube.com/watch?v=LTZhfLCRbB4",
+    "https://www.youtube.com/playlist?list=PLbW_gGTDKlrg"
+   ],
+   "note": "Muse India began a free Telugu dub of Hunter x Hunter (2011) on 13 Dec 2026 with episode 1, one episode a day (ANN, 14 Dec; upload times from the official channel). Hindi is on Muse's YouTube channels too.",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Muse India (YouTube)",
+      "scope": "From episode 1, free, one episode a day at 9:30 p.m. IST from 13 Dec 2026",
+      "url": "https://www.youtube.com/watch?v=Qqm3V9kUFew"
+     }
+    ],
+    "added": "2026-12-14"
+   },
+   "checked": "2026-12-14",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Muse India (YouTube)",
+      "scope": "From episode 1, free, one episode a day at 10:00 p.m. IST from 13 Dec 2026",
+      "url": "https://www.youtube.com/watch?v=LTZhfLCRbB4"
+     }
+    ],
+    "added": "2026-12-14"
+   }
   }
  ],
- "lastScan": "2026-12-06"
+ "lastScan": "2026-12-14"
 }

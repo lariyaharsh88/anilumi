@@ -48,8 +48,8 @@
     },
     {
      "name": "Ani-One India (YouTube)",
-     "scope": "Season 1 (from 11 Oct 2026), Season 2 (from 24 Oct 2026) and Season 3 (from episode 39 on 18 Nov 2026; episode 57 on 6 Dec), one episode a day at 7:30 p.m. IST, Cartoon Network dub (reported)",
-     "url": "https://www.youtube.com/watch?v=jg8O5_Nz6jc"
+     "scope": "Season 1 (from 11 Oct 2026), Season 2 (from 24 Oct 2026), Season 3 (from episode 39 on 18 Nov 2026) and Season 4 (from episode 64 on 13 Dec 2026), one episode a day at 7:30 p.m. IST, Cartoon Network dub (reported)",
+     "url": "https://www.youtube.com/watch?v=pyCVCgFBFf8"
     },
     {
      "name": "Cartoon Network India",
@@ -65,11 +65,13 @@
     "https://animemirchi.com/hindi-dubbed-anime-on-jiohotstar",
     "https://animemirchi.com/ani-one-india-hindi-dubbed-anime-list/",
     "https://www.youtube.com/watch?v=fk1oNI567bk",
-    "https://www.youtube.com/watch?v=jg8O5_Nz6jc"
+    "https://www.youtube.com/watch?v=jg8O5_Nz6jc",
+    "https://www.youtube.com/watch?v=pyCVCgFBFf8",
+    "https://www.youtube.com/playlist?list=PLWf4p9Q8Jlgg"
    ],
-   "note": "Progress only: Ani-One India posted Hindi episode 57 on 6 Dec 2026 (14:00 UTC); episode 58 is scheduled for 7 Dec. Confidence kept at the entry's existing 'medium'.",
+   "note": "Progress: Ani-One India started Season 4 in Hindi with episode 64 on 13 Dec 2026 (14:00 UTC), in a new 'S4' playlist. Confidence kept at the entry's existing 'medium'.",
    "added": "2026-11-04",
-   "checked": "2026-12-06"
+   "checked": "2026-12-14"
   },
   {
    "s": "one-punch-man",
@@ -222,6 +224,11 @@
      "name": "Cartoon Network India",
      "scope": "TV broadcast from Aug 2025",
      "url": "https://www.animenewsnetwork.com/news/2025-08-25/cartoon-network-india-airs-hunter-x-hunter-anime-on-august-25/.228019"
+    },
+    {
+     "name": "Muse Hindi Dub (YouTube)",
+     "scope": "Full series from episode 1, free, one episode a day at 8:30 p.m. IST from 1 Sep 2026 (episode 104 on 13 Dec)",
+     "url": "https://www.youtube.com/watch?v=cPV7sEATuZs"
     }
    ],
    "sources": [
@@ -230,10 +237,15 @@
     "https://www.animenewsnetwork.com/news/2025-08-25/cartoon-network-india-airs-hunter-x-hunter-anime-on-august-25/.228019",
     "https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011",
     "https://animenewsindia.com/2025/05/08/amazon-mx-player-expands-anime-lineup-with-hindi-dubs-of-classroom-of-the-elite-hunter-x-hunter-kaguya-sama-and-mob-psycho-100",
-    "https://animenewsnetwork.com/news/2025-01-11/netflix-india-to-remove-death-note-hunter-x-hunter-chainsaw-man-more-anime/.219913"
+    "https://animenewsnetwork.com/news/2025-01-11/netflix-india-to-remove-death-note-hunter-x-hunter-chainsaw-man-more-anime/.219913",
+    "https://www.youtube.com/playlist?list=PLJQGKbVYHSIE",
+    "https://www.youtube.com/watch?v=AYRxom1higw",
+    "https://www.youtube.com/watch?v=cPV7sEATuZs",
+    "https://www.animenewsnetwork.com/news/2026-12-14/muse-india-streams-that-time-i-got-reincarnated-as-a-slime-tears-of-the-azure-sea-film-with-hindi-/.244753"
    ],
-   "note": "Muse's Hindi dub streams free on Muse India YouTube from the Greed Island arc (Mar 2026) onward; the Hunter Exam, Heavens Arena and Yorknew arcs were reportedly removed. Amazon MX Player carries Muse's Hindi dub of the first season (reported as episodes 1-50). Cartoon Network India began airing it in Aug 2025. Crunchyroll India has no Hindi audio; Netflix India listed it as leaving in Jan 2025.",
-   "added": "2026-11-04"
+   "note": "Muse's separate Muse Hindi Dub channel has been posting the Hindi dub from episode 1 daily since 1 Sep 2026 (episode 104 on 13 Dec 2026), so the early arcs are free again. From 13 Dec 2026 Muse India also streams Tamil and Telugu dubs, one episode a day (ANN).",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "kimetsu-no-yaiba",
@@ -723,16 +735,26 @@
      "name": "MX Player (now free on Prime Video)",
      "scope": "Season 1",
      "url": "https://www.animenewsnetwork.com/news/2025-05-10/amazon-mx-player-adds-hindi-dubs-of-spy-family-demon-slayer-4-more-anime/.224301"
+    },
+    {
+     "name": "Muse India (YouTube)",
+     "scope": "Seasons 1-3 free, one episode a day from 9 May 2026 (Season 3 finished 16 Jul); Season 4 weekly on Sundays at 10:00 p.m. IST from 11 Oct 2026 (episode 76, S4E10, on 13 Dec)",
+     "url": "https://www.youtube.com/watch?v=3WGeZFJQp80"
     }
    ],
    "sources": [
     "https://www.crunchyroll.com/series/GRGG9798R/rezero--starting-life-in-another-world-",
     "https://www.animenewsnetwork.com/news/2025-05-10/amazon-mx-player-adds-hindi-dubs-of-spy-family-demon-slayer-4-more-anime/.224301",
     "https://animenewsindia.com/2026/07/15/crunchyroll-announces-hindi-tamil-and-telugu-dub-releases-for-naruto-shippuden-tokyo-ghoul-arifureta-and-new-summer-2026-titles/",
-    "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/"
+    "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL16i-EZjQaCvu70OTtrOLkog",
+    "https://www.youtube.com/watch?v=fLsFoF423Ds",
+    "https://www.youtube.com/watch?v=3VNk9Cq5QB0",
+    "https://www.youtube.com/watch?v=3WGeZFJQp80"
    ],
-   "note": "Crunchyroll's series page lists Hindi and Crunchyroll announced Hindi for Season 4; Muse's Hindi dub of Season 1 is on Amazon MX Player. Other season coverage (Anime Times, Muse India YouTube) comes from fan trackers.",
-   "added": "2026-11-04"
+   "note": "Muse India's official '[Hindi Dub] Re:ZERO' playlist runs from Season 1 episode 1 (9 May 2026) through Season 4; Season 4 episode 1 posted 11 Oct 2026 and episode 10 on 13 Dec 2026 (16:30 UTC). Crunchyroll has its own Hindi dub of Season 4.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "violet-evergarden",
@@ -2428,8 +2450,8 @@
     },
     {
      "name": "Muse India (YouTube)",
-     "scope": "Season 1-3 (18 Jun-25 Jul 2026, reported); 4th Season, free, one episode a day at 8:30 p.m. IST from 1 Dec 2026 (episode 6 on 6 Dec)",
-     "url": "https://www.youtube.com/watch?v=DcAXoYKfTSM"
+     "scope": "Season 1-3 (18 Jun-25 Jul 2026, reported); 4th Season, free, one episode a day at 8:30 p.m. IST from 1 Dec 2026 (episode 13 on 13 Dec; 16 episodes, so the run should end 16 Dec)",
+     "url": "https://www.youtube.com/watch?v=AuXZXrCYung"
     }
    ],
    "sources": [
@@ -2438,11 +2460,13 @@
     "https://animemirchi.com/muse-india-hindi-dubbed-anime-list/",
     "https://www.youtube.com/watch?v=DcAXoYKfTSM",
     "https://www.youtube.com/watch?v=nZIUC9LeECk",
-    "https://www.youtube.com/playlist?list=PLpm1VVK4UL17x8mbfPIYWRjkCTlrqEWW5"
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL17x8mbfPIYWRjkCTlrqEWW5",
+    "https://www.youtube.com/watch?v=AuXZXrCYung",
+    "https://kitsu.io/anime/youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season-2-nensei-hen-1-gakki"
    ],
-   "note": "New season: Muse India posted '[Hindi Dub] Classroom of the Elite 4th Season - Episode 01' on 1 Dec 2026 (15:00 UTC), then one a day. The same official playlist also confirms its Season 2 and 3 Hindi uploads.",
+   "note": "Progress: Muse India posted 4th Season episode 13 on 13 Dec 2026 and episode 14 is listed in the playlist; the season has 16 episodes, so the daily run should finish 16 Dec.",
    "added": "2026-11-09",
-   "checked": "2026-12-06"
+   "checked": "2026-12-14"
   },
   {
    "s": "goblin-slayer",
@@ -3758,8 +3782,8 @@
     },
     {
      "name": "Muse Hindi Dub (YouTube)",
-     "scope": "Season 2, free, one episode a day at 8:30 p.m. IST from 15 Nov 2026 (episode 21 on 5 Dec); Season 3 from 6 Dec 2026 (episode 1 posted 6 Dec, same slot)",
-     "url": "https://www.youtube.com/watch?v=08TD8cRsHhU"
+     "scope": "Season 2, free, one episode a day at 8:30 p.m. IST from 15 Nov to 5 Dec 2026 (21 episodes); Season 3 from 6 Dec 2026, same slot (episode 8 on 13 Dec)",
+     "url": "https://www.youtube.com/watch?v=y89DSaXCtVw"
     },
     {
      "name": "Apple TV",
@@ -3772,11 +3796,13 @@
     "https://tv.apple.com/in/show/welcome-to-demon-school-iruma-kun/umc.cmc.a9boelyb01te1ui8m1s7p0rs",
     "https://www.youtube.com/watch?v=MvIO4tmUO8E",
     "https://www.youtube.com/watch?v=08TD8cRsHhU",
-    "https://www.youtube.com/watch?v=l79dR7L-Pd8"
+    "https://www.youtube.com/watch?v=l79dR7L-Pd8",
+    "https://www.youtube.com/watch?v=y89DSaXCtVw",
+    "https://www.youtube.com/playlist?list=PL58yVIn3OxOHxLxhHgpZYd7c7ookWwuFl"
    ],
-   "note": "The Muse Hindi Dub channel finished its daily Season 2 run (episode 21 on 5 Dec) and posted Season 3 episode 1 on 6 Dec 2026 (15:00 UTC).",
+   "note": "Progress: the Muse Hindi Dub channel's daily Season 3 run reached episode 8 on 13 Dec 2026.",
    "added": "2026-11-12",
-   "checked": "2026-12-06"
+   "checked": "2026-12-14"
   },
   {
    "s": "vanitas-no-carte",
@@ -4614,18 +4640,20 @@
    "platforms": [
     {
      "name": "Ani-One India (YouTube)",
-     "scope": "Season 1, free, weekly on Saturdays at 7:00 p.m. IST from 28 Nov 2026 (episode 2 on 5 Dec)",
-     "url": "https://www.youtube.com/watch?v=70dmdht7zco"
+     "scope": "Season 1, free, weekly on Saturdays at 7:00 p.m. IST from 28 Nov 2026 (episode 3 on 12 Dec)",
+     "url": "https://www.youtube.com/watch?v=MSlSiMPP_Ls"
     }
    ],
    "sources": [
     "https://www.youtube.com/watch?v=70dmdht7zco",
     "https://www.youtube.com/watch?v=rwvb78UcVO8",
-    "https://www.youtube.com/watch?v=gB14Q2jRX5s"
+    "https://www.youtube.com/watch?v=gB14Q2jRX5s",
+    "https://www.youtube.com/watch?v=MSlSiMPP_Ls",
+    "https://www.youtube.com/playlist?list=PLJNgRxsNBTr8"
    ],
-   "note": "Ani-One India's official channel posted Hindi dub episode 1 on 28 Nov 2026 (13:30 UTC), a Hindi PV on 4 Dec and episode 2 on 5 Dec (13:30 UTC). Weekly cadence inferred from those two uploads. No news report found yet. Slug is the Kitsu slug (also in our birthdays.json).",
+   "note": "Progress: Ani-One India posted Hindi episode 3 on 12 Dec 2026 (13:30 UTC), keeping the weekly Saturday slot.",
    "added": "2026-12-06",
-   "checked": "2026-12-06"
+   "checked": "2026-12-14"
   },
   {
    "s": "level-1-dakedo-unique-skill-de-saikyou-desu",
@@ -4635,18 +4663,41 @@
    "platforms": [
     {
      "name": "Muse India (YouTube)",
-     "scope": "Season 1, free, one episode a day at 9:00 p.m. IST from 1 Dec 2026 (episode 6 on 6 Dec)",
-     "url": "https://www.youtube.com/watch?v=rLubaxQs8_g"
+     "scope": "Season 1 (all 12 episodes), free, posted one a day at 9:00 p.m. IST from 1 Dec to 12 Dec 2026",
+     "url": "https://www.youtube.com/watch?v=SDH_84HBCXo"
     }
    ],
    "sources": [
     "https://www.youtube.com/watch?v=rLubaxQs8_g",
-    "https://www.youtube.com/watch?v=gCvm8yAf4mo"
+    "https://www.youtube.com/watch?v=gCvm8yAf4mo",
+    "https://www.youtube.com/watch?v=SDH_84HBCXo",
+    "https://www.youtube.com/playlist?list=PLa_I6sboVmVE"
    ],
-   "note": "Muse India's official channel began a daily Hindi upload on 1 Dec 2026 (15:30 UTC), alongside Tamil and Telugu. A Prime Video search snippet suggests an older Crunchyroll Hindi dub (2023), not confirmed, so Crunchyroll is left out. Slug is the Kitsu slug (also in our op-mc-anime.json).",
+   "note": "Muse India's Hindi run finished: episode 12 (the last of the 12-episode season) was posted 12 Dec 2026 (15:30 UTC).",
    "added": "2026-12-06",
-   "checked": "2026-12-06"
+   "checked": "2026-12-14"
+  },
+  {
+   "s": "tensei-shitara-slime-datta-ken-movie-2-soukai-no-namida-hen",
+   "t": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+   "status": "available",
+   "confidence": "high",
+   "platforms": [
+    {
+     "name": "Muse India (YouTube)",
+     "scope": "The film, free, Hindi dub posted 13 Dec 2026 at 9:00 p.m. IST",
+     "url": "https://www.youtube.com/watch?v=erRM2JfV7fc"
+    }
+   ],
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-14/muse-india-streams-that-time-i-got-reincarnated-as-a-slime-tears-of-the-azure-sea-film-with-hindi-/.244753",
+    "https://animenewsindia.com/2026/12/13/that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea-now-available-in-hindi-dubbed-for-free-on-muse-india/",
+    "https://www.youtube.com/watch?v=erRM2JfV7fc"
+   ],
+   "note": "The second Slime film (Japan, Feb 2026). Muse India posted its Hindi dub free on 13 Dec 2026 (9:00 p.m. IST); the Japanese version with English subtitles follows on 14 Dec (ANN). No Tamil or Telugu dub mentioned.",
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
   }
  ],
- "lastScan": "2026-12-06"
+ "lastScan": "2026-12-14"
 }
