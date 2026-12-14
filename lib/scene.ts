@@ -8,7 +8,7 @@ export type TraceHit = {
   video: string;
   image: string;
 };
-export type Match = { anilistId: number; title: string; native: string | null; episode: number | null; at: number; similarity: number; video: string; image: string };
+export type Match = { anilistId: number; malId: number | null; title: string; native: string | null; episode: number | null; at: number; similarity: number; video: string; image: string };
 
 /** 272.19 → "4:32", 3725 → "1:02:05". */
 export function timecode(sec: number): string {
@@ -29,7 +29,7 @@ export function toMatches(hits: TraceHit[], limit = 5): { matches: Match[]; hidd
     if (h.anilist.isAdult) { hiddenAdult++; continue; }
     const episode = typeof h.episode === "number" ? h.episode : Number.parseInt(String(h.episode ?? ""), 10) || null;
     const key = `${h.anilist.id}:${episode ?? "-"}`;
-    const m: Match = { anilistId: h.anilist.id, title: h.anilist.title.english || h.anilist.title.romaji || h.anilist.title.native || "Unknown", native: h.anilist.title.native, episode, at: h.from, similarity: h.similarity, video: h.video, image: h.image };
+    const m: Match = { anilistId: h.anilist.id, malId: h.anilist.idMal ?? null, title: h.anilist.title.english || h.anilist.title.romaji || h.anilist.title.native || "Unknown", native: h.anilist.title.native, episode, at: h.from, similarity: h.similarity, video: h.video, image: h.image };
     const prev = best.get(key);
     if (!prev || m.similarity > prev.similarity) best.set(key, m);
   }

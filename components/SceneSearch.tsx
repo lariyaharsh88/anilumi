@@ -79,11 +79,18 @@ export default function SceneSearch() {
       const { matches, hiddenAdult } = toMatches(body.result || []);
       let mapped: Mapped = {};
       if (matches.length) {
-        const m = await fetch(`/api/anilist-map?ids=${[...new Set(matches.map((x) => x.anilistId))].join(",")}`).then((r) => r.json()).catch(() => ({ map: {} }));
+        const ids = [...new Set(matches.map((x) => x.anilistId))].join(",");
+        const mal = [...new Set(matches.filter((x) => x.malId).map((x) => `${x.anilistId}:${x.malId}`))].join(",");
+        const m = await fetch(`/api/anilist-map?ids=${ids}${mal ? `&mal=${mal}` : ""}`).then((r) => r.json()).catch(() => ({ map: {} }));
         mapped = m.map || {};
       }
       setState({ kind: "done", matches, hiddenAdult, mapped });
-      track("scene_search", { source, found: matches.length > 0, top_similarity: matches[0] ? Math.round(matches[0].similarity * 100) : 0 });
+      // `anime` names the top match, so GA4 can list which shows people look up most. A confident match with no
+      // AniLumi page is reported as scene_unmapped: the list of shows the finder sends nowhere.
+      const top = matches[0];
+      const sure = Boolean(top && top.similarity >= CONFIDENT);
+      track("scene_search", { source, found: matches.length > 0, top_similarity: top ? Math.round(top.similarity * 100) : 0, ...(sure ? { anime: top.title.slice(0, 100) } : {}) });
+      if (sure && !mapped[String(top.anilistId)]) track("scene_unmapped", { anime: top.title.slice(0, 100), anilist_id: top.anilistId });
     } catch {
       setState({ kind: "error", message: "Couldn't reach the search service. Check your connection and try again." });
     } finally {
