@@ -1,0 +1,53 @@
+# Search recovery plan: Bing and Google (drafted 14 Dec 2026, not started)
+
+## What the data shows
+
+| | Before | Now |
+|---|---|---|
+| Bing search impressions | ~2,600/day (19–25 Nov) | ~50/day (since 26 Nov), homepage only |
+| Bing Copilot citations | 400–570/day (14–25 Nov) | 0–2/day (7–12 Dec) |
+| Google (GSC) | ~15K impressions/day (late Oct) | 111 impressions in 11–13 Dec, ~all "anilumi" brand searches |
+| GA4 sessions | | 1,675 in 11–13 Dec: ChatGPT 83%, direct 11%, Google 4%, Bing 4 sessions |
+
+Bing fell in one day: 2.6K impressions on 25 Nov, 110 on 26 Nov. Before the drop its impressions were concentrated on
+/hindi-dub (9.4K in 3 months), /, /hi/hindi-dub, /hindi-dub/movies/doraemon, /what-anime-is-this,
+/anime-streaming-sites, /top/rated, /season/2026/fall.
+
+**Not technical (checked 14 Dec):** Bing crawls normally (Site Explorer: 4,082 indexed, recent crawls return 200),
+URL Inspection fetches the right /hindi-dub (correct title, canonical, `index, follow`), robots.txt allows Bingbot,
+all 8 sitemaps load. Yet a Bing search for "hindi dubbed anime list anilumi" does not show the page. That is a
+site-level demotion of everything except the homepage: the same pattern Google showed from early November.
+
+## Likely cause
+
+Both engines treat the site as **scaled, templated content**. On 25–26 Nov the site shipped a large batch of new
+programmatic pages in a day (strongest rankings, powers pages, character tables, per-anime Tamil/Telugu pages,
+bounties, film hubs) on top of ~18K URLs Bing knows about, most auto-generated from Kitsu/AniList data with AI-drafted
+prose. Bing's 26 Nov cliff came within a day of that release.
+
+## The constraint: don't hurt ChatGPT
+
+ChatGPT sends 83% of visits and is still growing; it lands people on /hindi-dub, /what-anime-is-this, /,
+/tamil-dub, film hubs, /free-anime-websites and per-anime Hindi pages. OAI-SearchBot may respect `noindex`, so any
+prune must keep every page family ChatGPT lands on.
+
+## Plan (each step needs a yes)
+
+1. **Prune the long tail (local commit, then deploy).** Noindex and drop from sitemaps every page family with no
+   search or ChatGPT landings in 90 days. Pull the GA4 90-day landing pages by family first; candidates:
+   character pages without written notes, staff/voice-actor pages, birthday day pages, anime sub-pages (episodes,
+   cast, how-long-to-watch, parents-guide, next-season) for shows outside the top ~300, studio pages,
+   anime-dictionary entries with no clicks. Target: under ~1,000 indexable URLs, from ~2,800 in the sitemaps.
+2. **Stop shipping new template families** until Bing recovers: no new programmatic page types; improve the pages
+   that earn visits instead (Hindi hubs, film hubs, scene search).
+3. **Make the top pages visibly human:** finish the hand review of the 50 pages in docs/review-queue-2026-12.md so
+   the "Not yet checked by a person" line comes off; add a named reviewer and the method on each.
+4. **Bing:** run Site Scan (pending), then ask Bing Webmaster support (existing case #02462677 or a new one) for a
+   review, saying what was pruned. Resubmit sitemaps after the prune.
+5. **Measure** weekly: Bing impressions by page, Copilot citations, GSC non-brand impressions. Recovery after a
+   prune usually takes weeks; re-assess mid-January 2027.
+
+## Not recommended
+
+- Mass deletion (404s) of pages: noindex keeps them for visitors and ChatGPT.
+- More IndexNow pushes or re-requesting indexing: crawling isn't the problem.
