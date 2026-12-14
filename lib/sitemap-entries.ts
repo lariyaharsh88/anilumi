@@ -171,6 +171,8 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
       .map((s, i) => ({ url: abs(`/character/${s}`), lastModified: at(D.characters, D.charNotes), changeFrequency: "monthly" as const, priority: i < 100 ? 0.6 : 0.4 })),
     ...[...new Set([...characterTableSlugs(), ...Object.keys(SEARCHED_CHARACTER_TABLES)])].filter(characterTableIndexed).map((s) => ({ url: abs(`/anime/${s}/characters`), lastModified: at(D.seriesCharacters), changeFrequency: "monthly" as const, priority: 0.5 })),
     { url: abs("/hype"), lastModified: now, changeFrequency: "daily", priority: 0.6 },
+    // The how-to-draw guide (indexed since 14 Dec 2026; the sponsored course section sits below the guide).
+    { ...info("/learn-to-draw-anime"), changeFrequency: "monthly", priority: 0.5 },
     { ...info("/advertise"), changeFrequency: "monthly", priority: 0.3 },
     { ...info("/contact"), changeFrequency: "yearly", priority: 0.3 },
     { ...info("/privacy"), changeFrequency: "yearly", priority: 0.2 },
