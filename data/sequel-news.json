@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-26",
+  "checked": "2026-12-14",
   "reviewed": null,
   "shows": {
     "one-piece": {
@@ -14,9 +14,10 @@
         "https://www.levelup.com/en/news/one-piece-is-taking-a-major-break-for-many-months-when-will-the-anime-return-with-episode-1181/",
         "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40592",
         "https://animecorner.me/one-piece-god-valley-anime-movie-officially-announced-for-2027-baad-film-for-2029/",
-        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40461"
+        "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40461",
+        "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410"
       ],
-      "notes": "PAGE VERDICT WRONG: the page says 'still airing' and 'no sequel announced'. The TV anime has been on a scheduled break since 2026-09-27, with its return announced for 2027 and a new film dated for summer 2027. A second film, 'One Piece Film BAAD', is set for 2029.",
+      "notes": "PAGE VERDICT WRONG: the page says 'still airing' and 'no sequel announced'. The TV anime has been on a scheduled break since 2026-09-27, with its return announced for 2027 and a new film dated for summer 2027. A second film, 'One Piece Film BAAD', is set for 2029. Separately, Netflix's Wit Studio remake 'The One Piece' (7 episodes, the first 50 manga chapters) streams worldwide from 4 February 2027 (announced 2026-12-02); it is not the return of the Toei TV anime, whose episode 1181 still has no date (checked 2026-12-14).",
       "label": "One Piece New Episodes",
       "headline": "Back in 2027 After the Break ({asOf})"
     },
@@ -62,17 +63,18 @@
     },
     "one-punch-man": {
       "status": "dated",
-      "what": "Season 3 Part 2 (second cour) premieres January 2027",
+      "what": "Season 3 Part 2 (second cour) premieres on 9 January 2027 at 23:00 JST on TV Tokyo and its network (BS TV Tokyo follows at 24:00)",
       "announced": "2025-12-28",
-      "by": "Bandai Namco Filmworks / official One-Punch Man anime, after the Season 3 Part 1 finale",
-      "window": "January 2027",
+      "by": "Bandai Namco Filmworks / official One-Punch Man anime, after the Season 3 Part 1 finale; the 9 January date came with the 2nd trailer on 2026-12-01",
+      "window": "9 January 2027",
       "confidence": "high",
       "sources": [
+        "https://www.animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362",
         "https://finalweapon.net/2026/10/10/one-punch-man-season-3-part-2-january-2027-release-date/",
         "https://animecorner.me/one-punch-man-season-3-cour-2-visual-and-trailer-revealed-sets-january-2027-release/",
         "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=38200"
       ],
-      "notes": "Part 2 was first announced for 2027. The January 2027 month was announced on about 2026-10-10, with a trailer. The page's 'January 2027' matches."
+      "notes": "Part 2 was first announced for 2027. The January 2027 month was announced on about 2026-10-10, with a trailer. The exact date (9 January 2027, 23:00 JST) was announced on 2026-12-01 with a 2nd video and more cast (ANN). Checked 2026-12-14."
     },
     "boku-no-hero-academia-3rd-season": {
       "status": "none",
@@ -922,19 +924,20 @@
     },
     "one-punch-man-3": {
       "status": "dated",
-      "what": "Season 3 Part 2 (second cour) premieres January 2027",
+      "what": "Season 3 Part 2 (second cour) premieres on 9 January 2027 at 23:00 JST on TV Tokyo and its network (BS TV Tokyo follows at 24:00)",
       "announced": "2025-12-28",
-      "by": "Bandai Namco Filmworks / official One-Punch Man anime, after the Season 3 Part 1 finale",
-      "window": "January 2027",
+      "by": "Bandai Namco Filmworks / official One-Punch Man anime, after the Season 3 Part 1 finale; the 9 January date came with the 2nd trailer on 2026-12-01",
+      "window": "9 January 2027",
       "confidence": "high",
       "sources": [
+        "https://www.animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362",
         "https://finalweapon.net/2026/10/10/one-punch-man-season-3-part-2-january-2027-release-date/",
         "https://animecorner.me/one-punch-man-season-3-cour-2-visual-and-trailer-revealed-sets-january-2027-release/",
         "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=38200"
       ],
-      "notes": "Part 2 was first announced for 2027. The January 2027 month was announced on about 2026-10-10, with a trailer. The page's 'January 2027' matches. Placed on the latest season's page on 2026-11-19 (same research as 'one-punch-man').",
+      "notes": "Part 2 was first announced for 2027. The January 2027 month was announced on about 2026-10-10, with a trailer. The exact date (9 January 2027, 23:00 JST) was announced on 2026-12-01 with a 2nd video and more cast (ANN). Checked 2026-12-14. Placed on the latest season's page on 2026-11-19 (same research as 'one-punch-man').",
       "label": "One Punch Man Season 3 Part 2",
-      "headline": "Premieres January 2027 ({asOf})"
+      "headline": "Premieres January 9, 2027 ({asOf})"
     },
     "black-clover-tv": {
       "status": "airing",
@@ -1014,29 +1017,32 @@
       "sources": [
         "https://anitrendz.net/news/2026/11/08/spy-x-family-season-4-new-anime-film-debut-in-2027/",
         "https://us.oricon-group.com/news/9485/",
-        "https://comicbook.com/anime/news/spy-x-family-confirms-season-4-return-new-movie-in-2027-first-look-revealed/"
+        "https://comicbook.com/anime/news/spy-x-family-confirms-season-4-return-new-movie-in-2027-first-look-revealed/",
+        "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
+        "https://www.animenewsnetwork.com/news/2026-12-07/crunchyroll-to-stream-spy-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-more-in-2027/.244543"
       ],
-      "notes": "Checked 2026-11-19. Kitsu's 31 December 2026 start date for Season 4 is a placeholder; the official window is 2027.",
+      "notes": "Checked 2026-12-14. A Season 4 teaser streamed on 6 December 2026 and Crunchyroll confirmed it will stream the season in 2027; still no month or date. Kitsu's 31 December 2026 start date for Season 4 is a placeholder; the official window is 2027.",
       "season": 4,
       "name": "Spy x Family",
       "headline": "Announced for 2027 ({asOf})"
     },
     "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-4th-season-2-nensei-hen-1-gakki": {
       "status": "announced",
-      "what": "Season 5 is in production, announced on 24 June 2026 right after the Season 4 finale; there is no release date",
+      "what": "Season 5, 'Classroom of the Elite 5th Season: Second Year, Second Semester [First Half]', premieres in 2027; no month or date yet",
       "announced": "2026-06-24",
-      "by": "Kadokawa and the official anime, in the Season 4 finale's post-credits and on the official site",
-      "window": "TBA",
+      "by": "Kadokawa and the official anime: announced in the Season 4 finale on 24 June 2026; the full title, teaser visual and 2027 window were revealed on 22 November 2026 (Lerche, director Noriyuki Nomata returns)",
+      "window": "2027",
       "confidence": "high",
       "sources": [
+        "https://www.animenewsnetwork.com/news/2026-11-21/classroom-of-the-elite-anime-5th-season-reveals-full-title-visual-2027-debut/.244051",
         "https://www.animenewsnetwork.com/news/2026-06-24/classroom-of-the-elite-tv-anime-gets-5th-season/.238883",
         "https://anitrendz.net/news/2026/06/24/classroom-of-the-elite-will-have-a-5th-season/",
         "https://animecorner.me/classroom-of-the-elite-season-5-announced/"
       ],
-      "notes": "Checked 2026-11-19. Season 4 (16 episodes) aired from 1 April 2026. Kitsu lists the 5th season as tba with no date. 'classroom of the elite season 4' (40.5K a month in India) is answered by the Season 3 page ('Yes, out since 2026').",
+      "notes": "Checked 2026-12-14. Season 4 (16 episodes) aired from 1 April 2026. Kitsu lists the 5th season (youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-5th-season) as tba with no date. 'classroom of the elite season 4' (40.5K a month in India) is answered by the Season 3 page ('Yes, out since 2026').",
       "season": 5,
       "name": "Classroom of the Elite",
-      "headline": "Confirmed, No Date ({asOf})"
+      "headline": "Coming in 2027 ({asOf})"
     },
     "Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-3": {
       "status": "announced",
@@ -1241,16 +1247,18 @@
     },
     "Kusuriya-no-Hitorigoto-3rd-season": {
       "status": "announced",
-      "what": "Season 3 Part 2 (the second cour) premieres in April 2027, and a new film, The Apothecary Diaries: The Late Lady's Treasure, opens in Japan on 11 December 2026",
+      "what": "Season 3 Part 2 (the second cour) premieres in April 2027; the new film, The Apothecary Diaries: The Late Lady's Treasure, opened in Japan on 11 December 2026 and opens in North America, the UK/Ireland and India on 26 March 2027",
       "announced": "2025-10-22",
       "by": "TOHO animation (2nd anniversary trailer), reported by ANN",
-      "window": "April 2027 (Season 3 Part 2); the film opens in Japan on 11 December 2026",
+      "window": "April 2027 (Season 3 Part 2); the film opened in Japan on 11 December 2026 (26 March 2027 in North America, UK/Ireland and India)",
       "confidence": "high",
       "sources": [
         "https://www.animenewsnetwork.com/.230197",
-        "https://www.animenewsnetwork.com/news/2026-10-22/the-apothecary-diaries-film-new-trailer-unveils-kenshi-yonezu-theme-song/.243109"
+        "https://www.animenewsnetwork.com/news/2026-10-22/the-apothecary-diaries-film-new-trailer-unveils-kenshi-yonezu-theme-song/.243109",
+        "https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624",
+        "https://www.animenewsnetwork.com/news/2026-12-11/the-apothecary-diaries-anime-film-opens-in-indian-theaters-on-march-26/.244691"
       ],
-      "notes": "No Season 4 has been announced. Part 1 premiered 2 Oct 2026 on NTV's Friday Anime Night block; Part 1 finale date not confirmed (likely mid/late December). Important: the dated continuation is the second cour of Season 3, not a Season 4. The film has an original story by novelist Natsu Hyuuga.",
+      "notes": "Checked 2026-12-14. No Season 4 has been announced. Part 1 premiered 2 Oct 2026 on NTV's Friday Anime Night block; Part 1 finale date not confirmed. Important: the dated continuation is the second cour of Season 3, not a Season 4. The film has an original story by novelist Natsu Hyuuga; Crunchyroll releases it in North America, the UK and Ireland on 26 March 2027.",
       "name": "The Apothecary Diaries",
       "label": "The Apothecary Diaries Season 3 Part 2"
     },
@@ -1653,6 +1661,40 @@
       "why": "Nazuna Miki and Tsukasa Araki's manga is ongoing in Tonari no Young Jump (14 volumes as of Mar 2026).",
       "season": 2,
       "name": "So What's Wrong with Getting Reborn as a Goblin?"
+    },
+    "undead-unluck": {
+      "status": "announced",
+      "what": "Season 2 is announced for 2028 on MBS and other channels, with a teaser visual; no month or date yet",
+      "announced": "2025-12-25",
+      "by": "The official TV anime (David Production; UNLIMITED PRODUCE by TMS): green-lit in the Winter special on 25 December 2025; the 2028 window came with an early teaser visual on the official site in December 2026",
+      "window": "2028",
+      "confidence": "high",
+      "sources": [
+        "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
+        "https://www.animenewsnetwork.com/news/2025-12-25/undead-unluck-anime-gets-2nd-season/.232510",
+        "https://animecorner.me/undead-unluck-season-2-reveals-teaser-visual-confirms-2028-release-date/"
+      ],
+      "notes": "Checked 2026-12-14. Season 1 (24 episodes) aired October 2023 to March 2024; the Winter-hen special aired 25 December 2025. Kitsu's 31 December 2028 start date for undead-unluck-02 is a placeholder; the official window is only 2028.",
+      "season": 2,
+      "name": "Undead Unluck",
+      "headline": "Coming in 2028, No Date ({asOf})"
+    },
+    "gachiakuta": {
+      "status": "announced",
+      "what": "Season 2 premieres on TV and streaming in 2027; no month or date yet",
+      "announced": "2025-12-21",
+      "by": "Studio Bones and the official anime, right after the Season 1 finale on 21 December 2025; a new promotional video on the official site confirmed the 2027 debut on 8 December 2026",
+      "window": "2027",
+      "confidence": "high",
+      "sources": [
+        "https://www.animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574",
+        "https://www.anitrendz.com/news/2025/12/21/gachiakuta-season-2-announced",
+        "https://animecorner.me/gachiakuta-season-2-reveals-new-trailer-and-2027-release-date/"
+      ],
+      "notes": "Checked 2026-12-14. Season 1 (24 episodes) aired July to December 2025. Kitsu lists gachiakuta-season-2 as tba with no date.",
+      "season": 2,
+      "name": "Gachiakuta",
+      "headline": "Coming in 2027 ({asOf})"
     }
   }
 }
