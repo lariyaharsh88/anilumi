@@ -89,6 +89,7 @@ export default async function RegionalDubPage({ lang }: { lang: RegionalLang }) 
           <Link href="/where-to-watch" className="chip">Where to watch in India</Link>
         </p>
       </PageHero>
+      <JoinChannels strip className="mt-4" source={lang === "ta" ? "tamil-hub-top" : "telugu-hub-top"} lang={L.name} />
       <SectionNav sections={[
         ...(free.length ? [{ id: "free", label: `Free (${free.length})` }] : []),
         { id: "list", label: `All ${dubs.length}` },

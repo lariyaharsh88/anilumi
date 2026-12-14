@@ -16,6 +16,7 @@ import BarChart from "@/components/viz/BarChart";
 import StackedBar from "@/components/viz/StackedBar";
 import HindiDubList, { type DubCard } from "@/components/HindiDubList";
 import LeadForm from "@/components/LeadForm";
+import JoinChannels from "@/components/JoinChannels";
 import CorrectionForm from "@/components/CorrectionForm";
 import { dbEnabled } from "@/lib/db";
 import { hindiIndexed, hindiPath } from "@/lib/hindi";
@@ -111,6 +112,7 @@ export default async function HindiDubHubHi() {
         </p>
       </PageHero>
       {dbEnabled() && <LeadForm compact lang="hi" className="card mt-4 p-4" kind="hindi" source="hindi-top-hi" title="🔔 कोई नया एनीमे आधिकारिक रूप से हिंदी में आए, उसी दिन ईमेल पाएं" button="मुझे बताएं" />}
+      <JoinChannels strip hi className="mt-3" source="hindi-hub-top-hi" />
       <SectionNav sections={[
         ...(free.length ? [{ id: "free", label: `मुफ़्त (${free.length})` }] : []),
         ...(arrivals.length ? [{ id: "new", label: "नए डब" }] : []),

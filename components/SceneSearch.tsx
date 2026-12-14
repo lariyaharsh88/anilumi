@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "@/components/Link";
 import LeadForm from "@/components/LeadForm";
+import JoinChannels from "@/components/JoinChannels";
 import { toMatches, traceError, timecode, CONFIDENT, type Match, type TraceHit } from "@/lib/scene";
 import { track } from "@/lib/track";
 
@@ -311,6 +312,8 @@ export default function SceneSearch() {
                   </li>
                 );
               })()}
+              {/* Found it: most finders then want where to watch it in India. One tap to the channels, measured as scene-top. */}
+              <li><JoinChannels strip source="scene-top" /></li>
               {state.hiddenAdult > 0 && <li className="text-xs text-muted">{state.hiddenAdult} adult-only result{state.hiddenAdult === 1 ? " was" : "s were"} hidden.</li>}
             </ol>
           ) : (

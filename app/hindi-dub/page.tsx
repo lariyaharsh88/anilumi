@@ -122,6 +122,7 @@ export default async function HindiDubHub() {
       {/* Most visitors (ChatGPT links) read the answer above and leave; the hub's main signup sits after three
           sections and got 2 signups from 1,800 visitors in Nov 2026. A compact one here, measured as hindi-top. */}
       {dbEnabled() && <LeadForm compact className="card mt-4 p-4" kind="hindi" source="hindi-top" title="🔔 Get an email the day a new anime gets an official Hindi dub" button="Notify me" />}
+      <JoinChannels strip className="mt-3" source="hindi-hub-top" />
       <SectionNav sections={[
         ...(free.length ? [{ id: "free", label: `Free (${free.length})` }] : []),
         ...(arrivals.length ? [{ id: "new", label: "New" }] : []),

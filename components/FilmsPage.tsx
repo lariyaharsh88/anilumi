@@ -96,6 +96,7 @@ export default function FilmsPage({ slug, lang }: { slug: string; lang: FilmLang
           {w?.next ? ` Next: ${w.next.t} (${w.next.year}).` : ""}
         </AnswerLead>
       )}
+      <JoinChannels strip className="mt-4" source={`films-${lang}-top`} lang={L} />
 
       <SectionNav sections={[{ id: "latest", label: "Newest film" }, { id: "list", label: `All ${films.length} in order` }, ...(w ? [{ id: "watch", label: "Where to watch" }] : []), ...(w?.seasons?.length ? [{ id: "seasons", label: "Seasons" }] : []), { id: "faq", label: "FAQ" }]} />
 

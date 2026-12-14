@@ -4,10 +4,11 @@ import { track } from "@/lib/track";
 
 /**
  * "Follow for new dubs" next to the Indian dub lists: one tap to the WhatsApp or Telegram channel (lib/site.ts),
- * no sign-up, unlike the email alert beside it. Clicks go to GA4
+ * no sign-up, unlike the email alert beside it. Three sizes: the full box, a one-line `compact` note, and a slim
+ * `strip` for the top of a page. Clicks go to GA4
  * as `channel_join` with the channel and the CTA, the same way lead forms report their `source`.
  */
-export default function JoinChannels({ source, lang = "Hindi", compact = false, className = "" }: { source: string; lang?: string; compact?: boolean; className?: string }) {
+export default function JoinChannels({ source, lang = "Hindi", compact = false, strip = false, hi = false, className = "" }: { source: string; lang?: string; compact?: boolean; strip?: boolean; hi?: boolean; className?: string }) {
   const channels = site.channels;
   const link = (c: (typeof channels)[number], cls: string) => (
     <a key={c.name} href={c.url} target="_blank" rel="noopener nofollow" className={cls} onClick={() => track("channel_join", { channel: c.name.toLowerCase(), source })}>
@@ -15,6 +16,18 @@ export default function JoinChannels({ source, lang = "Hindi", compact = false, 
     </a>
   );
 
+  // A slim row for the top of a page, under the answer: most visitors arrive from a ChatGPT link, read the first
+  // screen and leave, so the mid-page box never reaches them. `hi` writes it in Hindi (the /hi pages).
+  if (strip) {
+    return (
+      <div className={`flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-emerald-400/30 bg-emerald-400/[.06] px-3 py-2 ${className}`}>
+        <p className="text-sm font-medium text-ink">{hi ? "🔔 नए हिंदी डब, जिस दिन जुड़ें उसी दिन:" : `🔔 New ${lang} dubs the day they\u2019re added, free:`}</p>
+        <div className="flex gap-2">
+          {channels.map((c) => link(c, `rounded-lg px-3 py-1 text-sm font-semibold ${c.name === "WhatsApp" ? "bg-emerald-700 text-snow hover:bg-emerald-800" : "border border-line text-ink hover:border-violet"}`))}
+        </div>
+      </div>
+    );
+  }
   if (compact) {
     return (
       <p className={`text-xs text-muted ${className}`}>
