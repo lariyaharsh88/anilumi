@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-11",
+ "checked": "2026-12-14",
  "reviewed": null,
  "entries": [
   {
@@ -15,8 +15,13 @@
     },
     {
      "name": "Muse India (YouTube)",
-     "scope": "Season 1-2 (separate dub); Season 3 (16-26 Oct 2026, reported); The Final Season (from 27 Oct 2026, two episodes daily)",
-     "url": "https://www.animenewsnetwork.com/news/2026-11-02/attack-on-titan-the-final-season-anime-hindi-dub-streams-on-muse-india-youtube-channel/.243438"
+     "scope": "Full series, Season 1-4 (94 episodes; The Final Season finished)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL16H1PewtveOnqL8QIV9F4S9"
+    },
+    {
+     "name": "Muse Hindi Dub (YouTube)",
+     "scope": "Full series, Season 1-4 (94 episodes)",
+     "url": "https://www.youtube.com/playlist?list=PLY0pk6TxsjlM"
     }
    ],
    "sources": [
@@ -24,11 +29,13 @@
     "https://animenewsnetwork.com/news/2025-03-31/attack-on-titan-the-final-chapters-anime-hindi-dub-streams-on-anime-times/.223050",
     "https://www.animenewsnetwork.com/news/2026-03-16/hindi-tamil-telugu-dubs-of-attack-on-titan-season-1-streams-on-muse-india-youtube-channel/.235358",
     "https://animemirchi.com/?p=1579",
-    "https://www.animenewsnetwork.com/news/2026-11-02/attack-on-titan-the-final-season-anime-hindi-dub-streams-on-muse-india-youtube-channel/.243438"
+    "https://www.animenewsnetwork.com/news/2026-11-02/attack-on-titan-the-final-season-anime-hindi-dub-streams-on-muse-india-youtube-channel/.243438",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL16H1PewtveOnqL8QIV9F4S9",
+    "https://www.youtube.com/playlist?list=PLY0pk6TxsjlM"
    ],
-   "note": "Anime News Network (2 Nov 2026) confirms that Muse India's YouTube channel began the Hindi dub of The Final Season on Tuesday 27 Oct with two episodes daily, which the current entry has only as a fan-tracker report.",
+   "note": "Muse India finished the free Hindi run on YouTube: its official playlist now has all 94 episodes, through The Final Season (S4E35). Muse's separate Muse Hindi Dub channel also has the full 94-episode playlist. Anime Times (Prime Video) has all seasons in Hindi.",
    "added": "2026-11-04",
-   "checked": "2026-11-15"
+   "checked": "2026-12-14"
   },
   {
    "s": "boku-no-hero-academia",
@@ -212,13 +219,13 @@
    "platforms": [
     {
      "name": "Muse India (YouTube)",
-     "scope": "Greed Island arc onward (episodes 59-148); earlier arcs removed (reported)",
-     "url": "https://www.animenewsnetwork.com/news/2026-03-09/muse-india-streams-hindi-dub-of-hunter-x-hunter-anime-greed-island-arc/.235079"
+     "scope": "Full series (episodes 1-148)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL16zaLvhM1L_HUNI4kkyiWHi"
     },
     {
      "name": "MX Player (now free on Prime Video)",
-     "scope": "Season 1 (reported as episodes 1-50)",
-     "url": "https://animenewsindia.com/2025/05/08/amazon-mx-player-expands-anime-lineup-with-hindi-dubs-of-classroom-of-the-elite-hunter-x-hunter-kaguya-sama-and-mob-psycho-100"
+     "scope": "Seasons 1-3 as split on Prime Video (50 + 25 + 25 episodes, i.e. episodes 1-100)",
+     "url": "https://www.primevideo.com/detail/0SG03UO097Y00DEVXSDY542ZEP"
     },
     {
      "name": "Cartoon Network India",
@@ -241,9 +248,13 @@
     "https://www.youtube.com/playlist?list=PLJQGKbVYHSIE",
     "https://www.youtube.com/watch?v=AYRxom1higw",
     "https://www.youtube.com/watch?v=cPV7sEATuZs",
-    "https://www.animenewsnetwork.com/news/2026-12-14/muse-india-streams-that-time-i-got-reincarnated-as-a-slime-tears-of-the-azure-sea-film-with-hindi-/.244753"
+    "https://www.animenewsnetwork.com/news/2026-12-14/muse-india-streams-that-time-i-got-reincarnated-as-a-slime-tears-of-the-azure-sea-film-with-hindi-/.244753",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL16zaLvhM1L_HUNI4kkyiWHi",
+    "https://www.primevideo.com/detail/0SG03UO097Y00DEVXSDY542ZEP",
+    "https://www.primevideo.com/detail/0IQJ3AJMCDSZK6GWPM1PF9ZT6M",
+    "https://www.primevideo.com/detail/0KSNHEUVEA7J9D9UKXL0C6HRFF"
    ],
-   "note": "Muse's separate Muse Hindi Dub channel has been posting the Hindi dub from episode 1 daily since 1 Sep 2026 (episode 104 on 13 Dec 2026), so the early arcs are free again. From 13 Dec 2026 Muse India also streams Tamil and Telugu dubs, one episode a day (ANN).",
+   "note": "Muse India's official Hindi playlist is complete again: 148 videos starting from episode 1, so the early arcs are back. Muse's separate Muse Hindi Dub channel is also posting the series from episode 1 daily (episode 104 on 13 Dec 2026). On Prime Video (MX Player, free with ads) Seasons 1-3 (episodes 1-100) list Hindi audio. From 13 Dec 2026 Muse India also streams Tamil and Telugu dubs, one episode a day (ANN).",
    "added": "2026-11-04",
    "checked": "2026-12-14"
   },
@@ -265,8 +276,8 @@
     },
     {
      "name": "JioHotstar",
-     "scope": "Season 1-3 (reported)",
-     "url": "https://animemirchi.com/demon-slayer-in-india-hindi-tamil-telugu/"
+     "scope": "Season 1-4 (Muse Anime)",
+     "url": "https://www.hotstar.com/in/shows/demon-slayer-kimetsu-no-yaiba/1971003555"
     },
     {
      "name": "MX Player (now free on Prime Video)",
@@ -287,10 +298,13 @@
     "https://www.animenewsnetwork.com/news/2025-05-10/amazon-mx-player-adds-hindi-dubs-of-spy-family-demon-slayer-4-more-anime/.224301",
     "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/",
     "https://animemirchi.com/demon-slayer-in-india-hindi-tamil-telugu/",
-    "https://www.netflix.com/in/title/81091393"
+    "https://www.netflix.com/in/title/81091393",
+    "https://www.hotstar.com/in/shows/demon-slayer-kimetsu-no-yaiba/1971003555",
+    "https://www.primevideo.com/detail/0PBSEK6EA7U9DNVYWDZBNEHBA5"
    ],
-   "note": "Crunchyroll has Hindi for every TV season; Season 1 was the last to be added (Aug 2024). A fan tracker reports Hindi for Seasons 1-4 on Anime Times (Aug-Sep 2025) and Seasons 1-3 on JioHotstar, and that Infinity Castle Part 1 joined Crunchyroll India in Jul 2026 with Hindi; these are not confirmed by official sources.",
-   "added": "2026-11-04"
+   "note": "Crunchyroll has Hindi for every TV season; Season 1 was the last to be added (Aug 2024). JioHotstar's page lists four seasons with Hindi, Tamil and Telugu audio, and Anime Times (Prime Video) still lists Hindi (Entertainment District Arc page checked 14 Dec 2026). Netflix India lists Hindi for all five TV arcs. A fan tracker reports that Infinity Castle Part 1 joined Crunchyroll India in Jul 2026 with Hindi; not confirmed by official sources.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "nanatsu-no-taizai",
@@ -453,6 +467,11 @@
      "name": "Sony YAY!",
      "scope": "Seasons 1 and 2 (Apr-May 2025) and the Jujutsu Kaisen 0 film (Nov 2025), TV, separate dub",
      "url": "https://animenewsnetwork.com/news/2025-04-03/sony-yay-airs-jujutsu-kaisen-anime-1st-season-on-indian-tv-from-april-7/.223076"
+    },
+    {
+     "name": "Ani-One India (YouTube)",
+     "scope": "Seasons 1-2 (47 episodes: Season 1 eps 1-24, Hidden Inventory/Premature Death eps 25-29, Shibuya Incident eps 30-47), free, posted 25 Apr to 10 Jun 2026 (South Asia only)",
+     "url": "https://www.youtube.com/playlist?list=PLYlUPVVSF0TA"
     }
    ],
    "sources": [
@@ -463,10 +482,16 @@
     "https://animenewsindia.com/2026/01/24/crunchyroll-announces-winter-2026-regional-dubs-lineup/",
     "https://filmibeat.com/bollywood/ott/2026/jujutsu-kaisen-season-3-ep-4-release-time-in-hindi-heres-how-to-watch-new-episode-in-hindi-498601.html",
     "https://respawn.outlookindia.com/pop-culture/pop-culture-news/anime-hit-jujutsu-kaisen-expands-indian-streaming-footprint",
-    "https://www.mediainfoline.com/entertainment/sony-yay-brings-the-global-anime-sensation-jujutsu-kaisen-0-to-indian-television"
+    "https://www.mediainfoline.com/entertainment/sony-yay-brings-the-global-anime-sensation-jujutsu-kaisen-0-to-indian-television",
+    "https://www.youtube.com/playlist?list=PLhpMvmtHsuqJOi2FOwdAiCNJpVKnES21j",
+    "https://www.youtube.com/playlist?list=PLhpMvmtHsuqKrA0ou_9w_SkBRotqqeB0v",
+    "https://www.youtube.com/playlist?list=PLhpMvmtHsuqK0LqbMpsmx5vLhx5rtmaiM",
+    "https://www.hotstar.com/in/shows/jujutsu-kaisen/1271461634",
+    "https://www.youtube.com/playlist?list=PLYlUPVVSF0TA"
    ],
-   "note": "Crunchyroll has had its own Hindi dub since July 2023 and added Season 3 in its Winter 2026 Hindi lineup (weekly from January 2026). Sony YAY! aired a separate Hindi dub on TV from April 2025, and JioHotstar has streamed that dub for Seasons 1-2 since October 2025. A fan tracker also reports the Sony YAY! dub on Ani-One India's YouTube channel (Apr-Jun 2026); not confirmed elsewhere.",
-   "added": "2026-11-04"
+   "note": "Crunchyroll has had its own Hindi dub since July 2023 and added Season 3 in its Winter 2026 Hindi lineup (weekly from January 2026). Sony YAY! aired a separate Hindi dub on TV from April 2025, and JioHotstar has streamed that dub for Seasons 1-2 since October 2025. Ani-One India's YouTube channel has Seasons 1-2 in Hindi free in an \"All Seasons\" playlist (47 episodes, posted 25 Apr to 10 Jun 2026).",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "shigatsu-wa-kimi-no-uso",
@@ -733,13 +758,18 @@
     },
     {
      "name": "MX Player (now free on Prime Video)",
-     "scope": "Season 1",
-     "url": "https://www.animenewsnetwork.com/news/2025-05-10/amazon-mx-player-adds-hindi-dubs-of-spy-family-demon-slayer-4-more-anime/.224301"
+     "scope": "Season 1-2",
+     "url": "https://www.primevideo.com/detail/0JQYPK40U7KUUKMGZE05VSVOJV"
     },
     {
      "name": "Muse India (YouTube)",
      "scope": "Seasons 1-3 free, one episode a day from 9 May 2026 (Season 3 finished 16 Jul); Season 4 weekly on Sundays at 10:00 p.m. IST from 11 Oct 2026 (episode 76, S4E10, on 13 Dec)",
      "url": "https://www.youtube.com/watch?v=3WGeZFJQp80"
+    },
+    {
+     "name": "Anime Times (Prime Video channel)",
+     "scope": "Season 3",
+     "url": "https://www.primevideo.com/detail/0NW2K5KQAG7X8MAUFFMGJDOU3R"
     }
    ],
    "sources": [
@@ -750,7 +780,10 @@
     "https://www.youtube.com/playlist?list=PLpm1VVK4UL16i-EZjQaCvu70OTtrOLkog",
     "https://www.youtube.com/watch?v=fLsFoF423Ds",
     "https://www.youtube.com/watch?v=3VNk9Cq5QB0",
-    "https://www.youtube.com/watch?v=3WGeZFJQp80"
+    "https://www.youtube.com/watch?v=3WGeZFJQp80",
+    "https://www.primevideo.com/detail/0JQYPK40U7KUUKMGZE05VSVOJV",
+    "https://www.primevideo.com/detail/0HIHZQ0JFOBEC123N5UIZ7G0PA",
+    "https://www.primevideo.com/detail/0NW2K5KQAG7X8MAUFFMGJDOU3R"
    ],
    "note": "Muse India's official '[Hindi Dub] Re:ZERO' playlist runs from Season 1 episode 1 (9 May 2026) through Season 4; Season 4 episode 1 posted 11 Oct 2026 and episode 10 on 13 Dec 2026 (16:30 UTC). Crunchyroll has its own Hindi dub of Season 4.",
    "added": "2026-11-04",
@@ -871,21 +904,23 @@
    "s": "fairy-tail",
    "t": "Fairy Tail",
    "status": "available",
-   "confidence": "medium",
+   "confidence": "high",
    "platforms": [
     {
      "name": "Muse India (YouTube)",
-     "scope": "Season 1 onward (fan trackers list Seasons 1-8)",
-     "url": "https://animenewsindia.com/2024/12/26/muse-india-streams-fairy-tail-season-1-in-hindi-on-youtube-starting-december-26-2024/"
+     "scope": "Full series from episode 1 (329-video playlist covering all three series)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL1527GtQ-Un5MCIQ7HX8DhoH"
     }
    ],
    "sources": [
     "https://animenewsindia.com/2024/12/26/muse-india-streams-fairy-tail-season-1-in-hindi-on-youtube-starting-december-26-2024/",
     "https://www.animenewsnetwork.com/news/2024-12-31/muse-india-simulcasts-beheneko-anime-on-youtube/.219647",
-    "https://www.crunchyroll.com/series/G6DQDD3WR/fairy-tail"
+    "https://www.crunchyroll.com/series/G6DQDD3WR/fairy-tail",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL1527GtQ-Un5MCIQ7HX8DhoH"
    ],
-   "note": "Muse India began a free Hindi dub on YouTube in Dec 2024. Crunchyroll India's version has no Hindi audio.",
-   "added": "2026-11-04"
+   "note": "Muse India began a free Hindi dub on YouTube in Dec 2024; its official playlist now has 329 videos from episode 1, the whole 328-episode series. Crunchyroll India's version has no Hindi audio.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "mirai-nikki-tv",
@@ -1102,12 +1137,7 @@
     {
      "name": "JioHotstar",
      "scope": "Thousand-Year Blood War (Parts 1-4)",
-     "url": "https://animenewsindia.com/2026/08/14/bleach-thousand-year-blood-war-the-final-cour-the-calamity-now-streaming-on-jiohotstar-with-brand-new-hindi-dub/"
-    },
-    {
-     "name": "Ani-One India (YouTube)",
-     "scope": "Thousand-Year Blood War Cours 1-3 (daily from 20 Jul 2026) and Cour 4 (new dub, from 25 Jul 2026)",
-     "url": "https://animenewsindia.com/2026/07/21/anione-india-annouces-new-hindi-dub-for-bleach-thousand-year-blood-war-the-calamity-cour-4-and-dailly-streaming-of-previous-seasons-on-its-youtube-channel/"
+     "url": "https://www.hotstar.com/in/shows/bleach-thousand-year-blood-war/1971003726"
     },
     {
      "name": "MX Player (now free on Prime Video)",
@@ -1121,10 +1151,14 @@
     "https://animenewsindia.com/2026/07/21/anione-india-annouces-new-hindi-dub-for-bleach-thousand-year-blood-war-the-calamity-cour-4-and-dailly-streaming-of-previous-seasons-on-its-youtube-channel/",
     "https://www.crunchyroll.com/series/G63VGG2NY/bleach",
     "https://animemirchi.com/ani-one-india-hindi-dubbed-anime-list/",
-    "https://www.primevideo.com/detail?gti=amzn1.dv.gti.81422a5b-d642-499c-8bfa-823ba07410b2"
+    "https://www.primevideo.com/detail?gti=amzn1.dv.gti.81422a5b-d642-499c-8bfa-823ba07410b2",
+    "https://www.hotstar.com/in/shows/bleach-thousand-year-blood-war/1971003726",
+    "https://www.youtube.com/watch?v=XR2skO6HoC8",
+    "https://www.youtube.com/playlist?list=PLCtyJHQA5z_I"
    ],
-   "note": "Only Thousand-Year Blood War has Hindi: JioCinema/JioHotstar from Dec 2024, with a new dub cast for Part 4; Ani-One India's YouTube channel began streaming Cours 1-3 daily from 20 Jul 2026 and premiered its own Hindi dub of Cour 4 on 25 Jul 2026. The original 2004 series on Crunchyroll India has no Hindi audio; a fan tracker reports Ani-One has announced a Hindi dub of it (no date).",
-   "added": "2026-11-04"
+   "note": "Only Thousand-Year Blood War has a current Hindi stream: JioHotstar lists all four parts with Hindi audio, and Ani-One India's own posts say its new Hindi dub of The Calamity (Part 4) streams exclusively on JioHotstar. Ani-One India's free YouTube run of Thousand-Year Blood War is English-subtitled Japanese audio only, not Hindi. The original 2004 series has Hindi Season 1 on Amazon MX Player; Crunchyroll India's version has no Hindi audio.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "mahou-shoujo-madoka-magica",
@@ -1297,7 +1331,7 @@
    "platforms": [
     {
      "name": "Muse India (YouTube)",
-     "scope": "Phantom Blood to Diamond Is Unbreakable (Golden Wind airing per fan trackers)",
+     "scope": "Season 1 (Phantom Blood and Battle Tendency), Stardust Crusaders, Diamond Is Unbreakable and Golden Wind (all 39 episodes)",
      "url": "https://www.animenewsnetwork.com/news/2026-09-04/hindi-dub-of-jojo-bizarre-adventure-diamond-is-unbreakable-anime-streams-on-muse-india-youtube-/.241369"
     },
     {
@@ -1317,11 +1351,13 @@
     "https://www.animenewsnetwork.com/news/2025-05-10/amazon-mx-player-adds-hindi-dubs-of-spy-family-demon-slayer-4-more-anime/.224301",
     "https://www.crunchyroll.com/series/GYP8DP1MY/jojos-bizarre-adventure",
     "https://www.netflix.com/in/title/82116553",
-    "https://www.netflix.com/in/title/80179831"
+    "https://www.netflix.com/in/title/80179831",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL17iReLWpJ2f1qeiKWmvPMUF",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL15YwWH8yTyrfwj55bOmTvTT"
    ],
-   "note": "Netflix India's Steel Ball Run page lists Hindi audio (with Tamil and Telugu), which the current entry called unverified; it was added in Sep-Oct 2026, so this corrects the entry rather than reporting a November release. Netflix's earlier JoJo parts (80179831) are English and Japanese audio only.",
+   "note": "Muse India's official playlists carry the Hindi dub free from Phantom Blood through Golden Wind (the Golden Wind playlist has all 39 episodes). Netflix India's Steel Ball Run page lists Hindi audio (with Tamil and Telugu); Netflix's earlier JoJo parts (80179831) are English and Japanese audio only.",
    "added": "2026-11-04",
-   "checked": "2026-11-15"
+   "checked": "2026-12-14"
   },
   {
    "s": "high-school-of-the-dead",
@@ -1548,16 +1584,18 @@
     },
     {
      "name": "Ani-One India (YouTube)",
-     "scope": "",
-     "url": "https://www.animenewsnetwork.com/news/2026-05-30/ani-one-india-streams-overlord-anime-hindi-dub/.237960"
+     "scope": "Seasons 1-4 (52 episodes), free, posted 27 May to 19 Jul 2026 (South Asia only)",
+     "url": "https://www.youtube.com/playlist?list=PLYL_xVf-h4wA"
     }
    ],
    "sources": [
     "https://www.crunchyroll.com/series/G69PZ5PDY/overlord",
-    "https://www.animenewsnetwork.com/news/2026-05-30/ani-one-india-streams-overlord-anime-hindi-dub/.237960"
+    "https://www.animenewsnetwork.com/news/2026-05-30/ani-one-india-streams-overlord-anime-hindi-dub/.237960",
+    "https://www.youtube.com/playlist?list=PLYL_xVf-h4wA"
    ],
-   "note": "Crunchyroll's series page lists Hindi; Ani-One India streams a Hindi dub on YouTube from May 2026. Fan trackers also list Anime Times.",
-   "added": "2026-11-04"
+   "note": "Crunchyroll's India series page lists Hindi (season list confirms Seasons 1 and 2). Ani-One India's YouTube channel has all four seasons in Hindi free in an \"All Seasons\" playlist (52 episodes, posted 27 May to 19 Jul 2026). Fan trackers also list Anime Times.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "kyoukai-no-kanata",
@@ -1577,15 +1615,23 @@
     {
      "name": "Muse India (YouTube)",
      "scope": "Season 1",
-     "url": "https://www.animenewsnetwork.com/news/2024-11-26/muse-india-streams-hindi-dub-of-tokyo-revengers-anime/.218259"
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL16O9kFPHnb5CLsN2YEpVfRE"
+    },
+    {
+     "name": "Muse Hindi Dub (YouTube)",
+     "scope": "Season 1 (24 episodes)",
+     "url": "https://www.youtube.com/playlist?list=PLEethgSC_5-4"
     }
    ],
    "sources": [
     "https://www.animenewsnetwork.com/news/2024-11-26/muse-india-streams-hindi-dub-of-tokyo-revengers-anime/.218259",
-    "https://www.crunchyroll.com/series/G3KHEVMN1/tokyo-revengers"
+    "https://www.crunchyroll.com/series/G3KHEVMN1/tokyo-revengers",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL16O9kFPHnb5CLsN2YEpVfRE",
+    "https://www.youtube.com/playlist?list=PLEethgSC_5-4"
    ],
-   "note": "Muse India streams the Hindi dub on YouTube; fan trackers also list it on JioHotstar. Crunchyroll India's version has no Hindi audio.",
-   "added": "2026-11-04"
+   "note": "Muse streams the Hindi dub of Season 1 free on YouTube, on both Muse India and its Muse Hindi Dub channel (24 episodes each); fan trackers also list it on JioHotstar. Crunchyroll India's version has no Hindi audio.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "hellsing-ultimate",
@@ -1647,8 +1693,13 @@
     },
     {
      "name": "Muse Hindi Dub (YouTube)",
-     "scope": "Season 1 (from 29 May 2026)",
-     "url": "https://www.animenewsnetwork.com/news/2026-05-29/muse-asia-launches-new-muse-hindi-dub-youtube-channel/.237931"
+     "scope": "Season 1-2 (37 episodes) and the CODE: White film",
+     "url": "https://www.youtube.com/playlist?list=PL58yVIn3OxOHznaGPnca9czV3cjAj-gWf"
+    },
+    {
+     "name": "Muse India (YouTube)",
+     "scope": "Season 1-3 (50 episodes)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL17_2kh-QgKo3v11TxXLePn-"
     },
     {
      "name": "MX Player (now free on Prime Video)",
@@ -1668,10 +1719,13 @@
     "https://www.animenewsnetwork.com/news/2024-12-01/spy-family-code-white-anime-film-streams-on-youtube-with-hindi-dub/.218454",
     "https://www.animenewsnetwork.com/news/2025-05-10/amazon-mx-player-adds-hindi-dubs-of-spy-family-demon-slayer-4-more-anime/.224301",
     "https://www.animenewsnetwork.com/news/2026-05-29/muse-asia-launches-new-muse-hindi-dub-youtube-channel/.237931",
-    "https://www.netflix.com/in/title/81511410"
+    "https://www.netflix.com/in/title/81511410",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL17_2kh-QgKo3v11TxXLePn-",
+    "https://www.youtube.com/playlist?list=PL58yVIn3OxOHznaGPnca9czV3cjAj-gWf"
    ],
-   "note": "Crunchyroll has its own Hindi dub (Seasons 1-3). Muse's separate Hindi dub of Seasons 1-2 is on Amazon MX Player (and was earlier on Anime Times); since 29 May 2026 Season 1 streams free on Muse's new \"Muse Hindi Dub\" YouTube channel. Muse's Code: White film streamed on YouTube for a limited time in Dec 2024. A fan tracker also lists Season 3 in Hindi on Anime Times (27 May 2026), not confirmed elsewhere.",
-   "added": "2026-11-04"
+   "note": "Crunchyroll has its own Hindi dub (Seasons 1-3). Muse's Hindi dub is on Amazon MX Player (Seasons 1-2) and free on YouTube: Muse India's official playlist runs through Season 3 episode 13, and the Muse Hindi Dub channel has Seasons 1-2 plus the CODE: White film. Netflix India has Season 3 and the CODE: White film with Hindi audio.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "zankyou-no-terror",
@@ -1683,20 +1737,17 @@
      "name": "Anime Times (Prime Video channel)",
      "scope": "Full series (Hindi from 18 Feb 2026, reported)",
      "url": "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/"
-    },
-    {
-     "name": "Apple TV",
-     "scope": "Hindi audio listed (India)",
-     "url": "https://tv.apple.com/in/show/terror-in-resonance/umc.cmc.4b7529dn7xiszeomem4d45v4l"
     }
    ],
    "sources": [
     "https://www.crunchyroll.com/series/G675W00MR/terror-in-resonance",
     "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/",
-    "https://tv.apple.com/in/show/terror-in-resonance/umc.cmc.4b7529dn7xiszeomem4d45v4l"
+    "https://tv.apple.com/in/show/terror-in-resonance/umc.cmc.4b7529dn7xiszeomem4d45v4l",
+    "https://www.primevideo.com/detail/0NWAR21D15NE6R35PK5SA1YW7H"
    ],
-   "note": "Apple TV India lists Hindi audio, and a fan tracker lists the Hindi dub on Anime Times (Prime Video) from 18 Feb 2026; no official Anime Times announcement was found. Crunchyroll India streams it without Hindi.",
-   "added": "2026-11-09"
+   "note": "Prime Video India's page lists Hindi audio (all 11 episodes), and a fan tracker places the Hindi dub on Anime Times from 18 Feb 2026; no official Anime Times announcement was found. Apple TV India now lists Japanese audio only. Crunchyroll India streams it without Hindi.",
+   "added": "2026-11-09",
+   "checked": "2026-12-14"
   },
   {
    "s": "the-disappearance-of-haruhi-suzumiya",
@@ -2068,13 +2119,22 @@
   {
    "s": "ghost-in-the-shell-2015",
    "t": "Ghost in the Shell: The New Movie",
-   "status": "none_found",
-   "confidence": "low",
-   "platforms": [],
-   "sources": [
-    "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/"
+   "status": "available",
+   "confidence": "high",
+   "platforms": [
+    {
+     "name": "Anime Times (Prime Video channel)",
+     "scope": "Film (2015); Hindi audio track",
+     "url": "https://www.primevideo.com/detail/0FJ50FR61GTG5S46CD9GWTY1RC"
+    }
    ],
-   "note": "Fan trackers list a Hindi dub on Anime Times (Prime Video) from Sept 2025, but no official source was found."
+   "sources": [
+    "https://animemirchi.com/anime-times-hindi-dubbed-anime-list/",
+    "https://www.primevideo.com/detail/0FJ50FR61GTG5S46CD9GWTY1RC"
+   ],
+   "note": "Prime Video's India page for the film (checked 14 Dec 2026) lists Hindi audio alongside English and Japanese, available with Prime Video or an Anime Times subscription. A fan tracker dates the Hindi dub to 22 Sept 2025.",
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
   },
   {
    "s": "ghost-in-the-shell-stand-alone-complex",
@@ -2124,7 +2184,7 @@
   {
    "s": "relife",
    "t": "ReLIFE",
-   "status": "available",
+   "status": "past_broadcast",
    "confidence": "high",
    "platforms": [
     {
@@ -2136,8 +2196,9 @@
    "sources": [
     "https://www.animenewsnetwork.com/news/2023-03-03/crunchyroll-adds-hindi-dubs-for-the-ancient-magus-bride-a-couple-of-cuckoos-relife-anime/.195551"
    ],
-   "note": "Crunchyroll added a Hindi dub in March 2023.",
-   "added": "2026-11-04"
+   "note": "Crunchyroll added a Hindi dub in March 2023, but on 14 Dec 2026 Crunchyroll India's ReLIFE page says the show's videos aren't available (audio listed as Japanese and English only). No other legal Hindi source was found.",
+   "added": "2026-11-04",
+   "checked": "2026-12-14"
   },
   {
    "s": "jibaku-shounen-hanako-kun",
@@ -2340,17 +2401,19 @@
     },
     {
      "name": "Muse India (YouTube)",
-     "scope": "Season 1 (from Nov 2024)",
-     "url": "https://animenewsnetwork.com/news/2024-11-18/dan-da-dan-anime-hindi-dub-streams-on-muse-india/.217965"
+     "scope": "Season 1-2 (24 episodes)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL15vn9lYeQzIKfx08vAzF6KY"
     }
    ],
    "sources": [
     "https://animenewsindia.com/2024/10/18/muse-asia-announces-the-hindi-dub-premiere-date-for-dandadan-on-ott-platforms-updated",
     "https://www.animenewsnetwork.com/news/2024-10-27/dan-da-dan-tying-the-knot-with-an-amagami-sister-anime-hindi-dubs-stream-on-crunchyroll/.217207",
-    "https://animenewsnetwork.com/news/2024-11-18/dan-da-dan-anime-hindi-dub-streams-on-muse-india/.217965"
+    "https://animenewsnetwork.com/news/2024-11-18/dan-da-dan-anime-hindi-dub-streams-on-muse-india/.217965",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL15vn9lYeQzIKfx08vAzF6KY"
    ],
-   "note": "Muse's Hindi dub of Season 1 premiered on Anime Times (Prime Video) and Crunchyroll in Oct 2024, and on Muse India YouTube in Nov 2024. Fan trackers report Season 2 in Hindi on Anime Times and Crunchyroll from Jul 2025, not confirmed by official sources.",
-   "added": "2026-11-09"
+   "note": "Muse's Hindi dub of Season 1 premiered on Anime Times (Prime Video) and Crunchyroll in Oct 2024, and on Muse India YouTube in Nov 2024; Muse India's official playlist now has all 24 episodes of Seasons 1-2. Fan trackers report Season 2 in Hindi on Anime Times and Crunchyroll from Jul 2025, not confirmed by official sources.",
+   "added": "2026-11-09",
+   "checked": "2026-12-14"
   },
   {
    "s": "kaijuu-8-gou",
@@ -2387,16 +2450,25 @@
      "name": "Zee Café",
      "scope": "TV broadcast (from 28 Jul 2025)",
      "url": "https://animenewsindia.com/2025/07/21/zee-cafe-teases-the-indian-television-premiere-of-blue-lock-anime-series-on-its-network"
+    },
+    {
+     "name": "Ani-One India (YouTube)",
+     "scope": "Seasons 1-2 (38 episodes: Season 1 eps 1-24, Blue Lock vs. U-20 Japan eps 25-38), free, posted 16 Jun to 24 Jul 2026 (South Asia only)",
+     "url": "https://www.youtube.com/playlist?list=PLWl_J02rdcW0"
     }
    ],
    "sources": [
     "https://animenewsnetwork.com/news/2024-05-17/crunchyroll-adds-hindi-tamil-telugu-dubs-of-dr-stone-haikyu-bluelock-more-anime-in-may-june/.210906",
     "https://animenewsindia.com/2024/05/17/crunchyroll-announces-exciting-summer-2024-regional-dubs-lineup-for-may-june",
     "https://www.animenewsnetwork.com/news/2025-07-26/zee-cafe-airs-blue-lock-anime-on-indian-television/.227044",
-    "https://animenewsindia.com/2025/07/21/zee-cafe-teases-the-indian-television-premiere-of-blue-lock-anime-series-on-its-network"
+    "https://animenewsindia.com/2025/07/21/zee-cafe-teases-the-indian-television-premiere-of-blue-lock-anime-series-on-its-network",
+    "https://www.youtube.com/playlist?list=PLhpMvmtHsuqLAnGK-a9QsXamBuwWjPsmc",
+    "https://www.youtube.com/playlist?list=PLHKe1CkrzPXQ",
+    "https://www.youtube.com/playlist?list=PLWl_J02rdcW0"
    ],
-   "note": "Crunchyroll added Hindi, Tamil and Telugu dubs of Season 1 on 12 Jun 2024. Zee Café began airing a Hindi dub on TV on 28 Jul 2025 (weekdays, 6 pm IST).",
-   "added": "2026-11-09"
+   "note": "Crunchyroll added Hindi, Tamil and Telugu dubs of Season 1 on 12 Jun 2024. Zee Café began airing a Hindi dub on TV on 28 Jul 2025 (weekdays, 6 pm IST). Ani-One India's YouTube channel has both seasons in Hindi free in an \"All Seasons\" playlist (38 episodes, posted 16 Jun to 24 Jul 2026).",
+   "added": "2026-11-09",
+   "checked": "2026-12-14"
   },
   {
    "s": "mashle",
@@ -2507,7 +2579,12 @@
     {
      "name": "Muse India (YouTube)",
      "scope": "Season 1 (Jul-Aug 2024), OVA and Season 2 (Oct 2024), reported",
-     "url": "https://animemirchi.com/muse-india-hindi-dubbed-anime-list/"
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL17_GoSaunqB9MFvvES607w7"
+    },
+    {
+     "name": "Muse Hindi Dub (YouTube)",
+     "scope": "Season 1 and Season 2 (49 episodes)",
+     "url": "https://www.youtube.com/playlist?list=PL58yVIn3OxOH020RpC9k6-mDDnkr3jFYG"
     },
     {
      "name": "JioHotstar",
@@ -2521,10 +2598,14 @@
     "https://animemirchi.com/complete-crunchyroll-hindi-dubbed-anime-list/",
     "https://www.livechart.me/anime/11115/streams",
     "https://animemirchi.com/muse-india-hindi-dubbed-anime-list/",
-    "https://animemirchi.com/hindi-dubbed-anime-on-jiohotstar/"
+    "https://animemirchi.com/hindi-dubbed-anime-on-jiohotstar/",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL17_GoSaunqB9MFvvES607w7",
+    "https://www.youtube.com/playlist?list=PL58yVIn3OxOH020RpC9k6-mDDnkr3jFYG",
+    "https://www.hotstar.com/in/shows/mushoku-tensei-jobless-reincarnation/1971003678"
    ],
-   "note": "Crunchyroll added Hindi for Season 1 and Season 2 on 23 Aug 2024 and streams Season 3 in Hindi from 30 Aug 2026; a fan tracker dates Season 2 Part 2 Hindi to 18 Aug 2026. The same Muse dub is reported on Muse India YouTube (2024) and on JioCinema, now JioHotstar (Season 1, May 2024).",
-   "added": "2026-11-09"
+   "note": "Crunchyroll added Hindi for Season 1 and Season 2 on 23 Aug 2024 and streams Season 3 in Hindi from 30 Aug 2026; a fan tracker dates Season 2 Part 2 Hindi to 18 Aug 2026. Muse's dub of Seasons 1-2 is free on Muse India and Muse Hindi Dub YouTube playlists, and JioHotstar lists Season 1 (Muse Anime).",
+   "added": "2026-11-09",
+   "checked": "2026-12-14"
   },
   {
    "s": "masamune-kun-no-revenge",
@@ -2592,7 +2673,7 @@
    "platforms": [
     {
      "name": "Crunchyroll",
-     "scope": "Season 1 (from 4 Aug 2023); Season 2, Kyoto Disturbance (from 25 Oct 2024, reported)",
+     "scope": "Season 1 (from 4 Aug 2023); Season 2, Kyoto Disturbance",
      "url": "https://www.crunchyroll.com/series/G0XHWM1NK"
     }
    ],
@@ -2600,10 +2681,12 @@
     "https://www.animenewsnetwork.com/news/2023-08-05/crunchyroll-adds-hindi-dubs-for-new-rurouni-kenshin-reign-of-the-seven-spellblades-anime/.200989",
     "https://animemirchi.com/complete-crunchyroll-hindi-dubbed-anime-list/",
     "https://www.livechart.me/anime/10958/streams",
-    "https://www.livechart.me/anime/12458/streams"
+    "https://www.livechart.me/anime/12458/streams",
+    "https://www.crunchyroll.com/series/G0XHWM1NK/rurouni-kenshin-2023"
    ],
-   "note": "Crunchyroll began streaming a Hindi dub of the 2023 series on 4 Aug 2023; a fan tracker and LiveChart list Hindi for Season 2 (Kyoto Disturbance) from 25 Oct 2024. The 1996 series has no Hindi dub.",
-   "added": "2026-11-09"
+   "note": "Crunchyroll began streaming a Hindi dub of the 2023 series on 4 Aug 2023; its season list (checked 14 Dec 2026) has Hindi versions of both Season 1 and Season 2 (Kyoto Disturbance). The 1996 series has no Hindi dub.",
+   "added": "2026-11-09",
+   "checked": "2026-12-14"
   },
   {
    "s": "btooom",
@@ -3469,7 +3552,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Seasons 1-2",
      "url": "https://www.netflix.com/in/title/81564905"
     }
    ],
@@ -3477,7 +3560,8 @@
     "https://www.netflix.com/in/title/81564905"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "ao-no-hako",
@@ -3487,7 +3571,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Seasons 1-2",
      "url": "https://www.netflix.com/in/title/81663323"
     }
    ],
@@ -3495,7 +3579,8 @@
     "https://www.netflix.com/in/title/81663323"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "sakamoto-days",
@@ -3505,7 +3590,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Season 1",
      "url": "https://www.netflix.com/in/title/81663325"
     }
    ],
@@ -3513,7 +3598,8 @@
     "https://www.netflix.com/in/title/81663325"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "hikaru-ga-shinda-natsu",
@@ -3523,7 +3609,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Season 1 (12 episodes)",
      "url": "https://www.netflix.com/in/title/81948057"
     }
    ],
@@ -3531,7 +3617,8 @@
     "https://www.netflix.com/in/title/81948057"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "tongari-boushi-no-atelier",
@@ -3541,7 +3628,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Season 1 (13 episodes, 2026)",
      "url": "https://www.netflix.com/in/title/82741721"
     }
    ],
@@ -3549,7 +3636,8 @@
     "https://www.netflix.com/in/title/82741721"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "daemons-of-the-shadow-realm",
@@ -3559,7 +3647,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Season 1 (24 episodes)",
      "url": "https://www.netflix.com/in/title/82719204"
     }
    ],
@@ -3567,7 +3655,8 @@
     "https://www.netflix.com/in/title/82719204"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "garouden-the-way-of-the-lone-wolf",
@@ -3577,7 +3666,7 @@
    "platforms": [
     {
      "name": "Netflix",
-     "scope": "",
+     "scope": "Season 1 (8 episodes)",
      "url": "https://www.netflix.com/in/title/81215625"
     }
    ],
@@ -3585,7 +3674,8 @@
     "https://www.netflix.com/in/title/81215625"
    ],
    "note": "Netflix India lists Hindi audio.",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "suki-demo-kirai-na-ama-no-jaku",
@@ -3761,13 +3851,20 @@
      "name": "Apple TV",
      "scope": "Streams via Prime Video",
      "url": "https://tv.apple.com/in/show/the-god-of-high-school/umc.cmc.5levwyoopy9yewzr8xw0jxdlm"
+    },
+    {
+     "name": "Muse India (YouTube)",
+     "scope": "Season 1 (all 13 episodes), free, one a day at 8:30 p.m. IST from 20 Sep to 2 Oct 2026 (India only)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL14U47Nk3lfKGG1dM4TZj4KO"
     }
    ],
    "sources": [
-    "https://tv.apple.com/in/show/the-god-of-high-school/umc.cmc.5levwyoopy9yewzr8xw0jxdlm"
+    "https://tv.apple.com/in/show/the-god-of-high-school/umc.cmc.5levwyoopy9yewzr8xw0jxdlm",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL14U47Nk3lfKGG1dM4TZj4KO"
    ],
-   "note": "Apple TV India lists Hindi audio (streams there via Prime Video).",
-   "added": "2026-11-12"
+   "note": "Apple TV India lists Hindi audio (streams there via Prime Video). Muse India's YouTube channel posted all 13 Hindi episodes free, one a day from 20 Sep to 2 Oct 2026 (playlist still up 14 Dec 2026).",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "mairimashita-iruma-kun",
@@ -3832,19 +3929,16 @@
      "name": "Crunchyroll",
      "scope": "Seasons 1-3 (June-Aug 2026)",
      "url": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/crunchyroll-expands-hindi-tamil-and-telugu-anime-dubs-in-india"
-    },
-    {
-     "name": "Apple TV",
-     "scope": "Streams via Prime Video",
-     "url": "https://tv.apple.com/in/show/arifureta-from-commonplace-to-worlds-strongest/umc.cmc.5fiqwt7ebnzuiqrn10nnec5mq"
     }
    ],
    "sources": [
     "https://respawn.outlookindia.com/pop-culture/pop-culture-news/crunchyroll-expands-hindi-tamil-and-telugu-anime-dubs-in-india",
-    "https://tv.apple.com/in/show/arifureta-from-commonplace-to-worlds-strongest/umc.cmc.5fiqwt7ebnzuiqrn10nnec5mq"
+    "https://tv.apple.com/in/show/arifureta-from-commonplace-to-worlds-strongest/umc.cmc.5fiqwt7ebnzuiqrn10nnec5mq",
+    "https://www.crunchyroll.com/series/G4PH0WXD1/arifureta-from-commonplace-to-worlds-strongest"
    ],
-   "note": "Crunchyroll rolled out Hindi for Seasons 1-3 in summer 2026; Apple TV India also lists Hindi audio.",
-   "added": "2026-11-12"
+   "note": "Crunchyroll rolled out Hindi for Seasons 1-3 in summer 2026 and its India series page lists Hindi (checked 14 Dec 2026). Apple TV India no longer lists Hindi audio.",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "otomege-sekai-wa-mob-ni-kibishii-sekai-desu",
@@ -3880,19 +3974,16 @@
      "name": "Crunchyroll",
      "scope": "From Feb 2024",
      "url": "https://www.animenewsnetwork.com/news/2024-01-29/tower-of-god-gets-hindi-dub-the-ancient-magus-bride-spy-x-family-more-anime-get-tamil-telugu-dubs/.206974"
-    },
-    {
-     "name": "Apple TV",
-     "scope": "Streams via Prime Video",
-     "url": "https://tv.apple.com/in/show/the-daily-life-of-the-immortal-king/umc.cmc.5yw3schkot1vpg8d0i3y4enkd"
     }
    ],
    "sources": [
     "https://www.animenewsnetwork.com/news/2024-01-29/tower-of-god-gets-hindi-dub-the-ancient-magus-bride-spy-x-family-more-anime-get-tamil-telugu-dubs/.206974",
-    "https://tv.apple.com/in/show/the-daily-life-of-the-immortal-king/umc.cmc.5yw3schkot1vpg8d0i3y4enkd"
+    "https://tv.apple.com/in/show/the-daily-life-of-the-immortal-king/umc.cmc.5yw3schkot1vpg8d0i3y4enkd",
+    "https://www.crunchyroll.com/series/GZJH3DJ8E/the-daily-life-of-the-immortal-king"
    ],
-   "note": "Crunchyroll added a Hindi dub in Feb 2024; Apple TV India also lists Hindi audio.",
-   "added": "2026-11-12"
+   "note": "Crunchyroll added a Hindi dub in Feb 2024 and its India series page still lists Hindi (checked 14 Dec 2026). Apple TV India no longer lists Hindi audio.",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "tower-of-god",
@@ -4018,16 +4109,18 @@
    "confidence": "high",
    "platforms": [
     {
-     "name": "Apple TV",
-     "scope": "Streams via Prime Video",
-     "url": "https://tv.apple.com/in/show/a-couple-of-cuckoos/umc.cmc.4efoqa5mq3peltvlq41m2opev"
+     "name": "Crunchyroll",
+     "scope": "Seasons 1-2",
+     "url": "https://www.crunchyroll.com/series/GXJHM39MP/a-couple-of-cuckoos"
     }
    ],
    "sources": [
-    "https://tv.apple.com/in/show/a-couple-of-cuckoos/umc.cmc.4efoqa5mq3peltvlq41m2opev"
+    "https://tv.apple.com/in/show/a-couple-of-cuckoos/umc.cmc.4efoqa5mq3peltvlq41m2opev",
+    "https://www.crunchyroll.com/series/GXJHM39MP/a-couple-of-cuckoos"
    ],
-   "note": "Apple TV India lists Hindi, Tamil and Telugu audio (streams there via Prime Video).",
-   "added": "2026-11-12"
+   "note": "Crunchyroll India's season list has Hindi (and Tamil, Telugu) versions of both seasons (checked 14 Dec 2026). Apple TV India no longer lists Hindi audio.",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "ansatsusha-de-aru-ore-no-status-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-no-da-ga",
@@ -4103,16 +4196,18 @@
    "confidence": "high",
    "platforms": [
     {
-     "name": "Apple TV",
-     "scope": "Streams via Prime Video",
-     "url": "https://tv.apple.com/in/show/viral-hit/umc.cmc.317di55j4rdzgfyye0n9n7inw"
+     "name": "Crunchyroll",
+     "scope": "Season 1",
+     "url": "https://www.crunchyroll.com/series/GJ0H7QGME/viral-hit"
     }
    ],
    "sources": [
-    "https://tv.apple.com/in/show/viral-hit/umc.cmc.317di55j4rdzgfyye0n9n7inw"
+    "https://tv.apple.com/in/show/viral-hit/umc.cmc.317di55j4rdzgfyye0n9n7inw",
+    "https://www.crunchyroll.com/series/GJ0H7QGME/viral-hit"
    ],
-   "note": "Apple TV India lists Hindi audio (streams there via Prime Video).",
-   "added": "2026-11-12"
+   "note": "Crunchyroll India's series page lists Hindi audio (checked 14 Dec 2026). Apple TV India no longer lists Hindi audio.",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "maou-sama-retry",
@@ -4175,16 +4270,18 @@
    "confidence": "high",
    "platforms": [
     {
-     "name": "Apple TV",
-     "scope": "Streams via Prime Video",
-     "url": "https://tv.apple.com/in/show/the-angel-next-door-spoils-me-rotten/umc.cmc.8fq3maudp8qhbym1oyxte2ce"
+     "name": "Crunchyroll",
+     "scope": "Seasons 1-2",
+     "url": "https://www.crunchyroll.com/series/G9VHN91DJ/the-angel-next-door-spoils-me-rotten"
     }
    ],
    "sources": [
-    "https://tv.apple.com/in/show/the-angel-next-door-spoils-me-rotten/umc.cmc.8fq3maudp8qhbym1oyxte2ce"
+    "https://tv.apple.com/in/show/the-angel-next-door-spoils-me-rotten/umc.cmc.8fq3maudp8qhbym1oyxte2ce",
+    "https://www.crunchyroll.com/series/G9VHN91DJ/the-angel-next-door-spoils-me-rotten"
    ],
-   "note": "Apple TV India lists Hindi audio (streams there via Prime Video).",
-   "added": "2026-11-12"
+   "note": "Crunchyroll India's season list has Hindi versions of Season 1 and Season 2 (checked 14 Dec 2026). Apple TV India no longer lists Hindi audio.",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "amagami-san-chi-no-enmusubi",
@@ -4388,8 +4485,8 @@
    "platforms": [
     {
      "name": "Muse India (YouTube)",
-     "scope": "Weekly from Apr 2026",
-     "url": "https://www.animenewsnetwork.com/news/2026-04-13/muse-india-streams-cells-at-work-anime-hindi-dub-on-youtube/.236322"
+     "scope": "Season 1 (13 episodes + OAD), free, weekly from 12 Apr to 12 Jul 2026; the playlist's other 21 videos are unavailable (14 Dec 2026)",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL16zEKukO8H0beDxcxhBu9X-"
     },
     {
      "name": "Anime Times (Prime Video channel)",
@@ -4398,38 +4495,44 @@
     },
     {
      "name": "JioHotstar",
-     "scope": "",
-     "url": "https://www.animenewsnetwork.com/news/2026-04-13/muse-india-streams-cells-at-work-anime-hindi-dub-on-youtube/.236322"
+     "scope": "Seasons 1-2 (Hindi and Japanese)",
+     "url": "https://www.hotstar.com/in/shows/cells-at-work/1971003431"
     }
    ],
    "sources": [
-    "https://www.animenewsnetwork.com/news/2026-04-13/muse-india-streams-cells-at-work-anime-hindi-dub-on-youtube/.236322"
+    "https://www.animenewsnetwork.com/news/2026-04-13/muse-india-streams-cells-at-work-anime-hindi-dub-on-youtube/.236322",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL16zEKukO8H0beDxcxhBu9X-",
+    "https://www.hotstar.com/in/shows/cells-at-work/1971003431"
    ],
-   "note": "ANN reports Muse's Hindi dub streaming free on Muse India YouTube and also on Anime Times and JioHotstar. Netflix India's version has no Hindi.",
-   "added": "2026-11-12"
+   "note": "Muse India's Hindi playlist has Season 1 and the OAD free (12 Apr to 12 Jul 2026); 21 more videos in it are unavailable. JioHotstar's title page lists Seasons 1-2 in Hindi. ANN also reported Anime Times (not re-checked). Netflix India's version has no Hindi.",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu",
    "t": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
    "status": "available",
-   "confidence": "medium",
+   "confidence": "high",
    "platforms": [
     {
      "name": "JioHotstar",
-     "scope": "Seasons 1-2",
-     "url": "https://animenewsnetwork.com/news/2026-05-01/jiohotstar-streams-bofuri-season-1-season-2-in-hindi/.236995"
+     "scope": "Seasons 1-2 (Hindi and Japanese)",
+     "url": "https://www.hotstar.com/in/shows/bofuri-i-hate-getting-hurt-so-i-put-all-my-skill-points-into-defense/1971003447"
     },
     {
      "name": "Muse India (YouTube)",
-     "scope": "From Dec 2025",
-     "url": "https://animenewsnetwork.com/news/2026-05-01/jiohotstar-streams-bofuri-season-1-season-2-in-hindi/.236995"
+     "scope": "Seasons 1-2 (24 episodes), free, weekly from 13 Dec 2025 to 23 May 2026",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL15ShgULlNCYDVlDCthHcEj5"
     }
    ],
    "sources": [
-    "https://animenewsnetwork.com/news/2026-05-01/jiohotstar-streams-bofuri-season-1-season-2-in-hindi/.236995"
+    "https://animenewsnetwork.com/news/2026-05-01/jiohotstar-streams-bofuri-season-1-season-2-in-hindi/.236995",
+    "https://www.hotstar.com/in/shows/bofuri-i-hate-getting-hurt-so-i-put-all-my-skill-points-into-defense/1971003447",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL15ShgULlNCYDVlDCthHcEj5"
    ],
-   "note": "ANN reports JioHotstar streaming both seasons in Hindi, with Muse India's YouTube channel streaming the dub from Dec 2025.",
-   "added": "2026-11-12"
+   "note": "JioHotstar's title page lists both seasons in Hindi; Muse India's YouTube playlist has all 24 Hindi episodes of Seasons 1-2 free (13 Dec 2025 to 23 May 2026).",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "tsuki-ga-michibiku-isekai-douchuu",
@@ -4471,7 +4574,7 @@
    "s": "tensei-shitara-dai-nana-ouji-dattanode-kimamani-majutsu-wo-kiwamemasu",
    "t": "I Was Reincarnated as the 7th Prince So I Can Take My Time Perfecting My Magical Ability",
    "status": "available",
-   "confidence": "medium",
+   "confidence": "high",
    "platforms": [
     {
      "name": "Crunchyroll",
@@ -4480,16 +4583,19 @@
     },
     {
      "name": "Muse India (YouTube)",
-     "scope": "Weekly from Dec 2025",
-     "url": "https://www.animenewsnetwork.com/news/2025-12-13/hindi-dub-of-i-was-reincarnated-as-the-7th-prince-anime-streams-on-youtube/.232048"
+     "scope": "Seasons 1-2 (24 episodes), free, weekly from 5 Dec 2025 to 15 May 2026",
+     "url": "https://www.youtube.com/playlist?list=PLpm1VVK4UL175QMJkQvNh72FgpTWIqhK0"
     }
    ],
    "sources": [
     "https://www.animenewsnetwork.com/news/2024-04-28/a-salad-bowl-of-eccentrics-wind-breaker-a-condition-called-love-anime-hindi-dubs-stream-on-/.210245",
-    "https://www.animenewsnetwork.com/news/2025-12-13/hindi-dub-of-i-was-reincarnated-as-the-7th-prince-anime-streams-on-youtube/.232048"
+    "https://www.animenewsnetwork.com/news/2025-12-13/hindi-dub-of-i-was-reincarnated-as-the-7th-prince-anime-streams-on-youtube/.232048",
+    "https://www.youtube.com/playlist?list=PLpm1VVK4UL175QMJkQvNh72FgpTWIqhK0",
+    "https://www.crunchyroll.com/series/GJ0H7QG4E/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability"
    ],
-   "note": "Crunchyroll added a Hindi dub in April 2024; Muse India streams a Hindi dub free on YouTube from Dec 2025.",
-   "added": "2026-11-12"
+   "note": "Crunchyroll added a Hindi dub in April 2024 and its India series page still lists Hindi; Muse India's YouTube playlist has all 24 Hindi episodes of Seasons 1-2 free (5 Dec 2025 to 15 May 2026).",
+   "added": "2026-11-12",
+   "checked": "2026-12-14"
   },
   {
    "s": "doraemon-2005",
@@ -4499,7 +4605,7 @@
    "platforms": [
     {
      "name": "JioHotstar",
-     "scope": "Season 17 (52 episodes)",
+     "scope": "Seasons 17 and 18",
      "url": "https://www.hotstar.com/in/shows/doraemon/1260021004"
     },
     {
@@ -4513,9 +4619,9 @@
     "https://www.mediainfoline.com/daily-soap/disney-channel-india-marks-doraemons-birthday-with-special-week-long-celebrations",
     "https://www.animenewsnetwork.com/news/2020-12-13/disney-channel-in-india-hosts-i-love-doraemon-christmas-special/.167386"
    ],
-   "note": "JioHotstar's own title page (checked 17 Nov 2026) lists the series' season 17, 52 episodes, in Hindi, Tamil and Telugu. On TV, Disney Channel India airs the Hindi dub and its films (last reported in September 2025); Hungama TV first aired it in India from May 2005.",
+   "note": "JioHotstar's own title page (checked 14 Dec 2026) lists two seasons, 17 and 18, in Hindi, Tamil and Telugu. On TV, Disney Channel India airs the Hindi dub and its films (last reported in September 2025); Hungama TV first aired it in India from May 2005.",
    "added": "2026-11-17",
-   "checked": "2026-11-20"
+   "checked": "2026-12-14"
   },
   {
    "s": "temppal-item-no-chikara",
@@ -4620,7 +4726,7 @@
    "platforms": [
     {
      "name": "Prime Video",
-     "scope": "Season 1, weekly on Fridays from 6 Nov 2026 (episodes 1-2 on 6 Nov, episode 4 on 20 Nov)",
+     "scope": "Season 1, weekly on Fridays from 6 Nov 2026 (episodes 1-2 on 6 Nov; 7 episodes up by 14 Dec)",
      "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW"
     }
    ],
@@ -4630,7 +4736,7 @@
    ],
    "note": "Prime Video original anime by Reki Kawahara (Sword Art Online). The Prime Video title page lists Hindi audio and subtitles; Anime Mirchi's Prime Video Hindi list has it airing Fridays 5:30 p.m. IST from 6 Nov. It started before 15 Nov but was missing from our data. Slug 'devils-crest' is a guess at the Kitsu slug; check it. Kitsu lists it as \"Demon's Crest\".",
    "added": "2026-11-26",
-   "checked": "2026-11-26"
+   "checked": "2026-12-14"
   },
   {
    "s": "tomei-na-yoru-ni-kakeru-kun-to-menimienai-koi-wo-shita",
