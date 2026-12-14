@@ -232,7 +232,11 @@ export const UPCOMING_MIN_MEMBERS = 20;
  *  ga!? 8.1K / 1.9K, Pokémon Ranger and the Temple of the Sea 2.9K / 1K; and sequel seasons whose own following is smaller than the first
  * season's (Bing flagged them as important noindexed pages, 26 Nov): Pokémon Sun & Moon 9.9K, Dandadan season 2 5.4K,
  * Goblin Slayer season 2 1.3K (US). Listed in the sitemap too. */
-export const SEARCHED_ANIME = ["dragon-ball-kai", "itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu", "nande-koko-ni-sensei-ga", "pokemon-advanced-generation-pokemon-ranger-to-umi-no-ouji-manaphy", "pokemon-sun-moon", "dandadan-2", "goblin-slayer-2nd-season"];
+export const SEARCHED_ANIME = ["dragon-ball-kai", "itai-no-wa-lya-nano-de-bougyoryoku-ni-kyokufuri-shitai-to-omoimasu", "nande-koko-ni-sensei-ga", "pokemon-advanced-generation-pokemon-ranger-to-umi-no-ouji-manaphy", "pokemon-sun-moon", "dandadan-2", "goblin-slayer-2nd-season",
+  // Bing "important pages with noindex" (14 Dec 2026): films and sequel seasons followed less than the main series.
+  // Searches a month, India / US: Demon Slayer Infinity Castle 246K / 201K, Chainsaw Man Reze Arc 4.4K / 14.8K,
+  // No Game No Life Zero 480 / 2.4K; Solo Leveling ReAwakening and Tokyo Revengers Seiya Kessen-hen (Bing-flagged).
+  "Kimetsu-no-Yaiba-Mugenjou-hen", "Chainsaw-Man--The-Movie-Reze-Arc", "no-game-no-life-zero", "ore-dake-level-up-na-ken-reawakening", "tokyo-revengers-seiya-kessen-hen"];
 export const animeIndexed = (a: { slug: string; userCount: number; status: string }, ownContent: boolean) =>
   !pruned(`/anime/${a.slug}`) && (a.userCount >= ANIME_MIN_MEMBERS || (a.status === "current" && a.userCount >= AIRING_MIN_MEMBERS) || (a.status === "upcoming" && a.userCount >= UPCOMING_MIN_MEMBERS) || ownContent || SEARCHED_ANIME.includes(a.slug) || searchShown(`/anime/${a.slug}`));
 
