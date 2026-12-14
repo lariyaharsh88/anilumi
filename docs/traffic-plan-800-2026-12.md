@@ -54,3 +54,43 @@ for on 26 Nov (docs/search-recovery-2026-12.md).
 - 28 Dec: weekly average 620+? Follow-box clicks per day? Bing impressions moving?
 - 15 Jan: Bing recovery re-assessment (recovery plan); prune re-check with fresh GA4 data.
 - 31 Jan: 800/day. If ChatGPT is flat, shift effort to Tamil/Telugu pages and the channels.
+
+## Stage 2: 1,500 daily sessions by 30 Apr 2027 (added 14 Dec 2026)
+
+800 is reachable on ChatGPT plus returning visitors. 1,500 is not: ChatGPT would have to roughly double, and it only
+sends people to a handful of page types. The extra ~700 must come mostly from search coming back (Bing, Copilot,
+Google non-brand) and from people who return on their own.
+
+| Source | Now | 31 Jan | 31 Mar | 30 Apr |
+|---|---|---|---|---|
+| ChatGPT | 465 | 600 | 700 | 800 |
+| Bing + Copilot | 1 | 40 | 150 | 250 |
+| Google (non-brand) | 22 | 40 | 120 | 200 |
+| Direct / returning | 60 | 100 | 150 | 180 |
+| WhatsApp / Telegram / social | 5 | 25 | 50 | 70 |
+| **Total** | **~555** | **~805** | **~1,170** | **~1,500** |
+
+Before the 26 Nov drop Bing gave 2.6K impressions a day and Copilot 467 citations a day, so 250 sessions from Bing and
+Copilot is a return to where it was, not new ground. ChatGPT search also draws on Bing's index, so a Bing recovery
+should lift ChatGPT too.
+
+**Feb-Apr, on top of the 800 plan**
+1. **Search recovery is the gate.** Keep the index lean (re-check the prune 15 Jan with fresh GA4), finish the
+   top-50 hand review, get Bing's review. If Bing and Google show no recovery by 15 Feb, 1,500 by April is off and
+   the target becomes ~1,100 on ChatGPT plus channels.
+2. **Links (authority).** About 20 relevant links by April: Anime Art Academy (drawing guide), Indian anime news and
+   community sites, fan communities, data citations ("X of 134 Hindi-dubbed anime are free"). Every send needs OK.
+3. **Finish the winning page types, don't add new ones.** A Hindi page for every show with an official Hindi dub,
+   Tamil/Telugu pages for every show dubbed in those languages, kids' Hindi TV and movies. Researched, dated, one
+   per show. Add a show only when it has a verified dub.
+4. **Big moments.** Spring 2027 season (dub announcements late Mar-early Apr), the Doraemon 2026 film when it
+   streams, big Hindi releases. Same-day updates, posts on the channels.
+5. **Habit.** Grow the channels to 2,000+ followers (top strips, every scene-finder result, Hindi email alerts);
+   a weekly "new in Hindi this week" email for alert subscribers.
+6. **Scene finder.** The second-biggest entry page and the one with the most key events: make results shareable
+   (link to the result), so one search brings a second visitor.
+
+**Gates**
+- 31 Jan: 800/day and Bing impressions rising? If not, fix search before anything else.
+- 28 Feb: 1,000+/day and non-brand Google clicks > 0 most days?
+- 31 Mar: 1,150+/day. 30 Apr: 1,500/day.
