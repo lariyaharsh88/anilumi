@@ -10,6 +10,7 @@ import { abs } from "@/lib/site";
 import { fitTitle, fitDescription } from "@/lib/titles";
 import { characterPathFor } from "@/lib/charsnap";
 import { KIND_LABEL, TERMS, termBySlug, termPath, termsPath, type AnimeTerm, type TermExample } from "@/lib/animeterms";
+import { robotsUnlessPruned } from "@/lib/indexing";
 
 export const revalidate = 2592000;
 // Rendered on first request like the other content pages (OpenNext 404s build-time pages with dynamicParams = false).
@@ -41,6 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       : [`${t.term} Meaning: What It Means in Anime (+ Hindi)`, `${t.term} Meaning in Anime (+ Hindi)`, `${t.term} Meaning`]),
     description: fitDescription(describe(t, named)),
     alternates: { canonical: termPath(t.slug) },
+    robots: robotsUnlessPruned(termPath(t.slug)),
   };
 }
 

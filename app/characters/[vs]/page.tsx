@@ -9,6 +9,7 @@ import { webPage } from "@/lib/ld";
 import { fitTitle, fitDescription } from "@/lib/titles";
 import { characterVs, vsPath, vsSides, berries, type VsSide } from "@/lib/charvs";
 import { episodePath } from "@/lib/kitsu";
+import { robotsUnlessPruned } from "@/lib/indexing";
 
 export const revalidate = 86400;
 // Rendered on first request like the other content pages (OpenNext 404s build-time pages with dynamicParams = false);
@@ -44,6 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         ? `${v.an} vs ${v.bn} in ${a.row.series}'s ${v.canon.arc} ${arcWord(v.canon.arc)}: who wins${n > 1 ? ` each of their ${n} fights` : ""}, with episode numbers, plus height, age${v.bounty ? ", bounty" : ""} and powers side by side.`
         : `${v.an} vs ${v.bn} in ${a.row.series}'s ${v.canon.arc} ${arcWord(v.canon.arc)}: who wins, the manga chapters${ch ? ` (${ch[0]}-${ch[1]})` : ""}, when the anime gets there, and their heights, ages and powers.`),
       alternates: { canonical: vsPath(v) },
+      robots: robotsUnlessPruned(vsPath(v)),
     };
   }
   return {
@@ -52,6 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ? `${v.an} vs ${v.bn} side by side: ${a.row.name} is ${cm(a.row.heightCm)} and ${b.row.name} ${cm(b.row.heightCm)}, with ages, birthdays, voice actors, popularity and powers. Who would win has no canon answer.`
       : `${v.an} vs ${v.bn} compared: the age, height, birthday, voice actors, popularity and powers of ${a.row.name} and ${b.row.name}, and who would win.`),
     alternates: { canonical: vsPath(v) },
+    robots: robotsUnlessPruned(vsPath(v)),
   };
 }
 

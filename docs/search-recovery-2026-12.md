@@ -38,6 +38,14 @@ prune must keep every page family ChatGPT lands on.
    character pages without written notes, staff/voice-actor pages, birthday day pages, anime sub-pages (episodes,
    cast, how-long-to-watch, parents-guide, next-season) for shows outside the top ~300, studio pages,
    anime-dictionary entries with no clicks. Target: under ~1,000 indexable URLs, from ~2,800 in the sitemaps.
+   **Done locally 14 Dec 2026 (not deployed):** GA4 landings 15 Sep-13 Dec pulled (2,370 URLs). The sitemaps
+   actually held 1,781 URLs, not ~2,800. 703 more pages were noindexed and left out of the sitemaps (data/index-prune.json,
+   now 1,099 paths), taking them to 1,078. By sitemap: anime (pages and sub-pages) 747 to 374, watch orders 291 to
+   65, people 58 to 14 (unvisited Hindi voice artists), pages 114 to 77 (the 37 dictionary entries), lists 147 to
+   135, characters 203 to 192; Hindi 207 and birthdays 14 unchanged. Kept: anything with 2+ GA4 landings (ChatGPT included),
+   anything Bing or Google showed, every dub page and hub, anime airing or finished since 1 Oct, and every page on a
+   measured demand list. Six page types that ignored the prune list for their robots tag now honour it
+   (lib/indexing.ts robotsUnlessPruned). The ~1,000 target is met; going further would cut pages with demand data.
 2. **Stop shipping new template families** until Bing recovers: no new programmatic page types; improve the pages
    that earn visits instead (Hindi hubs, film hubs, scene search).
 3. **Make the top pages visibly human:** finish the hand review of the 50 pages in docs/review-queue-2026-12.md so

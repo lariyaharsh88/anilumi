@@ -14,6 +14,7 @@ import Faq, { type FaqItem } from "@/components/Faq";
 import AdSlot from "@/components/AdSlot";
 import LeadForm from "@/components/LeadForm";
 import { dbEnabled } from "@/lib/db";
+import { robotsUnlessPruned } from "@/lib/indexing";
 
 export const revalidate = 604800;
 export async function generateStaticParams() { return []; }
@@ -37,6 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     })(),
     description: fitDescription(`Finished ${cont.name ?? a.title}? Pick up the ${cont.medium} from ${start}. ${cont.note ? `${cont.note} ` : ""}Where the anime stops in the ${cont.medium}, which ${cont.medium === "manga" ? "volume" : "book"} to buy first and where to get it.`.trim().slice(0, 300)),
     alternates: { canonical: `${animePath(a)}/manga` },
+    robots: robotsUnlessPruned(`${animePath(a)}/manga`),
   };
 }
 

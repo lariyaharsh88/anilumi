@@ -83,7 +83,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical: `${animePath(a)}/next-season` },
     // Films and OVAs never; a series only with researched news (data/sequel-news.json), the same pages the sitemap
     // lists. Database-only answers ("a sequel exists") stay noindexed: thin, and Bing flagged them as missing from it.
-    ...(a.subtype === "TV" || a.subtype === "ONA" ? { robots: robotsFor(nextSeasonIndexed(Boolean(news))) } : { robots: { index: false } }),
+    ...(a.subtype === "TV" || a.subtype === "ONA" ? { robots: robotsFor(nextSeasonIndexed(Boolean(news), a.slug)) } : { robots: { index: false } }),
   };
 }
 

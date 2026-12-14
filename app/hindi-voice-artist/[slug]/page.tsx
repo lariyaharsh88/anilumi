@@ -10,6 +10,7 @@ import { hindiArtist, hindiArtistPath, hindiArtists, HINDI_VOICES_CHECKED } from
 import { animePath } from "@/lib/kitsu";
 import { characterPageForHindiRole } from "@/lib/hindivoices";
 import { abs } from "@/lib/site";
+import { robotsUnlessPruned } from "@/lib/indexing";
 
 export const revalidate = 86400;
 export async function generateStaticParams() { return []; }
@@ -27,6 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: fitTitle([`${a.name}: Hindi Anime Voice Roles (${a.roles.length})${a.roles[0] ? `, ${a.roles[0].character} & More` : ""}`, `${a.name}: Hindi Anime Voice Roles (${a.roles.length})`, `${a.name}: Hindi Voice Artist`]),
     description: fitDescription(`${a.name} voices ${a.roles.slice(0, 3).map((r) => `${r.character} in ${r.anime}`).join(", ")} in the official Hindi dubs. Every confirmed anime role, each with the official credit or reports that back it up.`),
     alternates: { canonical: hindiArtistPath(a) },
+    robots: robotsUnlessPruned(hindiArtistPath(a)),
   };
 }
 

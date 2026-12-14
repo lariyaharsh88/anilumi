@@ -141,7 +141,7 @@ import { watchOrderIndexed, SEARCHED_ANIME, INDEXED_STUDIOS, searchedCharacters 
 
 test("index prune (Dec 2026): pruned pages are noindexed, never a page on a search-demand list", () => {
   const paths = (pruneList as { paths: string[] }).paths;
-  assert.ok(paths.length > 100 && paths.length < 1000, String(paths.length));
+  assert.ok(paths.length > 100 && paths.length < 1500, String(paths.length)); // round 2 (14 Dec) took it to ~1,100
   for (const s of SEARCHED_ANIME) assert.equal(pruned(`/anime/${s}`), false, s);
   for (const s of INDEXED_STUDIOS) assert.equal(pruned(`/studio/${s}`), false, s);
   for (const s of searchedCharacters()) assert.equal(pruned(`/character/${s}`), false, s);

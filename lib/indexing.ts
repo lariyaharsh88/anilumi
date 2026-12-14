@@ -104,7 +104,7 @@ export const voiceActorIndexed = (path: string, rank: number | null) =>
   !pruned(path) && ((rank !== null && rank < INDEXED_VOICE_ACTORS) || searchShown(path) || vaNoted.has(path.match(/\/voice-actor\/(\d+)/)?.[1] ?? ""));
 
 /** Genre lists: the main genres, plus any other search already shows. Pagination and sorts are never indexed. */
-export const genreIndexed = (slug: string, main: boolean) => main || searchShown(`/genre/${slug}`);
+export const genreIndexed = (slug: string, main: boolean) => !pruned(`/genre/${slug}`) && (main || searchShown(`/genre/${slug}`));
 
 /** "Best anime of <year>": the last ten years, plus older years search already shows. */
 export const bestYearIndexed = (year: number, now = new Date()) => year > now.getFullYear() - 10 || searchShown(`/best/${year}`);
@@ -186,7 +186,7 @@ export const characterTableIndexed = (slug: string) => !pruned(`/anime/${slug}/c
 
 /** "Next season" pages: indexed only with an answer (a sequel announced, dated, airing or out, or official news);
  *  "not announced" pages were thin and Google left them unindexed (15 Nov audit). */
-export const nextSeasonIndexed = (hasNews: boolean) => hasNews;
+export const nextSeasonIndexed = (hasNews: boolean, slug?: string) => hasNews && !(slug && pruned(`/anime/${slug}/next-season`));
 
 /**
  * Episode lists: titles and dates any database has (Google dropped most). Indexed only with our own filler list;
@@ -210,6 +210,10 @@ export const parentsGuideIndexed = (official: boolean) => official;
 
 /** `robots` metadata for a page: undefined (indexable) or noindex, follow. */
 export const robotsFor = (indexed: boolean) => (indexed ? INDEX : NOINDEX);
+
+/** `robots` for a page type that is otherwise always indexed: noindex once the prune list (lib/prune.ts) names it,
+ *  so the tag agrees with the sitemap, which already leaves pruned paths out. */
+export const robotsUnlessPruned = (path: string) => robotsFor(!pruned(path));
 
 /**
  * Anime pages: Kitsu lists ~20,000 titles, most with nothing beyond the shared database text. Indexed: titles with at

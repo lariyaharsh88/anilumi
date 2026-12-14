@@ -18,6 +18,7 @@ import { dbEnabled } from "@/lib/db";
 import { fitTitle, fitDescription } from "@/lib/titles";
 import { arcsFor, arcOf, arcRange, type Arc } from "@/lib/arcs";
 import { sequelNews } from "@/lib/sequelnews";
+import { robotsUnlessPruned } from "@/lib/indexing";
 
 export const revalidate = 604800;
 export async function generateStaticParams() { return []; }
@@ -91,6 +92,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // The answer first: what's left to watch, the time saved and the stretch to skip, then what the page lists.
     description: fitDescription(`${name}: ${f.count} of ${f.total} episodes are filler (${f.share.toFixed(0)}%). Watch the other ${f.total - skip}${saved ? ` and save about ${hours(saved)}` : ""}${run && run.to > run.from ? `; the longest filler run is episodes ${run.from}-${run.to}` : ""}. Every episode marked filler, mixed or canon.`),
     alternates: { canonical: `${animePath(a)}/filler-list` },
+    robots: robotsUnlessPruned(`${animePath(a)}/filler-list`),
   };
 }
 

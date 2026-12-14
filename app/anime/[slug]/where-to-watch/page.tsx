@@ -13,6 +13,7 @@ import { fitTitle, fitDescription } from "@/lib/titles";
 import { REGIONS, REGION_FLAG, REGION_NAME, REGION_SHORT, dubbedIn, freeIn, servicesIn, streamsBySlug, streamsDate, streamsPath, type Region, type Streams } from "@/lib/streams";
 import { hasHindiDub } from "@/lib/hindidub";
 import { WATCH_ORDER_OVERRIDES } from "@/data/watch-orders";
+import { robotsUnlessPruned } from "@/lib/indexing";
 
 export const revalidate = 86400;
 export async function generateStaticParams() { return []; }
@@ -47,6 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: fitTitle([brands.length ? `Where to Watch ${e.t}: ${brands.join(" & ")} (Sub & Dub)` : null, brands.length ? `Where to Watch ${e.t}: ${brands.join(" & ")}` : null, brands.length ? `${e.t}: ${brands.join(" & ")} & More, Where to Watch` : null, `Where to Watch ${e.t}: Streaming in the US, India & UK (Sub & Dub)`, `Where to Watch ${e.t}: US, India & UK Streaming`, `Where to Watch ${e.t} (Sub & Dub)`, `Where to Watch ${e.t}`]),
     description: fitDescription(`${lead ? `${e.t} streams on ${lead}.` : `Where ${e.t} streams legally.`} Every legal option by country, with sub, English dub${dubbedIn(e, "IN", "hi") ? " and Hindi dub" : ""}, free options and which seasons each service has. Checked ${streamsDate()}.`.slice(0, 300)),
     alternates: { canonical: streamsPath(e.s) },
+    robots: robotsUnlessPruned(streamsPath(e.s)),
   };
 }
 
