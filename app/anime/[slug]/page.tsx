@@ -316,7 +316,7 @@ export default async function AnimePage({ params }: Props) {
     suits: guide?.suitable ?? null,
     // Streaming research is per franchise: shown for the series and films, not for OVAs and specials.
     watchOn: streams && ["TV", "movie", "ONA"].includes(a.subtype) ? [...new Set(servicesIn(streams, "US").filter((x) => x.kind !== "buy").map((x) => x.service))].slice(0, 3) : [],
-    hindi: ["TV", "movie", "ONA"].includes(a.subtype) && dub?.status === "available",
+    hindi: ["TV", "movie", "ONA"].includes(a.subtype) && dub?.status === "available" && !pending,
     pairs: fanRecs.slice(0, 2).map((r) => r.title),
   }) : [];
   const changing = a.status === "current" || a.status === "upcoming";
@@ -518,7 +518,7 @@ export default async function AnimePage({ params }: Props) {
               links={a.streaming.map((x) => ({ id: x.id, url: x.url, site: x.site, dubs: x.dubs, subs: x.subs }))}
               extra={<>{streams && <Link href={streamsPath(streams.s)} className="btn-outline">🌍 Where to watch in the US, India &amp; UK</Link>}<AmazonLink query={`${a.title} manga`} source="anime" className="btn-outline">📚 Manga on Amazon</AmazonLink></>}
             />
-            <WatchInIndia anime={a} hindi={dub} className="mt-3" />
+            <WatchInIndia anime={a} hindi={dub} pending={pending} className="mt-3" />
             {a.streaming.length > 0 && <p className="mt-3 text-[11px] text-muted">Official, legal streams. Catalogues differ by country. · <Refreshed iso={refreshed} /></p>}
             <AffiliateNote className="mt-1" />
             {a.streaming.length === 0 && (<>

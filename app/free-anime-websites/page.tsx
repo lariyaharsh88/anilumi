@@ -47,7 +47,7 @@ export function generateMetadata(): Metadata {
   const india = byR.IN;
   return {
     title: fitTitle([`Free Anime Websites & Apps (${y}): Watch Anime Free and Legally`, `Free Anime Websites (${y}): Where to Watch Anime Free, Legally`, `Free Anime Websites & Apps (${y})`]),
-    description: fitDescription(`${india.shows.length} of the ${all.length} most-followed anime stream free and legally in India, ${freeHindi.length} of them in Hindi: on Prime Video's free tier (formerly MX Player) and the licensors' YouTube channels. Plus the free options in the US and UK. Checked ${streamsDate()}.`),
+    description: fitDescription(`${india.shows.length} of the ${all.length} most-followed anime stream free and legally in India, and ${freeHindi.length} anime are free in Hindi, on Prime Video's free tier (formerly MX Player) and the licensors' YouTube channels. Plus the free options in the US and UK. Checked ${streamsDate()}.`),
     alternates: { canonical: "/free-anime-websites" },
   };
 }
