@@ -205,7 +205,7 @@ export default function LearnToDrawAnime() {
         <p className="text-xs font-semibold uppercase tracking-wider text-muted">✏️ Sponsored partner</p>
         <h2 id="courses-h" className="h-section mt-1 mb-2">Want feedback on your drawings? Anime Art Academy</h2>
         <p className="text-sm text-muted">
-          Practising alone, it's hard to see what's off. Anime Art Academy is an online school whose lessons are made by working Japanese animators, illustrators and manga artists, who also correct your drawings, in English.
+          Practising alone, it&rsquo;s hard to see what&rsquo;s off. Anime Art Academy is an online school whose lessons are made by working Japanese animators, illustrators and manga artists, who also correct your drawings, in English.
         </p>
         <p className="mt-3 rounded-lg border border-line/60 px-3 py-2 text-xs text-muted">
           <strong className="text-ink">Sponsored.</strong> AniLumi earns a commission if you buy a course through the links in this section, at no extra cost to you. The guide above is our own and isn&apos;t paid for; the details below come from the school.
