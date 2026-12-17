@@ -22,7 +22,7 @@ current, and turning one-time ChatGPT visitors into people who come back.
 
 **15-21 Dec: ship and convert**
 - Deploy the local commits (prune, how-to-draw guide, Hindi re-check, sequel news). *Needs "deploy".*
-- Bing: resubmit sitemaps, ask for a review on case #02462677 saying what was pruned. *Message needs OK.*
+- Bing: resubmit sitemaps, ask for a review saying what was pruned. Done 17 Dec (new ticket via the Webmaster support form).
 - Follow box (WhatsApp + Telegram, plus the Hindi dub email alert) at the top of the pages ChatGPT sends people to:
   /hindi-dub, /hi/hindi-dub, /tamil-dub, /telugu-dub, the Doraemon/Shinchan movie hubs, /what-anime-is-this results.
   Track clicks. 1% of ~465 ChatGPT visitors a day joining = ~140 new followers a month.
