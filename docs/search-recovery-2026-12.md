@@ -52,6 +52,10 @@ prune must keep every page family ChatGPT lands on.
    the "Not yet checked by a person" line comes off; add a named reviewer and the method on each.
 4. **Bing:** run Site Scan (pending), then ask Bing Webmaster support (existing case #02462677 or a new one) for a
    review, saying what was pruned. Resubmit sitemaps after the prune.
+   **Done 17 Dec 2026:** sitemap index resubmitted in Bing Webmaster; IndexNow sent the 5 newly indexed titles and
+   the hubs (HTTP 200); a new support ticket filed through the Webmaster support form (Ranking → "My site suddenly
+   dropped in ranking", from epicindiatrips@gmail.com; replies come by email). Note: #02462677 is a Cloudflare billing
+   case, not a Bing one.
 5. **Measure** weekly: Bing impressions by page, Copilot citations, GSC non-brand impressions. Recovery after a
    prune usually takes weeks; re-assess mid-January 2027.
 
