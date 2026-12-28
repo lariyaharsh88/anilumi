@@ -1,4 +1,4 @@
-import { fitDescription } from "@/lib/titles";
+import { fitDescription, fitTitle } from "@/lib/titles";
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import Image from "next/image";
@@ -10,7 +10,8 @@ import JsonLd from "@/components/JsonLd";
 // Hourly: if AniList is rate-limiting during a build, the empty state clears quickly.
 export const revalidate = 3600;
 export const metadata: Metadata = {
-  title: "Popular Anime Voice Actors – Seiyuu Roles & Characters",
+  // Bing, Dec 2026: "anime voice actors and their roles" 75 impressions at position 4.1, no clicks.
+  title: fitTitle(["Anime Voice Actors and Their Roles: Top Seiyuu & Characters", "Anime Voice Actors and Their Roles"]),
   description: fitDescription("The most-followed anime voice actors in Japanese and English, with every character they've voiced, their best-known roles and roles per year."),
   alternates: { canonical: "/voice-actors" },
 };

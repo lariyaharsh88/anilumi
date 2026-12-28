@@ -13,12 +13,23 @@ import BarChart from "@/components/viz/BarChart";
 import AnswerLead from "@/components/AnswerLead";
 
 export const revalidate = 1800;
-export const metadata: Metadata = {
-  // Bing, Nov 2026: "anime release schedule" (103 impressions at position 8, no clicks), "anime schedule", "weekly anime schedule".
-  title: fitTitle(["Anime Release Schedule This Week: Daily Airing Calendar", "Anime Release Schedule This Week"]),
-  description: fitDescription("The anime release schedule for this week: which anime air today and every day, with exact times in JST and your own time zone, countdowns and where to stream."),
-  alternates: { canonical: "/schedule" },
-};
+/** "Dec 29 – Jan 4": the seven days from today (India time), for the title. Pure given `now`. */
+function weekRange(now = Date.now()) {
+  const f = (t: number) => new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "Asia/Kolkata" });
+  return `${f(now)} – ${f(now + 6 * 86400_000)}`;
+}
+
+// Bing, Nov 2026: "anime release schedule" (103 impressions at position 8, no clicks), "anime schedule", "weekly anime
+// schedule". Dec 2026: 1.3K impressions at position 7, still no clicks, so the title now carries this week's dates
+// (the static snapshot re-renders /schedule daily).
+export async function generateMetadata(): Promise<Metadata> {
+  const week = weekRange();
+  return {
+    title: fitTitle([`Anime Release Schedule This Week (${week}): Times & Streams`, `Anime Release Schedule This Week (${week})`, "Anime Release Schedule This Week"]),
+    description: fitDescription(`The anime release schedule for ${week}: which anime air today and every day, with exact times in JST and your own time zone, countdowns and where to stream.`),
+    alternates: { canonical: "/schedule" },
+  };
+}
 
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 

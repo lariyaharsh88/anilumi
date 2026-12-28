@@ -18,7 +18,9 @@ export const revalidate = 86400;
 export function generateMetadata(): Metadata {
   const n = allStreams().length;
   return {
-    title: fitTitle([`Where to Watch Anime (${new Date().getFullYear()}): ${n} Shows in the US, India & UK`, `Where to Watch Anime: ${n} Shows by Country`, "Where to Watch Anime by Country"]),
+    // Bing, Dec 2026: this page and /anime-streaming-sites split "where to watch anime online legally" (208 impressions,
+    // no clicks for either). That page answers it (the legal services); this one is the per-show lookup.
+    title: fitTitle([`Where to Watch Anime by Title: ${n} Shows in the US, India & UK`, `Where to Watch Anime by Title: ${n} Shows`, "Where to Watch Anime by Title"]),
     description: fitDescription(`Where ${n} popular anime stream legally in the US, India and the UK: Crunchyroll, Netflix, Prime Video, Hulu, HIDIVE and free options, with sub, English dub and Hindi dub for each. Checked ${streamsDate()}.`),
     alternates: { canonical: "/where-to-watch" },
   };

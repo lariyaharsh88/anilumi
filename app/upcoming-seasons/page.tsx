@@ -1,4 +1,4 @@
-import { fitDescription } from "@/lib/titles";
+import { fitDescription, fitTitle } from "@/lib/titles";
 import type { Metadata } from "next";
 import { listAnime, getRelations, uniqueById, animePath, posterUrl, fmtDate, type Anime } from "@/lib/kitsu";
 import PageHero from "@/components/PageHero";
@@ -9,7 +9,8 @@ import { sequelNews, sequelNewsSlugs, OUTLOOK_LABEL } from "@/lib/sequelnews";
 
 export const revalidate = 21600;
 export const metadata: Metadata = {
-  title: `Confirmed Anime Sequels & New Seasons (${new Date().getFullYear()}–${new Date().getFullYear() + 1})`,
+  // Bing, Dec 2026: "anime sequels coming soon" 152 impressions at position 4.9, no clicks.
+  title: fitTitle([`Anime Sequels Coming Soon: Confirmed New Seasons (${new Date().getFullYear()}–${new Date().getFullYear() + 1})`, "Anime Sequels Coming Soon: Confirmed New Seasons"]),
   description: fitDescription("Every announced season 2, season 3 and sequel of popular anime, with release dates where they're set, plus the new seasons airing right now. Updated every few hours."),
   alternates: { canonical: "/upcoming-seasons" },
 };
