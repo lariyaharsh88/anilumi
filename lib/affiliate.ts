@@ -57,8 +57,10 @@ export const affiliateRel = "noopener nofollow sponsored";
  * 6 Dec 2026). The personal link is in the school's Admin Dashboard → Links & Resources. Empty: the promo
  * (components/DrawPromo.tsx) renders nothing.
  */
-// Referral code 4RS6HV (public, like the Amazon tags): the code works on any page of the school, so it rides on the
-// free taster course, the page that converts best.
-export const ANIME_ART_ACADEMY_URL = process.env.NEXT_PUBLIC_ANIME_ART_ACADEMY_URL || "https://animeartacademy.com/p/anime-art-academy-free-taster-course?referral_code=4RS6HV";
+// Teachable credits affiliate sales by `affcode` (the link on the school's affiliate dashboard, Links & Resources: 40%
+// commission, 365-day attribution). The site carried only `referral_code=4RS6HV` from 7 Dec, which the affiliate
+// dashboard doesn't use, so sales may not have been credited (28 Dec 2026: no transactions on the dashboard). Both stay on the link:
+// 4RS6HV came with the partnership and may be tracked separately. Public codes, like the Amazon tags.
+export const ANIME_ART_ACADEMY_URL = process.env.NEXT_PUBLIC_ANIME_ART_ACADEMY_URL || "https://animeartacademy.com/p/anime-art-academy-free-taster-course?affcode=114083_5-t6wmwh&referral_code=4RS6HV";
 /** The free taster course (two lessons with feedback): the feature page's fallback while no referral link is set. */
 export const ANIME_ART_ACADEMY_TASTER = "https://animeartacademy.com/p/anime-art-academy-free-taster-course";
