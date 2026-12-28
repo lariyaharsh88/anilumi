@@ -38,7 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ops = t?.themes.filter((x) => x.type === "OP") || [];
   const eds = t?.themes.filter((x) => x.type === "ED") || [];
   return {
-    title: fitTitle([`${a.title} Openings & Endings – All ${ops.length + eds.length || ""} Theme Songs & Artists`.replace("All  ", "All "), `${a.title} Openings & Endings (${ops.length + eds.length} Songs)`, `${a.title} Openings & Endings`]),
+    // No count when there are no songs (none listed, or AnimeThemes down): "(0 Songs)" read as an empty page.
+    title: fitTitle(ops.length + eds.length ? [`${a.title} Openings & Endings – All ${ops.length + eds.length} Theme Songs & Artists`, `${a.title} Openings & Endings (${ops.length + eds.length} Songs)`, `${a.title} Openings & Endings`] : [`${a.title} Openings & Endings`]),
     description: fitDescription(t?.themes.length
       ? `Every ${a.title} opening and ending: ${t.themes.slice(0, 3).map((x) => `${x.type}${x.sequence} “${x.song}” by ${x.artists[0] || "unknown"}`).join(", ")}, with the episodes each one plays on.`
       : `Opening and ending songs for ${a.title}.`),
