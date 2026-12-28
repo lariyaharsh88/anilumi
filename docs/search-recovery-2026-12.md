@@ -59,6 +59,14 @@ prune must keep every page family ChatGPT lands on.
    **Outcome:** ticket UCM000007614932. Escalated 18 Dec; on 21 Dec Bing support wrote that its Product Review Group
    "decided to lift the block" and to allow 2-3 weeks for crawling, indexing and serving (so ~4-11 Jan 2027). No reason
    given. Check Bing impressions by page around 11 Jan.
+   **28 Dec check:** Bing already recovered: clicks 38 on 21 Dec, then 81/86/90/69/93 a day 22-26 Dec (pre-block peak
+   was ~85/day), impressions ~2K/day. GA4 last 7 days (21-27 Dec): 2,671 sessions (~380/day): ChatGPT 1,460, direct 446,
+   Bing 386, DuckDuckGo 120, Google 67. Google: 423 clicks/28d, 391 of them brand ("anilumi"), so still suppressed.
+   GSC 5xx (315 URLs): 314 date from the 1-2 Nov move and now answer 200 (or a challenge for non-browser clients);
+   the live cause was openings-endings pages while the AnimeThemes API returned 503 (fixed in 4ee1922: noindex
+   fallback page). After that deploy, press "Validate fix" on the 5xx report.
+   Bing pages ranking ~2-3 with almost no clicks: /season/2026/fall, /anime-trailers, /upcoming-seasons.
+   Year in titles (getFullYear, ~40 pages) is baked into the static copies: re-render them on/after 1 Jan 2027.
    Google (Search Console emails): 21 Dec "Blocked by robots.txt" for some sitemap URLs (none of the 1,097 current
    sitemap URLs is blocked for Googlebot or Bingbot, checked 28 Dec: likely old URLs); 24 Dec validation of the
    "Server error (5xx)" fix failed, some pages still affected (needs the GSC report to see which).
