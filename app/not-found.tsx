@@ -1,4 +1,8 @@
 import Link from "@/components/Link";
+import type { Metadata } from "next";
+
+// Its own title: the site default it used before is also the homepage's old title, so GA4 mixed 404s into "/" (Dec 2026).
+export const metadata: Metadata = { title: "Page not found" }; // Next adds the noindex itself
 
 export default function NotFound() {
   return (

@@ -59,11 +59,17 @@ const FUN_TOOLS: Tool[] = [
   { href: "/parents-guide", title: "Parents' guide", blurb: "Is it OK for kids? Content notes per show", icon: "parents", hue: 350 },
 ];
 
-export const metadata: Metadata = {
-  title: `${site.name} – ${site.tagline}`,
-  description: fitDescription(site.description),
-  alternates: { canonical: "/" },
-};
+// Bing, Dec 2026: the homepage is the page Bing shows for "anime release schedule" (713 impressions at position 7.4,
+// no clicks), plus "seasonal anime" and "what are the top anime airing this season?", and the old title named neither.
+// The brand stays first for the people who search "anilumi".
+export async function generateMetadata(): Promise<Metadata> {
+  const { season, year } = seasonOf();
+  return {
+    title: { absolute: `${site.name}: Anime Release Schedule & What's Airing This Season` },
+    description: fitDescription(`This week's anime release schedule with episode times, every ${cap(season)} ${year} anime airing now, upcoming release dates and where to stream, with Hindi dubs.`),
+    alternates: { canonical: "/" },
+  };
+}
 
 export default async function Home() {
   const { season, year } = seasonOf();
