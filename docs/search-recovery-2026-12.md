@@ -67,6 +67,10 @@ prune must keep every page family ChatGPT lands on.
    fallback page). After that deploy, press "Validate fix" on the 5xx report.
    Bing pages ranking ~2-3 with almost no clicks: /season/2026/fall, /anime-trailers, /upcoming-seasons.
    Year in titles (getFullYear, ~40 pages) is baked into the static copies: re-render them on/after 1 Jan 2027.
+   Google (28 Dec): Manual actions and Security issues both "No issues detected", so there is no reconsideration
+   request to file; the suppression is algorithmic (2,514 "Crawled - currently not indexed"). Only quality, pruning
+   and links move it. Bing zero-click titles rewritten in ec92d2b (/schedule, /upcoming-seasons, /voice-actors,
+   /where-to-watch).
    Google (Search Console emails): 21 Dec "Blocked by robots.txt" for some sitemap URLs (none of the 1,097 current
    sitemap URLs is blocked for Googlebot or Bingbot, checked 28 Dec: likely old URLs); 24 Dec validation of the
    "Server error (5xx)" fix failed, some pages still affected (needs the GSC report to see which).
