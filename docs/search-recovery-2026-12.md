@@ -56,6 +56,12 @@ prune must keep every page family ChatGPT lands on.
    the hubs (HTTP 200); a new support ticket filed through the Webmaster support form (Ranking → "My site suddenly
    dropped in ranking", from epicindiatrips@gmail.com; replies come by email). Note: #02462677 is a Cloudflare billing
    case, not a Bing one.
+   **Outcome:** ticket UCM000007614932. Escalated 18 Dec; on 21 Dec Bing support wrote that its Product Review Group
+   "decided to lift the block" and to allow 2-3 weeks for crawling, indexing and serving (so ~4-11 Jan 2027). No reason
+   given. Check Bing impressions by page around 11 Jan.
+   Google (Search Console emails): 21 Dec "Blocked by robots.txt" for some sitemap URLs (none of the 1,097 current
+   sitemap URLs is blocked for Googlebot or Bingbot, checked 28 Dec: likely old URLs); 24 Dec validation of the
+   "Server error (5xx)" fix failed, some pages still affected (needs the GSC report to see which).
 5. **Measure** weekly: Bing impressions by page, Copilot citations, GSC non-brand impressions. Recovery after a
    prune usually takes weeks; re-assess mid-January 2027.
 
