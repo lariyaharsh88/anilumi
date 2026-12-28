@@ -3,8 +3,8 @@ import { robotsFor, searchShown } from "@/lib/indexing";
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
-import { getAnimeBySlug, animePath, posterUrl } from "@/lib/kitsu";
-import { getThemes, themeLabel } from "@/lib/themes";
+import { getAnimeBySlug, animePath, posterUrl, UpstreamError } from "@/lib/kitsu";
+import { getThemes, themeLabel, youtubeSearch, spotifySearch } from "@/lib/themes";
 import PageHero from "@/components/PageHero";
 import { pageAbout } from "@/lib/ld";
 import JsonLd from "@/components/JsonLd";
@@ -16,10 +16,20 @@ export const revalidate = 604800;
 export async function generateStaticParams() { return []; }
 type Props = { params: Promise<{ slug: string }> };
 
+/**
+ * The anime and its songs. When AnimeThemes is down (its API returned 503 for days in Dec 2026), a page search does
+ * not show renders a "songs unavailable" version (noindex, as it is anyway) instead of a 5xx: Google counted 315
+ * server errors. A page search shows keeps the error, so the edge serves its last good copy.
+ */
 async function load(slug: string) {
   const a = await getAnimeBySlug(decodeURIComponent(slug));
   if (!a) notFound();
-  return { a, t: await getThemes(a.id) };
+  try {
+    return { a, t: await getThemes(a.id), down: false };
+  } catch (err) {
+    if (!(err instanceof UpstreamError) || searchShown(`${animePath(a)}/openings-endings`)) throw err;
+    return { a, t: null, down: true };
+  }
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -40,7 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ThemesPage({ params }: Props) {
   const { slug } = await params;
-  const { a, t } = await load(slug);
+  const { a, t, down } = await load(slug);
   const themes = t?.themes || [];
   const ops = themes.filter((x) => x.type === "OP");
   const eds = themes.filter((x) => x.type === "ED");
@@ -72,7 +82,7 @@ export default async function ThemesPage({ params }: Props) {
         crumbs={[{ href: "/", label: "Home" }, { href: animePath(a), label: a.title }, { href: `${animePath(a)}/openings-endings`, label: "Openings & endings" }]}
         eyebrow="🎵 Theme songs"
         title={<><span className="text-gradient">{a.title}</span> openings &amp; endings</>}
-        subtitle={themes.length ? `Every opening and ending, who sings it and which episodes it plays on. Tap through to listen.` : `No opening or ending songs are listed for ${a.title} yet.`}
+        subtitle={themes.length ? `Every opening and ending, who sings it and which episodes it plays on. Tap through to listen.` : down ? `The song list for ${a.title} can't be loaded right now. Try again later, or search for the songs below.` : `No opening or ending songs are listed for ${a.title} yet.`}
         facts={themes.length ? [{ value: String(ops.length), label: ops.length === 1 ? "opening" : "openings" }, { value: String(eds.length), label: eds.length === 1 ? "ending" : "endings" }, { value: String(artists.size), label: artists.size === 1 ? "artist" : "artists" }] : undefined}
         hue={330}
         backdrop={a.cover?.large || null}
@@ -80,6 +90,13 @@ export default async function ThemesPage({ params }: Props) {
       />
       {ops.length > 0 && <section className="reveal mt-10"><h2 className="h-section mb-3">Openings</h2><ThemeList title={a.title} themes={ops} atSlug={t!.atSlug} /></section>}
       {eds.length > 0 && <section className="reveal mt-10"><h2 className="h-section mb-3">Endings</h2><ThemeList title={a.title} themes={eds} atSlug={t!.atSlug} /></section>}
+      {down && (
+        <p className="mt-8 text-sm">
+          <a href={youtubeSearch(`${a.title} opening`)} rel="noopener nofollow" target="_blank" className="text-violet hover:underline">{a.title} openings on YouTube</a> ·{" "}
+          <a href={youtubeSearch(`${a.title} ending`)} rel="noopener nofollow" target="_blank" className="text-violet hover:underline">Endings on YouTube</a> ·{" "}
+          <a href={spotifySearch(`${a.title} anime`)} rel="noopener nofollow" target="_blank" className="text-violet hover:underline">Search Spotify</a>
+        </p>
+      )}
       <AdSlot slot="themes-mid" />
       <p className="mt-8 text-sm text-muted">
         <Link href={animePath(a)} className="text-violet hover:underline">{a.title} overview</Link> ·{" "}
