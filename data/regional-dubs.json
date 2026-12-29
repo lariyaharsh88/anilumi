@@ -1246,8 +1246,8 @@
      },
      {
       "name": "Ani-One India (YouTube)",
-      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 12:00 p.m. IST (episode 22 on 14 Dec)",
-      "url": "https://www.youtube.com/watch?v=Amt6f89YisU"
+      "scope": "Free, one episode a day at 12:00 p.m. IST: Season 1 from episode 1 on 23 Nov to episode 24 on 16 Dec 2026; Blue Lock vs. U-20 Japan (Season 2) from episode 25 on 17 Dec (episode 36 on 28 Dec; the season ends with episode 38)",
+      "url": "https://www.youtube.com/watch?v=lT9STqMD3X0"
      }
     ],
     "added": "2026-11-15"
@@ -1263,8 +1263,8 @@
      },
      {
       "name": "Ani-One India (YouTube)",
-      "scope": "Free, from episode 1 on 23 Nov 2026, one episode a day at 8:00 p.m. IST (episode 21 on 13 Dec)",
-      "url": "https://www.youtube.com/watch?v=N6_JYmm0Vdg"
+      "scope": "Free, one episode a day at 8:00 p.m. IST: Season 1 from episode 1 on 23 Nov to episode 24 on 16 Dec 2026; Blue Lock vs. U-20 Japan (Season 2) from episode 25 on 17 Dec (episode 36 on 28 Dec; the season ends with episode 38)",
+      "url": "https://www.youtube.com/watch?v=IohSpB8Q0xQ"
      }
     ],
     "added": "2026-11-15"
@@ -1280,10 +1280,16 @@
     "https://animemirchi.com/ani-one-india-adds-blue-lock-tamil-telugu/",
     "https://www.youtube.com/watch?v=XEBYI_7FcCc",
     "https://www.youtube.com/watch?v=Amt6f89YisU",
-    "https://www.youtube.com/watch?v=N6_JYmm0Vdg"
+    "https://www.youtube.com/watch?v=N6_JYmm0Vdg",
+    "https://www.youtube.com/watch?v=kbpMm3qROgY",
+    "https://www.youtube.com/watch?v=lT9STqMD3X0",
+    "https://www.youtube.com/watch?v=lF1saQJ5B6w",
+    "https://www.youtube.com/watch?v=KhYipWIYTnw",
+    "https://www.youtube.com/watch?v=IohSpB8Q0xQ",
+    "https://www.youtube.com/watch?v=DAKsd6RP0MM"
    ],
-   "checked": "2026-12-14",
-   "note": "Progress: Ani-One India's daily Tamil and Telugu runs reached episodes 22 (Tamil, 14 Dec) and 21 (Telugu, 13 Dec); Season 1 has 24 episodes."
+   "checked": "2026-12-29",
+   "note": "Ani-One India finished Season 1 in Telugu on 16 Dec 2026 (episode 24) and went straight on to Blue Lock vs. U-20 Japan from 17 Dec (episode 25); episode 36 went up on 28 Dec, so the season should end about 30 Dec. Confidence kept at the entry's existing 'medium'."
   },
   {
    "s": "mashle",
@@ -4328,35 +4334,207 @@
     "https://www.youtube.com/watch?v=Qqm3V9kUFew",
     "https://www.youtube.com/playlist?list=PLaj6ZAjRTLBo",
     "https://www.youtube.com/watch?v=LTZhfLCRbB4",
-    "https://www.youtube.com/playlist?list=PLbW_gGTDKlrg"
+    "https://www.youtube.com/playlist?list=PLbW_gGTDKlrg",
+    "https://www.youtube.com/watch?v=g1v73AUqO24",
+    "https://www.youtube.com/watch?v=Q6o-pBbKRq0"
    ],
-   "note": "Muse India began a free Telugu dub of Hunter x Hunter (2011) on 13 Dec 2026 with episode 1, one episode a day (ANN, 14 Dec; upload times from the official channel). Hindi is on Muse's YouTube channels too.",
+   "note": "Progress: Muse India posted episode 16 on 28 Dec 2026, still one a day.",
    "ta": {
     "status": "available",
     "confidence": "high",
     "platforms": [
      {
       "name": "Muse India (YouTube)",
-      "scope": "From episode 1, free, one episode a day at 9:30 p.m. IST from 13 Dec 2026",
-      "url": "https://www.youtube.com/watch?v=Qqm3V9kUFew"
+      "scope": "From episode 1, free, one episode a day at 9:30 p.m. IST from 13 Dec 2026 (episode 16 on 28 Dec)",
+      "url": "https://www.youtube.com/watch?v=g1v73AUqO24"
      }
     ],
     "added": "2026-12-14"
    },
-   "checked": "2026-12-14",
+   "checked": "2026-12-29",
    "te": {
     "status": "available",
     "confidence": "high",
     "platforms": [
      {
       "name": "Muse India (YouTube)",
-      "scope": "From episode 1, free, one episode a day at 10:00 p.m. IST from 13 Dec 2026",
-      "url": "https://www.youtube.com/watch?v=LTZhfLCRbB4"
+      "scope": "From episode 1, free, one episode a day at 10:00 p.m. IST from 13 Dec 2026 (episode 16 on 28 Dec)",
+      "url": "https://www.youtube.com/watch?v=Q6o-pBbKRq0"
      }
     ],
     "added": "2026-12-14"
    }
+  },
+  {
+   "s": "grotesqqque",
+   "t": "Grotesqqque",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-14/netflix-lists-grotesqqque-anime-film-for-indian-release-on-december-24/.244749",
+    "https://www.netflix.com/in/title/83185761"
+   ],
+   "note": "Netflix India listed the omnibus film for 24 Dec 2026 (worldwide 25 Dec); its India title page lists English, Hindi, Japanese, Tamil and Telugu audio (checked 29 Dec 2026).",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 24 Dec 2026",
+      "url": "https://www.netflix.com/in/title/83185761"
+     }
+    ],
+    "added": "2026-12-29"
+   },
+   "checked": "2026-12-29",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 24 Dec 2026",
+      "url": "https://www.netflix.com/in/title/83185761"
+     }
+    ],
+    "added": "2026-12-29"
+   }
+  },
+  {
+   "s": "evangelion-1-0-you-are-not-alone",
+   "t": "Evangelion: 1.0 You Are (Not) Alone",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-07/netflix-lists-4-rebuild-of-evangelion-anime-films-in-india-for-december-18-release/.244500",
+    "https://www.netflix.com/in/title/83162991"
+   ],
+   "note": "Netflix added the four Rebuild of Evangelion films in India on 18 Dec 2026 (ANN). Netflix India's page for 'EVANGELION:1.11 You Are (Not) Alone.' lists English, Hindi, Japanese, Tamil and Telugu audio and subtitles (checked 29 Dec 2026).",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/83162991"
+     }
+    ],
+    "added": "2026-12-29"
+   },
+   "checked": "2026-12-29",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/83162991"
+     }
+    ],
+    "added": "2026-12-29"
+   }
+  },
+  {
+   "s": "evangelion-2-0-you-can-not-advance",
+   "t": "Evangelion: 2.0 You Can (Not) Advance",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-07/netflix-lists-4-rebuild-of-evangelion-anime-films-in-india-for-december-18-release/.244500",
+    "https://www.netflix.com/in/title/70129020"
+   ],
+   "note": "Netflix added the four Rebuild of Evangelion films in India on 18 Dec 2026 (ANN). Netflix India's page for 'EVANGELION:2.22 You Can (Not) Advance.' lists English, Hindi, Japanese, Tamil and Telugu audio and subtitles (checked 29 Dec 2026).",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/70129020"
+     }
+    ],
+    "added": "2026-12-29"
+   },
+   "checked": "2026-12-29",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/70129020"
+     }
+    ],
+    "added": "2026-12-29"
+   }
+  },
+  {
+   "s": "evangelion-3-0-you-can-not-redo",
+   "t": "Evangelion: 3.0 You Can (Not) Redo",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-07/netflix-lists-4-rebuild-of-evangelion-anime-films-in-india-for-december-18-release/.244500",
+    "https://www.netflix.com/in/title/70297628"
+   ],
+   "note": "Netflix added the four Rebuild of Evangelion films in India on 18 Dec 2026 (ANN). Netflix India's page for 'EVANGELION:3.33 You Can (Not) Redo.' lists English, Hindi, Japanese, Tamil and Telugu audio and subtitles (checked 29 Dec 2026).",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/70297628"
+     }
+    ],
+    "added": "2026-12-29"
+   },
+   "checked": "2026-12-29",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/70297628"
+     }
+    ],
+    "added": "2026-12-29"
+   }
+  },
+  {
+   "s": "evangelion-3-0-1-0",
+   "t": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "sources": [
+    "https://www.animenewsnetwork.com/news/2026-12-07/netflix-lists-4-rebuild-of-evangelion-anime-films-in-india-for-december-18-release/.244500",
+    "https://www.netflix.com/in/title/83163001"
+   ],
+   "note": "Netflix added the four Rebuild of Evangelion films in India on 18 Dec 2026 (ANN). Netflix India's page for 'EVANGELION:3.0+1.01 Thrice Upon a Time' lists English, Hindi, Japanese, Tamil and Telugu audio and subtitles (checked 29 Dec 2026). Prime Video India has also carried this film with a Hindi dub since 2021 (ANN), so it may still be there too.",
+   "ta": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/83163001"
+     }
+    ],
+    "added": "2026-12-29"
+   },
+   "checked": "2026-12-29",
+   "te": {
+    "status": "available",
+    "confidence": "high",
+    "platforms": [
+     {
+      "name": "Netflix",
+      "scope": "The film, from 18 Dec 2026",
+      "url": "https://www.netflix.com/in/title/83163001"
+     }
+    ],
+    "added": "2026-12-29"
+   }
   }
  ],
- "lastScan": "2026-12-14"
+ "lastScan": "2026-12-29"
 }
