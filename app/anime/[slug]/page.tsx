@@ -6,7 +6,7 @@ import { workType, workId, isoDuration } from "@/lib/ld";
 import Link from "@/components/Link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { getAniListId, publicGenres, getAnimeBySlug, getCharacters, getEpisodes, getEpisodesAt, listAnime, getRelations, getLastAiredBest, getProductions, buildWatchOrder, type LastAired, type WatchOrder, comparePath, COMPARE_MIN_MEMBERS, franchiseRoot, airingNotice, episodePath, posterUrl, fmtDate, statusLabel, subtypeLabel, animePath, weekdayOf, runtimeMinutes, fmtMinutes, isFuture, Anime, airedOnly, type AiringNotice } from "@/lib/kitsu";
+import { getAniListId, publicGenres, getAnimeBySlug, getCharacters, getEpisodes, getEpisodesAt, listAnime, getRelations, getLastAiredBest, getProductions, buildWatchOrder, type LastAired, type WatchOrder, comparePath, COMPARE_MIN_MEMBERS, MONTH_ONLY, franchiseRoot, airingNotice, episodePath, posterUrl, fmtDate, statusLabel, subtypeLabel, animePath, weekdayOf, runtimeMinutes, fmtMinutes, isFuture, Anime, airedOnly, type AiringNotice } from "@/lib/kitsu";
 import { abs, OG_BASE, TWITTER_BASE } from "@/lib/site";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
@@ -231,7 +231,7 @@ export default async function AnimePage({ params }: Props) {
       ? relations.find((r) => r.anime.id === pick.id)?.anime ?? { ...pick, status: pick.startDate && !isFuture(pick.startDate) ? "finished" : "upcoming" }
       : pick;
     const al = kNext ? null : await getAniListSequel(a.id).catch(() => null);
-    sequel = kNext ? { ...kNext, href: animePath(kNext) } : al ? { title: al.title, status: al.status, startDate: al.startDate, endDate: null, expected: al.expected } : null;
+    sequel = kNext ? { ...kNext, href: animePath(kNext), expected: MONTH_ONLY[kNext.slug] ?? null } : al ? { title: al.title, status: al.status, startDate: al.startDate, endDate: null, expected: al.expected } : null;
   }
   const verdict = askSequel ? sequelVerdict(a, sequel) : null;
   const dist = a.ratingDist || null;

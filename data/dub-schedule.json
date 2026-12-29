@@ -942,11 +942,12 @@
    "episodes": 12,
    "released": null,
    "delay": null,
-   "note": "Hindi, Tamil and Telugu listed by Anime Mirchi at Sundays 1:30 p.m. IST; not confirmed elsewhere. Weekly through about March 2027 (24-25 episodes). Checked 7 Dec 2026: No episode on 1 Nov (episode 5 moved to 8 Nov). No episode total announced (checked 14 Dec 2026). Finished 27 Dec 2026 (checked 29 Dec 2026).",
+   "note": "Hindi, Tamil and Telugu listed by Anime Mirchi at Sundays 1:30 p.m. IST. No episode on 1 Nov (episode 5 moved to 8 Nov). Finished 27 Dec 2026 after 12 episodes (Anime Corner's schedule, checked 29 Dec 2026); an early estimate of 24-25 episodes running to March didn't hold.",
    "url": "https://animemirchi.com/netflix-fall-2026-hindi-tamil-telugu-dub-anime/",
    "confidence": "medium",
    "sources": [
-    "https://animemirchi.com/netflix-fall-2026-hindi-tamil-telugu-dub-anime/"
+    "https://animemirchi.com/netflix-fall-2026-hindi-tamil-telugu-dub-anime/",
+    "https://animecorner.me/db/anime/blue-box-season-2/schedule"
    ],
    "skipped": 1
   },

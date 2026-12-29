@@ -11,7 +11,7 @@ import Link from "@/components/Link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import HindiDubCallout from "@/components/HindiDubCallout";
-import { getAnimeBySlug, getAniListId, buildWatchOrder, getRelations, kitsuByAniListIds, animePath, posterUrl, fmtDate, statusLabel, subtypeLabel, type Anime } from "@/lib/kitsu";
+import { getAnimeBySlug, getAniListId, buildWatchOrder, getRelations, kitsuByAniListIds, MONTH_ONLY, animePath, posterUrl, fmtDate, statusLabel, subtypeLabel, type Anime } from "@/lib/kitsu";
 import { getAniListSequel } from "@/lib/anilist";
 import { sequelVerdict, seasonGaps, humanMonths, type SequelLike, type SequelKind } from "@/lib/sequel";
 import { continuationFor } from "@/lib/filler";
@@ -38,7 +38,7 @@ async function load(slug: string) {
   const idx = chain.findIndex((x) => x.id === a.id);
   let next: (SequelLike & { anime?: Anime }) | null = null;
   const kitsuNext = (idx >= 0 ? chain[idx + 1] : undefined) ?? rels.find((r) => r.role === "sequel")?.anime;
-  if (kitsuNext) next = { ...kitsuNext, anime: kitsuNext };
+  if (kitsuNext) next = { ...kitsuNext, anime: kitsuNext, expected: MONTH_ONLY[kitsuNext.slug] ?? null };
   else if (al) {
     // Kitsu doesn't list it yet; AniList does. Link it if Kitsu has the entry under another relation.
     const k = (await kitsuByAniListIds([al.anilistId])).get(al.anilistId);

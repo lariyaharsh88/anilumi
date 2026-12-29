@@ -1695,6 +1695,41 @@
       "season": 2,
       "name": "Gachiakuta",
       "headline": "Coming in 2027 ({asOf})"
+    },
+    "dungeon-meshi": {
+      "status": "announced",
+      "what": "Season 2 is coming to Netflix worldwide in October 2027, from Studio TRIGGER; Netflix hasn't given a day",
+      "announced": "2026-07-04",
+      "by": "Netflix and Studio TRIGGER at Anime Expo 2026, with a key visual",
+      "window": "October 2027",
+      "confidence": "high",
+      "sources": [
+        "https://www.animenewsnetwork.com/news/2026-07-04/delicious-in-dungeon-anime-2nd-season-debuts-on-netflix-in-october-2027/.239298",
+        "https://www.whats-on-netflix.com/news/netflix-original-anime-series-delicious-in-dungeon-coming-to-netflix-in-october-2027/",
+        "https://animecorner.me/delicious-in-dungeon-season-2-reveals-october-2027-netflix-release-date/"
+      ],
+      "notes": "Checked 2026-12-29. Kitsu's 31 October 2027 is a placeholder (lib/kitsu.ts MONTH_ONLY drops it); no source gives a day.",
+      "season": 2,
+      "name": "Delicious in Dungeon",
+      "headline": "October 2027 on Netflix, Day TBA ({asOf})"
+    },
+    "tokidoki-bosotto-russiago-de-dereru-tonari-no-alya-san": {
+      "status": "announced",
+      "what": "Season 2 is confirmed for 2027 after a delay from 2026; no month or date yet",
+      "announced": "2025-07-03",
+      "by": "Kadokawa announced Season 2 for 2026 in July 2025; a later teaser moved it to 2027",
+      "window": "2027",
+      "confidence": "high",
+      "sources": [
+        "https://www.animenewsnetwork.com/news/2025-07-03/alya-sometimes-hides-her-feelings-in-russian-2nd-season-anime-debuts-in-2026/.226258",
+        "https://comicbook.com/anime/news/after-major-delay-2027-romance-anime-shares-new-look-ahead-of-season-2-premiere/",
+        "https://www.animenewsnetwork.com/.235843"
+      ],
+      "notes": "Checked 2026-12-29. AniList lists start 2027 with no month. Kitsu's 31 Dec 2026 is a placeholder (lib/kitsu.ts MONTH_ONLY drops it), so it isn't a winter 2027 show.",
+      "season": 2,
+      "name": "Alya Sometimes Hides Her Feelings in Russian",
+      "label": "Alya Season 2",
+      "headline": "Coming in 2027, Date TBA ({asOf})"
     }
   }
 }

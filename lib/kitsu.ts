@@ -150,8 +150,18 @@ export function withStatusFix<T extends Pick<Anime, "id" | "status" | "endDate" 
   return fix ? { ...a, status: "finished", endDate: a.endDate || fix.endDate, nextRelease: null, episodeCount: a.episodeCount || fix.episodes } : a;
 }
 
+/**
+ * Upcoming entries whose official date is a month or year only, where Kitsu shows a placeholder day as if it were
+ * the premiere (Delicious in Dungeon Season 2: Netflix said "October 2027", Kitsu has 31 Oct; Alya Season 2: "2027",
+ * Kitsu has 31 Dec 2026). The day is dropped and the window shown instead. Remove an entry once the real date is out.
+ */
+export const MONTH_ONLY: Record<string, string> = { "dungeon-meshi-season-2": "October 2027", "Tokidoki-Bosotto-Russiago-de-Dereru-Tonari-no-Alyasan-Season-2": "2027" };
+export function withMonthOnly<T extends Pick<Anime, "slug" | "status" | "startDate">>(a: T): T {
+  return a.status !== "finished" && a.status !== "current" && MONTH_ONLY[a.slug] ? { ...a, startDate: null } : a;
+}
+
 function normalizeAnime(r: JsonApiResource, included: JsonApiResource[] = []): Anime {
-  return withStatusFix(normalizeRaw(r, included));
+  return withMonthOnly(withStatusFix(normalizeRaw(r, included)));
 }
 
 function normalizeRaw(r: JsonApiResource, included: JsonApiResource[] = []): Anime {

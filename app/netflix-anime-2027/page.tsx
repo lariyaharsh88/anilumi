@@ -117,8 +117,8 @@ export default function NetflixAnime2027() {
 
       {running.length > 0 && (
         <section className="reveal mt-12" aria-labelledby="run-h">
-          <h2 id="run-h" className="h-section mb-1">Still airing from late 2026</h2>
-          <p className="mb-4 text-sm text-muted">Started before January and carry on into {YEAR}.</p>
+          <h2 id="run-h" className="h-section mb-1">Just before {YEAR}: late 2026 releases</h2>
+          <p className="mb-4 text-sm text-muted">Started on Netflix in late 2026; some are still airing into {YEAR}.</p>
           <ol className="grid gap-3 lg:grid-cols-2">{running.map((t) => <Row key={t.t} t={t} />)}</ol>
         </section>
       )}
