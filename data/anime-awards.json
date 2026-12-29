@@ -1,0 +1,764 @@
+{
+  "checked": "2026-12-29",
+  "edition2027": {
+    "announced": false,
+    "ceremony": null,
+    "nominees": null,
+    "voting": null,
+    "eligibility": null,
+    "notes": "No official announcement of the 2027 (11th) Crunchyroll Anime Awards found as of 29 Dec 2026. Crunchyroll News has no story tagged 'Anime Awards 2027' or 'Crunchyroll Anime Awards 2027', and a scan of ~2,400 Crunchyroll News stories from 19 Jun to 29 Dec 2026 found none about it. ANN has no 2027 coverage either. Do not confuse it with the separate 'Nippon Anime Awards' (Association of Japanese Animations), set for 21 Nov 2027 at SGC Hall Ariake, Tokyo. Likely, NOT confirmed: Crunchyroll's Dec 2024 release said future eligibility would be January to December, so 2027 nominees would probably come from anime that premiered in 2026. Going by the 2026 timing, a date announcement could come around late January 2027, with nominees and voting in early April and the ceremony in late May. A fan-wiki page (ideas.fandom.com) describing an '11th Crunchyroll Anime Awards' is fan fiction; ignore it. The official site crunchyroll.com/animeawards blocked automated fetches (403), so it could not be checked directly.",
+    "sources": [
+      "https://www.crunchyroll.com/news/tag/Crunchyroll%20Anime%20Awards%202026",
+      "https://www.animenewsnetwork.com/press-release/2024-12-16/crunchyroll-anime-awards-returns-25-may/.219153",
+      "https://www.animenewsnetwork.com/news/2026-11-02/new-nippon-anime-awards-event-announced-for-november-2027/.243447",
+      "https://www.crunchyroll.com/news/latest/2026/11/6/nippon-anime-awards-announced-november-21-2027"
+    ]
+  },
+  "pattern": [
+    {
+      "edition": "2026",
+      "number": 10,
+      "dateAnnounced": "2026-01-28",
+      "nominees": "2026-04-02",
+      "votingFrom": "2026-04-02",
+      "votingTo": "2026-04-15",
+      "votingNote": "At launch Crunchyroll said voting closed 14 Apr 2026, 11:59:59 p.m. PT. Its 9 Apr article says 'through April 15 at 11:59 p.m.' PT, and Wikipedia gives 15 Apr. So the close was most likely extended by one day.",
+      "ceremony": "2026-05-23",
+      "place": "Grand Prince Hotel Shin Takanawa, Tokyo, Japan",
+      "eligibility": "Anime that premiered 1 Jan to 31 Dec 2025",
+      "categories": 32,
+      "votes": "73 million (record)",
+      "sources": [
+        "https://www.crunchyroll.com/news/announcements/2026/1/28/anime-awards-2026-air-date-yoko-takahashi-evangelion",
+        "https://www.crunchyroll.com/news/announcements/2026/4/2/anime-awards-2026-nominees-full-list",
+        "https://www.crunchyroll.com/news/announcements/2026/4/9/the-weeknd-crunchyroll-anime-awards-2026",
+        "https://www.crunchyroll.com/news/guides/2026/1/28/anime-awards-2026-guide",
+        "https://www.animenewsnetwork.com/press-release/2026-05-24/crunchyroll-reveals-2026-anime-awards-winners-in-tokyo-after-record-73-million-votes-cast-globally/.237756",
+        "https://en.wikipedia.org/wiki/10th_Crunchyroll_Anime_Awards"
+      ]
+    },
+    {
+      "edition": "2025",
+      "number": 9,
+      "dateAnnounced": "December 2024 (Crunchyroll press release, ANN 16 Dec 2024; first presenter revealed at CCXP, São Paulo)",
+      "nominees": "2025-04-03",
+      "votingFrom": "2025-04-03",
+      "votingTo": "2025-04-14",
+      "ceremony": "2025-05-25",
+      "place": "Grand Prince Hotel Shin Takanawa, Tokyo, Japan",
+      "eligibility": "One-time extended window, 1 Oct 2023 to Dec 2024 (ANN's release says '30th December 2024'; Wikipedia says December 2024)",
+      "categories": 32,
+      "votes": "51 million",
+      "sources": [
+        "https://www.animenewsnetwork.com/press-release/2024-12-16/crunchyroll-anime-awards-returns-25-may/.219153",
+        "https://www.crunchyroll.com/news/announcements/2025/4/3/anime-awards-2025-nominees-full-list",
+        "https://www.crunchyroll.com/news/announcements/2025/4/3/anime-awards-2025-voting-start-with-nominees-and-presenter-reveals",
+        "https://www.crunchyroll.com/news/guides/2025/3/29/anime-awards-2025-ultimate-guide",
+        "https://en.wikipedia.org/wiki/9th_Crunchyroll_Anime_Awards"
+      ]
+    },
+    {
+      "edition": "2024",
+      "number": 8,
+      "dateAnnounced": "Categories and judges revealed 5 Dec 2023 (per Wikipedia)",
+      "nominees": "2024-01-17",
+      "votingFrom": "2024-01-17",
+      "votingTo": "2024-01-27",
+      "ceremony": "2024-03-02",
+      "place": "Grand Prince Hotel New Takanawa, Tokyo, Japan (per Wikipedia)",
+      "eligibility": "Anime released Oct 2022 to Sep 2023 (per Wikipedia)",
+      "categories": 32,
+      "votes": "34 million",
+      "sources": [
+        "https://www.crunchyroll.com/news/announcements/2024/1/17/anime-awards-2024-nominees-full-list",
+        "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year",
+        "https://en.wikipedia.org/wiki/8th_Crunchyroll_Anime_Awards"
+      ]
+    }
+  ],
+  "categoriesEdition": "2026",
+  "categories": [
+    "Anime of the Year",
+    "Film of the Year",
+    "Best Continuing Series",
+    "Best New Series",
+    "Best Original Anime",
+    "Best Animation",
+    "Best Character Design",
+    "Best Director",
+    "Best Background Art",
+    "Best Romance Anime",
+    "Best Comedy Anime",
+    "Best Action Anime",
+    "Best Isekai Anime",
+    "Best Drama Anime",
+    "Best Slice of Life Anime",
+    "Best Main Character",
+    "Best Supporting Character",
+    "\"Must Protect At All Costs\" Character",
+    "Best Anime Song",
+    "Best Score",
+    "Best Opening Sequence",
+    "Best Ending Sequence",
+    "Best Anime Voice Artist Performance (Japanese)",
+    "Best Anime Voice Artist Performance (Arabic)",
+    "Best Anime Voice Artist Performance (Brazilian Portuguese)",
+    "Best Anime Voice Artist Performance (Castilian Spanish)",
+    "Best Anime Voice Artist Performance (English)",
+    "Best Anime Voice Artist Performance (French)",
+    "Best Anime Voice Artist Performance (German)",
+    "Best Anime Voice Artist Performance (Italian)",
+    "Best Anime Voice Artist Performance (Latin Spanish)",
+    "Best Anime Voice Artist Performance (Hindi)"
+  ],
+  "categoriesSource": [
+    "https://www.crunchyroll.com/news/announcements/2026/4/2/anime-awards-2026-nominees-full-list",
+    "https://www.crunchyroll.com/news/guides/2026/1/28/anime-awards-2026-guide",
+    "https://www.crunchyroll.com/news/announcements/2026/1/28/anime-awards-2026-air-date-yoko-takahashi-evangelion"
+  ],
+  "categoryNotes": "The 2025 edition had the same 32 categories. It added Best Isekai Anime, Best Background Art and the Hindi voice category, and renamed Best Film to Film of the Year. The 2024 edition had different categories: Best Film, Best Cinematography, Best Art Direction and Best Fantasy, and no Isekai, Background Art or Hindi. Since 2025 there is no Best Fantasy category.",
+  "winners": {
+    "2026": [
+      {
+        "category": "Anime of the Year",
+        "winner": "My Hero Academia FINAL SEASON",
+        "anime": "My Hero Academia FINAL SEASON",
+        "slug": "boku-no-hero-academia-final-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Film of the Year",
+        "winner": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "slug": "Kimetsu-no-Yaiba-Mugenjou-hen",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Continuing Series",
+        "winner": "ONE PIECE",
+        "anime": "ONE PIECE",
+        "slug": "one-piece",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best New Series",
+        "winner": "Gachiakuta",
+        "anime": "Gachiakuta",
+        "slug": "gachiakuta",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Original Anime",
+        "winner": "Lazarus",
+        "anime": "Lazarus",
+        "slug": "lazarus",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Animation",
+        "winner": "Solo Leveling Season 2 -Arise from the Shadow-",
+        "anime": "Solo Leveling Season 2 -Arise from the Shadow-",
+        "slug": "Solo-Leveling-Season-2-Arise-from-the-Shadow",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Character Design",
+        "winner": "Gachiakuta",
+        "anime": "Gachiakuta",
+        "slug": "gachiakuta",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Director",
+        "winner": "Akinori Fudesaka, Norihiro Naganuma",
+        "anime": "The Apothecary Diaries Season 2",
+        "slug": "kusuriya-no-hitorigoto-2nd-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Background Art",
+        "winner": "Gachiakuta",
+        "anime": "Gachiakuta",
+        "slug": "gachiakuta",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Romance Anime",
+        "winner": "The Fragrant Flower Blooms With Dignity",
+        "anime": "The Fragrant Flower Blooms With Dignity",
+        "slug": "kaoru-hana-wa-rin-to-saku",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Comedy Anime",
+        "winner": "DAN DA DAN Season 2",
+        "anime": "DAN DA DAN Season 2",
+        "slug": "dandadan-2",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Action Anime",
+        "winner": "Solo Leveling Season 2 -Arise from the Shadow-",
+        "anime": "Solo Leveling Season 2 -Arise from the Shadow-",
+        "slug": "Solo-Leveling-Season-2-Arise-from-the-Shadow",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Isekai Anime",
+        "winner": "Re:ZERO -Starting Life in Another World- Season 3",
+        "anime": "Re:ZERO -Starting Life in Another World- Season 3",
+        "slug": "re-zero-kara-hajimeru-isekai-seikatsu-3",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Drama Anime",
+        "winner": "The Apothecary Diaries Season 2",
+        "anime": "The Apothecary Diaries Season 2",
+        "slug": "kusuriya-no-hitorigoto-2nd-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Slice of Life Anime",
+        "winner": "SPY x FAMILY Season 3",
+        "anime": "SPY x FAMILY Season 3",
+        "slug": "spy-x-family-season-3",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Main Character",
+        "winner": "Maomao",
+        "anime": "The Apothecary Diaries Season 2",
+        "slug": "kusuriya-no-hitorigoto-2nd-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Supporting Character",
+        "winner": "Katsuki Bakugo",
+        "anime": "My Hero Academia FINAL SEASON",
+        "slug": "boku-no-hero-academia-final-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "\"Must Protect At All Costs\" Character",
+        "winner": "Anya Forger",
+        "anime": "SPY x FAMILY Season 3",
+        "slug": "spy-x-family-season-3",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Anime Song",
+        "winner": "\"IRIS OUT\" by Kenshi Yonezu",
+        "anime": "Chainsaw Man – The Movie: Reze Arc",
+        "slug": "Chainsaw-Man--The-Movie-Reze-Arc",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Score",
+        "winner": "Yuki Kajiura, Go Shiina",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "slug": "Kimetsu-no-Yaiba-Mugenjou-hen",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Opening Sequence",
+        "winner": "\"On The Way\" by AiNA THE END",
+        "anime": "DAN DA DAN Season 2",
+        "slug": "dandadan-2",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Ending Sequence",
+        "winner": "\"I\" by BUMP OF CHICKEN",
+        "anime": "My Hero Academia FINAL SEASON",
+        "slug": "boku-no-hero-academia-final-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Anime Voice Artist Performance (Japanese)",
+        "winner": "Aoi Yuki as Maomao",
+        "anime": "The Apothecary Diaries Season 2",
+        "slug": "kusuriya-no-hitorigoto-2nd-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      },
+      {
+        "category": "Best Anime Voice Artist Performance (English)",
+        "winner": "Lucien Dodge as Akaza",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "slug": "Kimetsu-no-Yaiba-Mugenjou-hen",
+        "source": "https://www.animenewsnetwork.com/press-release/2026-05-24/crunchyroll-reveals-2026-anime-awards-winners-in-tokyo-after-record-73-million-votes-cast-globally/.237756"
+      }
+    ],
+    "2025": [
+      {
+        "category": "Anime of the Year",
+        "winner": "Solo Leveling",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Film of the Year",
+        "winner": "Look Back",
+        "anime": "Look Back",
+        "slug": "look-back",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Continuing Series",
+        "winner": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+        "slug": "Kimetsu-no-Yaiba-Hashira-Geikohen",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best New Series",
+        "winner": "Solo Leveling",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Original Anime",
+        "winner": "Ninja Kamui",
+        "anime": "Ninja Kamui",
+        "slug": "ninja-kamui",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Animation",
+        "winner": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+        "slug": "Kimetsu-no-Yaiba-Hashira-Geikohen",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Character Design",
+        "winner": "DAN DA DAN",
+        "anime": "DAN DA DAN",
+        "slug": "DAN-DA-DAN",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Director",
+        "winner": "Keiichiro Saito",
+        "anime": "Frieren: Beyond Journey's End",
+        "slug": "sousou-no-frieren",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Background Art",
+        "winner": "Frieren: Beyond Journey's End",
+        "anime": "Frieren: Beyond Journey's End",
+        "slug": "sousou-no-frieren",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Romance Anime",
+        "winner": "Blue Box",
+        "anime": "Blue Box",
+        "slug": "ao-no-hako",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Comedy Anime",
+        "winner": "MASHLE: MAGIC AND MUSCLES The Divine Visionary Candidate Exam Arc",
+        "anime": "MASHLE: MAGIC AND MUSCLES The Divine Visionary Candidate Exam Arc",
+        "slug": "mashle-season-2",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Action Anime",
+        "winner": "Solo Leveling",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Isekai Anime",
+        "winner": "Re:ZERO -Starting Life in Another World- Season 3",
+        "anime": "Re:ZERO -Starting Life in Another World- Season 3",
+        "slug": "re-zero-kara-hajimeru-isekai-seikatsu-3",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Drama Anime",
+        "winner": "Frieren: Beyond Journey's End",
+        "anime": "Frieren: Beyond Journey's End",
+        "slug": "sousou-no-frieren",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Slice of Life Anime",
+        "winner": "Makeine: Too Many Losing Heroines!",
+        "anime": "Makeine: Too Many Losing Heroines!",
+        "slug": "make-heroine-ga-oosugiru",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Main Character",
+        "winner": "Sung Jinwoo",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Supporting Character",
+        "winner": "Fern",
+        "anime": "Frieren: Beyond Journey's End",
+        "slug": "sousou-no-frieren",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "\"Must Protect At All Costs\" Character",
+        "winner": "Anya Forger",
+        "anime": "SPY x FAMILY Season 2",
+        "slug": "spy-x-family-season-2",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Anime Song",
+        "winner": "\"Otonoke\" by Creepy Nuts",
+        "anime": "DAN DA DAN",
+        "slug": "DAN-DA-DAN",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Score",
+        "winner": "Hiroyuki Sawano",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Opening Sequence",
+        "winner": "\"Otonoke\" by Creepy Nuts",
+        "anime": "DAN DA DAN",
+        "slug": "DAN-DA-DAN",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Ending Sequence",
+        "winner": "\"request\" by krage",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Anime Voice Artist Performance (Japanese)",
+        "winner": "Aoi Yuki as Maomao",
+        "anime": "The Apothecary Diaries",
+        "slug": "kusuriya-no-hitorigoto",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "category": "Best Anime Voice Artist Performance (English)",
+        "winner": "Aleks Le as Sung Jinwoo",
+        "anime": "Solo Leveling",
+        "slug": "solo-leveling",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      }
+    ],
+    "2024": [
+      {
+        "category": "Anime of the Year",
+        "winner": "JUJUTSU KAISEN Season 2",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Continuing Series",
+        "winner": "One Piece",
+        "anime": "One Piece",
+        "slug": "one-piece",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best New Series",
+        "winner": "Chainsaw Man",
+        "anime": "Chainsaw Man",
+        "slug": "chainsaw-man",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Film",
+        "winner": "Suzume",
+        "anime": "Suzume",
+        "slug": "suzume-no-tojimari",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Original Anime",
+        "winner": "Buddy Daddies",
+        "anime": "Buddy Daddies",
+        "slug": "buddy-daddies",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Animation",
+        "winner": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+        "slug": "kimetsu-no-yaiba-katanakaji-no-satohen",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Character Design",
+        "winner": "JUJUTSU KAISEN Season 2",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Director",
+        "winner": "Shota Goshozono",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Cinematography",
+        "winner": "JUJUTSU KAISEN Season 2",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Art Direction",
+        "winner": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+        "slug": "kimetsu-no-yaiba-katanakaji-no-satohen",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Romance",
+        "winner": "Horimiya: The Missing Pieces",
+        "anime": "Horimiya: The Missing Pieces",
+        "slug": "horimiya-piece",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Comedy",
+        "winner": "SPY x FAMILY Season 1 Cour 2",
+        "anime": "SPY x FAMILY Season 1 Cour 2",
+        "slug": "spy-x-family-part-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Action",
+        "winner": "JUJUTSU KAISEN Season 2",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Fantasy",
+        "winner": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+        "anime": "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc",
+        "slug": "kimetsu-no-yaiba-katanakaji-no-satohen",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Drama",
+        "winner": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+        "anime": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+        "slug": "shingeki-no-kyojin-the-final-season-part-3",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Slice of Life",
+        "winner": "BOCCHI THE ROCK!",
+        "anime": "BOCCHI THE ROCK!",
+        "slug": "bocchi-the-rock",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Main Character",
+        "winner": "Monkey D. Luffy",
+        "anime": "One Piece",
+        "slug": "one-piece",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Supporting Character",
+        "winner": "Satoru Gojo",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "\"Must Protect At All Costs\" Character",
+        "winner": "Anya Forger",
+        "anime": "SPY x FAMILY Season 1 Cour 2",
+        "slug": "spy-x-family-part-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Anime Song",
+        "winner": "\"Idol\" by YOASOBI",
+        "anime": "OSHI NO KO",
+        "slug": "oshi-no-ko",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Score",
+        "winner": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+        "anime": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+        "slug": "shingeki-no-kyojin-the-final-season-part-3",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Opening Sequence",
+        "winner": "\"Where Our Blue Is\" by Tatsuya Kitani",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Ending Sequence",
+        "winner": "\"Akari\" by Soushi Sakiyama",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Voice Artist Performance (Japanese)",
+        "winner": "Yuuichi Nakamura as Satoru Gojo",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      },
+      {
+        "category": "Best Voice Artist Performance (English)",
+        "winner": "Ryan Colt Levy as Denji",
+        "anime": "Chainsaw Man",
+        "slug": "chainsaw-man",
+        "source": "https://www.crunchyroll.com/news/latest/2024/3/2/anime-awards-2024-winners-anime-of-the-year"
+      }
+    ]
+  },
+  "winnersNotes": "Taken from Crunchyroll's official winners pages. Only the Japanese and English voice categories are listed here; Hindi is under 'india'. 2026 Best Score = Demon Slayer: Kimetsu no Yaiba Infinity Castle (composers Yuki Kajiura and Go Shiina, from Crunchyroll's nominee list and the ANN press release). 2026 also gave Tatsuya Nagamine a non-voted Global Impact Award (press coverage, not verified on Crunchyroll). Slugs are canonical AniLumi slugs; each returned 200 at https://anilumi.in/anime/<slug> with plain curl on 29 Dec 2026. Mixed-case slugs (e.g. Kimetsu-no-Yaiba-Mugenjou-hen) are the canonical form.",
+  "india": {
+    "notes": "Yes, there is a Hindi category: 'Best Anime Voice Artist Performance (Hindi)'. It was added for the 2025 edition (announced Dec 2024 alongside Best Isekai), so 2024 had no Hindi category and no 2024 winner. 2025 was the first-ever Hindi prize (ANN). Indian fans can vote: Crunchyroll's 2026 winners release lists India among the five most engaged voting countries (with Brazil, Germany, Mexico and the US). No official rule restricting Indian voters was found, though the official rules page could not be fetched. The 2025 ceremony stream was offered in nine languages including Hindi. Indian actor Rashmika Mandanna was a 2026 presenter. AniLumi already has pages for both Hindi winners: https://anilumi.in/hindi-voice-artist/lohit-sharma and https://anilumi.in/hindi-voice-artist/abhishek-sharma (both 200).",
+    "winners": [
+      {
+        "edition": "2025",
+        "category": "Best Anime Voice Artist Performance (Hindi)",
+        "winner": "Lohit Sharma as Satoru Gojo",
+        "anime": "JUJUTSU KAISEN Season 2",
+        "slug": "jujutsu-kaisen-2",
+        "source": "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list"
+      },
+      {
+        "edition": "2026",
+        "category": "Best Anime Voice Artist Performance (Hindi)",
+        "winner": "Abhishek Sharma as Jinshi",
+        "anime": "The Apothecary Diaries Season 2",
+        "slug": "kusuriya-no-hitorigoto-2nd-season",
+        "source": "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list"
+      }
+    ],
+    "nominees": {
+      "2025": {
+        "source": "https://www.crunchyroll.com/news/announcements/2025/4/3/anime-awards-2025-nominees-full-list",
+        "list": [
+          {
+            "artist": "Abhishek Sharma",
+            "character": "Einar",
+            "anime": "VINLAND SAGA SEASON 2",
+            "slug": "vinland-saga-season-2"
+          },
+          {
+            "artist": "Lohit Sharma",
+            "character": "Satoru Gojo",
+            "anime": "JUJUTSU KAISEN Season 2",
+            "slug": "jujutsu-kaisen-2"
+          },
+          {
+            "artist": "Natasha John",
+            "character": "Frieren",
+            "anime": "Frieren: Beyond Journey's End",
+            "slug": "sousou-no-frieren"
+          },
+          {
+            "artist": "Rajesh Shukla",
+            "character": "Sung Jinwoo",
+            "anime": "Solo Leveling",
+            "slug": "solo-leveling"
+          },
+          {
+            "artist": "Ranjit R Tiwari",
+            "character": "Yoichi Isagi",
+            "anime": "BLUE LOCK 2nd Season",
+            "slug": "Blue-Lock-VS-U20-JAPAN"
+          },
+          {
+            "artist": "Rushikesh Phunse",
+            "character": "Kafka Hibino",
+            "anime": "Kaiju No. 8",
+            "slug": "kaijuu-8-gou"
+          }
+        ]
+      },
+      "2026": {
+        "source": "https://www.crunchyroll.com/news/guides/2026/1/28/anime-awards-2026-guide",
+        "list": [
+          {
+            "artist": "Abhishek Sharma",
+            "character": "Jinshi",
+            "anime": "The Apothecary Diaries Season 2",
+            "slug": "kusuriya-no-hitorigoto-2nd-season"
+          },
+          {
+            "artist": "Akshita Mishra",
+            "character": "Koyuki",
+            "anime": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+            "slug": "Kimetsu-no-Yaiba-Mugenjou-hen"
+          },
+          {
+            "artist": "Heena Malik",
+            "character": "Reze",
+            "anime": "Chainsaw Man – The Movie: Reze Arc",
+            "slug": "Chainsaw-Man--The-Movie-Reze-Arc"
+          },
+          {
+            "artist": "Merlyn James",
+            "character": "Anya Forger",
+            "anime": "SPY x FAMILY Season 3",
+            "slug": "spy-x-family-season-3"
+          },
+          {
+            "artist": "Rajesh Shukla",
+            "character": "Sung Jinwoo",
+            "anime": "Solo Leveling Season 2 -Arise from the Shadow-",
+            "slug": "Solo-Leveling-Season-2-Arise-from-the-Shadow"
+          },
+          {
+            "artist": "Shilpie Pandey",
+            "character": "Lufas Maphaahl",
+            "anime": "A Wild Last Boss Appeared!",
+            "slug": "yasei-no-last-boss-ga-arawareta"
+          }
+        ]
+      }
+    },
+    "sources": [
+      "https://www.crunchyroll.com/news/latest/2025/5/24/anime-awards-2025-winners-list",
+      "https://www.crunchyroll.com/news/latest/2026/5/22/anime-awards-2026-winners-list",
+      "https://www.animenewsnetwork.com/news/2025-05-26/lohit-sharma-wins-best-hindi-voice-artist-performance-at-crunchyroll-anime-awards/.224787",
+      "https://www.animenewsnetwork.com/press-release/2024-12-16/crunchyroll-anime-awards-returns-25-may/.219153",
+      "https://www.animenewsnetwork.com/press-release/2026-05-24/crunchyroll-reveals-2026-anime-awards-winners-in-tokyo-after-record-73-million-votes-cast-globally/.237756",
+      "https://www.crunchyroll.com/news/guides/2025/3/29/anime-awards-2025-ultimate-guide",
+      "https://www.crunchyroll.com/news/announcements/2026/4/2/anime-awards-2026-voting-goes-live-as-rza-winston-duke-and-more-join-the-live-show"
+    ]
+  },
+  "voting": {
+    "how": "Two rounds. First, an independent international judges panel picks six nominees per category from eligible titles. Second, fans vote alongside the judges to decide each winner. Where to vote: in 2026 on the official Anime Awards website (crunchyroll.com/animeawards), on Crunchyroll, and for the first time on MyAnimeList; in 2025 on the website or the Crunchyroll app. Account: you log in with an email address or phone number (2025 guide); ANN also says voting requires account registration. A paid Crunchyroll subscription is not mentioned as a requirement in any source found. How often: once per day, picking one winner in each category, for the whole voting window (about 12 to 13 days in early April). Your previous day's ballot can be resubmitted with one click. Weighting: according to an ANN Answerman column (not an official Crunchyroll statement), since 2022 winners have been decided 70% by the jury and 30% by fans.",
+    "source": [
+      "https://www.crunchyroll.com/news/guides/2025/3/29/anime-awards-2025-ultimate-guide",
+      "https://www.crunchyroll.com/news/guides/2026/1/28/anime-awards-2026-guide",
+      "https://www.crunchyroll.com/news/announcements/2026/4/2/anime-awards-2026-voting-goes-live-as-rza-winston-duke-and-more-join-the-live-show",
+      "https://www.crunchyroll.com/news/announcements/2026/4/9/the-weeknd-crunchyroll-anime-awards-2026",
+      "https://www.animenewsnetwork.com/answerman/2026-05-04/.237054"
+    ]
+  }
+}

@@ -157,7 +157,8 @@ export default function BestAnimeOfYear() {
           <h2 id="hindi-h" className="h-section mb-1">🇮🇳 The best {Y} anime in Hindi</h2>
           <p className="mb-4 text-sm text-muted">{Y} shows with an official Hindi dub, best rated first. <Link href="/hindi-dub" className="text-violet hover:underline">All Hindi dubbed anime →</Link></p>
           <ol className="grid gap-3 sm:grid-cols-2">{inHindi.slice(0, 10).map((t) => <Card key={t.id} t={t} />)}</ol>
-          <JoinChannels source="best-anime-year" className="mt-5" />
+          <p className="mt-10 text-sm"><Link href="/crunchyroll-anime-awards-2027" className="font-medium text-violet hover:underline">🏆 Which of these could win at the Crunchyroll Anime Awards 2027 →</Link></p>
+      <JoinChannels source="best-anime-year" className="mt-5" />
         </section>
       )}
 

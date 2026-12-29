@@ -72,6 +72,7 @@ export default async function Lists() {
         <h2 className="h-section mb-3">Best anime by year</h2>
         <p className="mb-3 text-sm"><Link href="/best-anime" className="font-medium text-violet hover:underline">🏆 The best anime of all time: top 50, with where to watch in India →</Link></p>
         <p className="mb-3 text-sm"><Link href="/best-anime-2026" className="font-medium text-violet hover:underline">📅 The best anime of 2026: top 25, best new anime and the best of each season →</Link></p>
+        <p className="mb-3 text-sm"><Link href="/crunchyroll-anime-awards-2027" className="font-medium text-violet hover:underline">🏆 Crunchyroll Anime Awards 2027: dates, how to vote, likely nominees and past winners →</Link></p>
         <div className="flex flex-wrap gap-2">{years.map((yy) => <Link key={yy} href={`/best/${yy}`} className="chip tabular-nums">{yy}</Link>)}</div>
       </section>
       <section className="reveal mt-10">
