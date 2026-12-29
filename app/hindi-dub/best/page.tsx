@@ -156,6 +156,7 @@ export default async function BestHindiDubbed() {
 
       <p className="mt-10 flex flex-wrap gap-2 text-sm">
         <Link href="/hindi-dub/movies" className="chip">🎬 Anime movies in Hindi</Link>
+        <Link href="/hindi-dub/romance" className="chip">💕 Romance anime in Hindi</Link>
         <Link href="/hindi-dub/this-week" className="chip">📅 This week&apos;s Hindi episodes</Link>
         <Link href="/new-dubs" className="chip">New Hindi dubs</Link>
         {[...new Map(list.flatMap((r) => r.d.platforms.flatMap((p) => { const pf = platformFor(p.name); return pf ? [[pf.slug, pf] as const] : []; }))).values()].slice(0, 5).map((pf) => <Link key={pf.slug} href={`/hindi-dub/${pf.slug}`} className="chip">{pf.label}</Link>)}

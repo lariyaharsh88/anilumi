@@ -121,6 +121,9 @@ export default async function GenrePage({ params, searchParams }: Props) {
         {TREND_GENRES.some(([t]) => t === slug) && (
           <p className="mt-3 text-sm"><Link href={`/trends/${slug}`} className="text-violet underline decoration-violet/40 underline-offset-2 hover:text-violet-2 hover:decoration-violet-2">📈 How {g.title.toLowerCase()} has grown or shrunk since 2000 →</Link></p>
         )}
+        {slug === "romance" && (
+          <p className="mt-2 text-sm"><Link href="/hindi-dub/romance" className="text-violet underline decoration-violet/40 underline-offset-2 hover:text-violet-2 hover:decoration-violet-2">🇮🇳 Romance anime with an official Hindi dub →</Link></p>
+        )}
       </PageHero>
       {/* The quotable answer for "best <genre> anime" ("best isekai anime" 6.6K a month in India, Nov 2026). */}
       {picks && (

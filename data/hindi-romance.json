@@ -1,0 +1,30 @@
+{
+ "checked": "2026-12-29",
+ "note": "Anime with an official Hindi dub (data/hindi-dubs.json) where romance is the main story, picked by hand from the Hindi list: Kitsu's 'romance' tag also covers shows where it is a side thread (Spirited Away, Detective Conan, The Rising of the Shield Hero, Classroom of the Elite), so the tag alone isn't used. kind: romcom | drama | film. hook: the premise in one line.",
+ "titles": [
+  { "s": "kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen", "kind": "romcom", "hook": "Two student-council geniuses scheme to make the other confess first." },
+  { "s": "horimiya", "kind": "romcom", "hook": "A popular girl and a quiet classmate discover each other's hidden side." },
+  { "s": "sono-bisque-doll-wa-koi-wo-suru", "kind": "romcom", "hook": "A doll-maker's apprentice sews cosplay outfits for the most popular girl in class." },
+  { "s": "make-heroine-ga-oosugiru", "kind": "romcom", "hook": "A loner keeps ending up with the girls who lost out in love." },
+  { "s": "Ranma-12-2024", "kind": "romcom", "hook": "A martial artist who turns into a girl when splashed, and the fiancée he didn't choose." },
+  { "s": "otonari-no-tenshisama-ni-itsunomanika-dame-ningen-ni-sareteita-Ken", "kind": "romcom", "hook": "The school's 'angel' starts cooking for the messy boy next door." },
+  { "s": "amagami-san-chi-no-enmusubi", "kind": "romcom", "hook": "A medical-school hopeful lodges at a shrine and must marry one of three sisters." },
+  { "s": "kanojo-okarishimasu", "kind": "romcom", "hook": "After a breakup, a student rents a girlfriend, and the lie snowballs." },
+  { "s": "kakkou-no-iinazuke", "kind": "romcom", "hook": "Two teens swapped at birth are set up to marry each other." },
+  { "s": "masamune-kun-no-revenge", "kind": "romcom", "hook": "A boy gets fit to make the girl who rejected him fall for him, then dump her." },
+  { "s": "otomege-sekai-wa-mob-ni-kibishii-sekai-desu", "kind": "romcom", "hook": "Reborn as a background character in a dating game, he wrecks the plot." },
+  { "s": "DAN-DA-DAN", "kind": "romcom", "hook": "A ghost believer and an alien believer, both right, fall for each other mid-chaos." },
+  { "s": "shigatsu-wa-kimi-no-uso", "kind": "drama", "hook": "A pianist who stopped playing meets a violinist who pulls him back to music." },
+  { "s": "ao-no-hako", "kind": "drama", "hook": "A badminton player falls for the basketball star who moves into his house." },
+  { "s": "tomei-na-yoru-ni-kakeru-kun-to-menimienai-koi-wo-shita", "kind": "drama", "hook": "A college student falls for a woman who is losing her sight." },
+  { "s": "kusuriya-no-hitorigoto", "kind": "drama", "hook": "A palace apothecary solves poisonings while a eunuch official slowly falls for her." },
+  { "s": "watashi-no-shiawase-na-kekkon", "kind": "drama", "hook": "An abused daughter is sent to marry a feared soldier, who turns out to be kind." },
+  { "s": "mahoutsukai-no-yome", "kind": "drama", "hook": "A girl sold at auction becomes the apprentice, and bride, of an inhuman mage." },
+  { "s": "darling-in-the-franxx", "kind": "drama", "hook": "A pilot who can't sync with anyone meets the girl only he can pilot with." },
+  { "s": "sword-art-online", "kind": "drama", "hook": "Trapped in a deadly VR game, two players fall in love while fighting to escape." },
+  { "s": "kimi-no-na-wa", "kind": "film", "hook": "A city boy and a country girl start waking up in each other's bodies." },
+  { "s": "tenki-no-ko-weathering-with-you", "kind": "film", "hook": "A runaway in rainy Tokyo meets a girl who can make the sun come out." },
+  { "s": "howl-s-moving-castle", "kind": "film", "hook": "A young hatter cursed into old age finds refuge in a wizard's walking castle." },
+  { "s": "suki-demo-kirai-na-ama-no-jaku", "kind": "film", "hook": "A people-pleasing boy runs away with an oni girl searching for her mother." }
+ ]
+}
