@@ -77,7 +77,9 @@ export default function AnimeOnNetflixIndia() {
         subtitle={`The popular anime you can stream on Netflix in India, with which seasons it has and the audio: Japanese, English, Hindi, Tamil or Telugu.`}
         facts={[{ value: String(rows.length), label: "popular anime" }, { value: String(hindiAll), label: "in Hindi" }, ...(cheapest ? [{ value: `₹${cheapest.price}`, label: "a month, cheapest" }] : [])]}
         hue={0}
-      />
+      >
+        <p className="text-sm"><Link href="/netflix-anime-2027" className="text-violet underline decoration-violet/40 underline-offset-2 hover:text-violet-2">📅 New anime coming to Netflix in 2027, with dates →</Link></p>
+      </PageHero>
 
       {hindi.length > 0 && (
         <section className="reveal mt-10" aria-labelledby="hi-h">

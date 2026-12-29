@@ -1,6 +1,7 @@
 import { GHIBLI_CHECKED } from "@/lib/ghibli";
 import { BEST_YEAR, BEST_YEAR_UPDATED } from "./bestyear";
 import awards from "@/data/anime-awards.json";
+import netflix2027 from "@/data/netflix-anime-2027.json";
 import { DONGHUA_CHECKED, ORDERS_CHECKED, donghuaOrders, orderPath } from "@/lib/donghua";
 import type { MetadataRoute } from "next";
 import { CC_CHECKED } from "@/lib/comiccon";
@@ -96,6 +97,7 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
     { url: abs("/best-anime"), lastModified: at(D.anilist), changeFrequency: "monthly", priority: 0.8 },
     { url: abs(`/best-anime-${BEST_YEAR}`), lastModified: at(BEST_YEAR_UPDATED), changeFrequency: "monthly", priority: 0.8 },
     { url: abs("/crunchyroll-anime-awards-2027"), lastModified: at(awards.checked), changeFrequency: "weekly", priority: 0.7 },
+    { url: abs("/netflix-anime-2027"), lastModified: at(netflix2027.checked), changeFrequency: "weekly", priority: 0.7 },
     { url: abs("/best-anime-for-beginners"), lastModified: at(D.anilist), changeFrequency: "monthly", priority: 0.7 },
     { url: abs("/similar"), lastModified: at(D.anilist, D.aliases), changeFrequency: "monthly", priority: 0.6 },
     { url: abs("/characters/blood-type"), lastModified: at(D.characters), changeFrequency: "monthly", priority: 0.5 },
