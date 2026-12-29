@@ -62,5 +62,16 @@ export const affiliateRel = "noopener nofollow sponsored";
 // code (Takaya, 8 Dec: it comes from another part of their site and earns nothing), so it is gone. Always use links
 // made in the affiliate dashboard; each must contain affcode=114083_5-t6wmwh.
 export const ANIME_ART_ACADEMY_URL = process.env.NEXT_PUBLIC_ANIME_ART_ACADEMY_URL || "https://animeartacademy.com/p/anime-art-academy-free-taster-course?affcode=114083_5-t6wmwh";
+
+/**
+ * The school's coupon for our readers (affiliate notices, Dec 2026): during the Holiday Sale (18 Dec 2026 to
+ * 12 Jan 2027, 11:59 p.m. Pacific) NEWYEAR2027 takes 20% off subscriptions and lesson packs (bundles are already 20%
+ * off, no code); after it, the standing code AAA10 gives 10% off. The school asks affiliates to switch back to AAA10
+ * when the sale ends, so the code is picked by date. Pure.
+ */
+export const ACADEMY_SALE_ENDS = Date.parse("2027-01-13T07:59:59Z");
+export function academyCoupon(now: number): { code: string; off: number; until: string | null } {
+  return now <= ACADEMY_SALE_ENDS ? { code: "NEWYEAR2027", off: 20, until: "12 Jan" } : { code: "AAA10", off: 10, until: null };
+}
 /** The free taster course (two lessons with feedback): the feature page's fallback while no referral link is set. */
 export const ANIME_ART_ACADEMY_TASTER = "https://animeartacademy.com/p/anime-art-academy-free-taster-course";

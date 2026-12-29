@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import JsonLd from "@/components/JsonLd";
 import Faq, { type FaqItem } from "@/components/Faq";
 import { AcademyLink } from "@/components/DrawPromo";
+import AcademyCoupon from "@/components/AcademyCoupon";
 import { HeadSteps, Proportions } from "@/components/DrawGuideDiagrams";
 import { webPage } from "@/lib/ld";
 import { fitDescription } from "@/lib/titles";
@@ -213,6 +214,7 @@ export default function LearnToDrawAnime() {
         <p className="mt-4">
           <AcademyLink source="feature-hero" className="btn-primary inline-flex">Try the free taster course →</AcademyLink>
         </p>
+        <AcademyCoupon className="mt-3 text-muted" />
       </section>
 
       <section id="manga" className="reveal mt-8 scroll-mt-24" aria-labelledby="manga-h">
@@ -272,6 +274,7 @@ export default function LearnToDrawAnime() {
         <p className="mt-4">
           <AcademyLink source="feature-steps" className="btn-primary inline-flex">Try the free taster course →</AcademyLink>
         </p>
+        <AcademyCoupon className="mt-3 text-muted" />
       </section>
 
       <Faq items={faq} />

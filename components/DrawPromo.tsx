@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import Link from "@/components/Link";
 import { ANIME_ART_ACADEMY_TASTER, ANIME_ART_ACADEMY_URL, affiliateRel } from "@/lib/affiliate";
 import { track } from "@/lib/track";
+import AcademyCoupon from "@/components/AcademyCoupon";
 
 /** A tracked link to Anime Art Academy: the referral link when set, else the plain taster-course page. */
 export function AcademyLink({ source, className, children }: { source: string; className?: string; children: ReactNode }) {
@@ -42,6 +43,7 @@ export default function DrawPromo({ name, source, className = "" }: { name?: str
         <AcademyLink source={source} className="btn-outline inline-flex">Try the free taster course →</AcademyLink>
         <Link href="/learn-to-draw-anime" className="text-sm text-violet hover:underline">How it works, as a 16-panel manga</Link>
       </div>
+      <AcademyCoupon className="mt-2 text-muted" />
       <p className="mt-2 text-[11px] text-muted">AniLumi earns a commission if you buy a course through this link.</p>
       </div>
     </aside>
