@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-14",
- "source": "Indexed pages with no search or visitor signal. Round 1 (2 Dec 2026, 396 pages): no Bing impressions 1 Sep-30 Nov 2026, not among pages Google showed, under 3 sessions 1-29 Nov 2026 (GA4, all channels incl. ChatGPT), not a hub or researched page type, not on a measured search-demand list. Round 2 (14 Dec 2026, after the 26 Nov Bing/Google drop; docs/search-recovery-2026-12.md): every sitemap URL with fewer than 2 GA4 landing sessions 15 Sep-13 Dec 2026 (all channels incl. ChatGPT), not in data/bing-shown.json or data/warm-priority.json, in these page types only: anime, watch-order, character, characters vs, where-to-watch, next-season, filler-list, manga, character tables, similar, studio, genre, anime-dictionary, hindi-voice-artist. Dub pages, hubs, seasons, lists, quizzes and tools were not pruned; anime airing, upcoming or finished since 1 Oct 2026 were kept, and so was every page on a measured demand list (SEARCHED_*, INDEXED_STUDIOS, MAIN_GENRES, characters with notes or 2,000+ searches). Took the sitemaps from 1,781 to 1,078 URLs. Noindexed and left out of the sitemap (lib/prune.ts). Re-check against fresh data around 15 Jan 2027; a pruned page that starts getting visits goes back in.",
+ "source": "Indexed pages with no search or visitor signal. Round 1 (2 Dec 2026, 396 pages): no Bing impressions 1 Sep-30 Nov 2026, not among pages Google showed, under 3 sessions 1-29 Nov 2026 (GA4, all channels incl. ChatGPT), not a hub or researched page type, not on a measured search-demand list. Round 2 (14 Dec 2026, after the 26 Nov Bing/Google drop; docs/search-recovery-2026-12.md): every sitemap URL with fewer than 2 GA4 landing sessions 15 Sep-13 Dec 2026 (all channels incl. ChatGPT), not in data/bing-shown.json or data/warm-priority.json, in these page types only: anime, watch-order, character, characters vs, where-to-watch, next-season, filler-list, manga, character tables, similar, studio, genre, anime-dictionary, hindi-voice-artist. Dub pages, hubs, seasons, lists, quizzes and tools were not pruned; anime airing, upcoming or finished since 1 Oct 2026 were kept, and so was every page on a measured demand list (SEARCHED_*, INDEXED_STUDIOS, MAIN_GENRES, characters with notes or 2,000+ searches). Took the sitemaps from 1,781 to 1,078 URLs. Noindexed and left out of the sitemap (lib/prune.ts). Re-check against fresh data around 15 Jan 2027; a pruned page that starts getting visits goes back in. Returned 29 Dec 2026 on search-demand data (Keyword Planner, India): the Solo Leveling Season 3 answer page (\"solo leveling season 3\" 90.5K a month), /similar/solo-leveling (\"anime like solo leveling\" 8.1K India, 9.9K US), and the Sakamoto Days Season 2 page and its answer page (premieres 18 Jan 2027).",
  "paths": [
   "/anime-dictionary/arigato",
   "/anime-dictionary/baka",
@@ -54,7 +54,6 @@
   "/anime/Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-2-Part-2/manga",
   "/anime/Mushoku-Tensei-Isekai-Ittara-Honki-Dasu-Season-3/next-season",
   "/anime/Solo-Leveling-Season-2-Arise-from-the-Shadow/manga",
-  "/anime/Solo-Leveling-Season-2-Arise-from-the-Shadow/next-season",
   "/anime/Sono-Bisque-Doll-wa-Koi-wo-Suru-Season-2/next-season",
   "/anime/Tensei-Kizoku-Kantei-Skill-de-Nariagaru-3rd-Season/next-season",
   "/anime/Tokidoki-Bosotto-Russiago-de-Dereru-Tonari-no-Alyasan-Season-2",
@@ -489,8 +488,6 @@
   "/anime/saenai-heroine-no-sodate-kata",
   "/anime/saiki-kusuo-no-psi-nan-2",
   "/anime/sakamoto-days",
-  "/anime/sakamoto-days-part-2/next-season",
-  "/anime/sakamoto-days-season-2",
   "/anime/sakamoto-desu-ga",
   "/anime/sakurasou-no-pet-na-kanojo",
   "/anime/samurai-champloo",
@@ -786,7 +783,6 @@
   "/similar/naruto",
   "/similar/naruto-shippuden",
   "/similar/one-piece",
-  "/similar/solo-leveling",
   "/similar/spy-x-family",
   "/similar/tokyo-ghoul",
   "/similar/vinland-saga",
