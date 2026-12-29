@@ -8,10 +8,15 @@ import aliases from "@/data/aliases.json";
 import { sequelNews, sequelNewsSlugs, OUTLOOK_LABEL } from "@/lib/sequelnews";
 
 export const revalidate = 21600;
+const now = new Date();
+const UPCOMING_YEAR = now.getUTCMonth() >= 9 ? now.getUTCFullYear() + 1 : now.getUTCFullYear();
+
 export const metadata: Metadata = {
   // Bing, Dec 2026: "anime sequels coming soon" 152 impressions at position 4.9, no clicks.
-  title: fitTitle([`Anime Sequels Coming Soon: Confirmed New Seasons (${new Date().getFullYear()}–${new Date().getFullYear() + 1})`, "Anime Sequels Coming Soon: Confirmed New Seasons"]),
-  description: fitDescription("Every announced season 2, season 3 and sequel of popular anime, with release dates where they're set, plus the new seasons airing right now. Updated every few hours."),
+  // "upcoming anime 2027" (India 390 a month, 1K at the turn of the year; Keyword Planner, Dec 2026): from October the
+  // searches are for next year, so the title names it then.
+  title: fitTitle([`Upcoming Anime ${UPCOMING_YEAR}: Confirmed Sequels & New Seasons Coming Soon`, `Upcoming Anime ${UPCOMING_YEAR}: Confirmed Sequels & New Seasons`, `Anime Sequels Coming Soon: Confirmed New Seasons (${UPCOMING_YEAR})`]),
+  description: fitDescription(`Upcoming anime in ${UPCOMING_YEAR}: every announced season 2, season 3 and sequel of popular anime, with release dates where they're set, plus the new seasons airing right now. Updated every few hours.`),
   alternates: { canonical: "/upcoming-seasons" },
 };
 
